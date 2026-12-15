@@ -1,0 +1,45 @@
+#royal #muscle .code40{border-top:1px solid #ceba914d;padding:42px 0 0;text-align:center}
+#royal #muscle .code40 h3{font-size:26px;margin:10px 0 19px}
+#royal #muscle .code40 p{font-size:14px;color:#bac4d5}
+#royal #muscle .code40 button,#royal #iron40 button{background:#222b42;border:1px solid #67728b;color:#f5e7ce;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;cursor:pointer;padding:8px;font:500 14px/1.2 system-ui;touch-action:manipulation}
+#royal #muscle .code40 button{height:48px;min-width:49px;margin:0 3px;box-shadow:0 4px #101421,0 5px #67728b;font:bold 21px Georgia}
+#royal #muscle .code40 button:nth-child(3){min-width:84px;font:600 16px system-ui}
+#royal #muscle .code40 button.lit40,#royal #iron40 button:active,#royal #iron40 button:hover{background:#eac687;color:#101728}
+body:has(#iron40[open]){overflow:hidden}
+#royal body #iron40{--rock:#121731;--sun:#ffdb73;position:fixed!important;inset:0!important;width:min(98vw,calc((97dvh - 72px)*1.5),1220px)!important;max-width:100vw!important;height:fit-content!important;min-height:0!important;max-height:100dvh!important;margin:auto!important;padding:0!important;border:2px solid #c39a50!important;border-radius:2px!important;overflow:auto;background:#090e22;color:#fff0be;box-shadow:0 0 0 3px #101124,0 25px 100px #060817;font:700 15px/1.3 monospace}
+#iron40::backdrop{background:#04071bef;backdrop-filter:blur(6px)}
+#iron40:not([open]),#iron40 [hidden]{display:none!important}
+#iron40 .stage40{width:100%;aspect-ratio:1.5;position:relative;isolation:isolate;container-type:inline-size;overflow:hidden}
+#iron40 .stage40:before{content:'';position:absolute;inset:0;background:url('../assets/8701379e14e1.png') center/100% 100%;z-index:-2;image-rendering:pixelated}
+#iron40.gold40 .stage40:before{filter:sepia(.95) saturate(2.9) brightness(1.16)}
+#iron40 .stage40:after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#05092515 0 1px,transparent 1px 3px)}
+#iron40 canvas{image-rendering:pixelated;display:block}
+#iron40 .crowd40{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
+#iron40 .pit40{position:absolute;top:3%;width:35.25%;left:32.375%;aspect-ratio:9/16;box-shadow:0 0 0 3px #0f1327,0 0 0 5px #d9b461,0 0 0 7px #070b22;background:linear-gradient(#29495b55 1px,transparent 1px),linear-gradient(90deg,#29495b55 1px,transparent 1px),#071327ec;background-size:11.111% 6.25%}
+#iron40.rush40 .pit40{box-shadow:0 0 0 4px #fe5f48,0 0 35px #fa6518}
+#iron40.gold40 .pit40{background-color:#331d08ed;box-shadow:0 0 0 4px #ffde68,0 0 45px #ffd651}
+#iron40 .pit40 canvas{position:absolute;inset:0;width:100%;height:100%}
+#iron40 .title40,#iron40 .score40,#iron40 .rank40,#iron40 .next40,#iron40 .tools40{position:absolute;text-align:center;line-height:1.3;font-size:clamp(12px,1.52cqw,18px);text-shadow:2px 2px #0a0820}
+#iron40 .title40{top:4%;left:1%;width:29%;background:#090922cc;padding:1% 0}
+#royal #iron40 h2{margin:.36em 0;font:1000 4.65cqw/.95 "PingFang SC",sans-serif;color:#ffe390;letter-spacing:.02em;text-shadow:0 3px #c54122,3px 5px #180d2d,-2px -2px #211431;transform:skew(-9deg)}
+#iron40 small{display:block;color:#ffe0a4;font:700 clamp(11px,1.34cqw,17px)/1.3 monospace}
+#iron40 .title40 small{letter-spacing:.22em}
+#iron40 [data-call40]{color:#89f6ef}
+#iron40 .score40,#iron40 .next40{top:4%;background:#101429ed;border:2px solid #ca994c;box-sizing:border-box;height:19%;display:grid;align-content:center;justify-items:center}
+#iron40 .score40{right:14%;width:15%}
+#iron40 .score40 strong{font:900 3cqw monospace;color:#ffda6f;letter-spacing:.03em}
+#iron40 .next40{right:2%;width:11%}
+#iron40 .next40 canvas{width:80%;height:auto}
+#iron40 .rank40{bottom:3%;left:3%;width:24%;background:#0b0e2be8;padding:5px}
+#iron40 .rank40 span{display:block;margin-top:4px}
+#iron40 .tools40{bottom:3%;right:2%;width:26%;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#royal #iron40 button{cursor:pointer;border-radius:2px;border:1px solid #917d5b;box-shadow:inset 0 0 0 2px #0d0e28;background:#162349;color:#ffe9b6;font:bold clamp(12px,1.5cqw,17px)/1.2 system-ui;min-height:34px;touch-action:manipulation}
+#royal #iron40 button:hover,#royal #iron40 button:active{background:#59384a;border-color:#ffda80}
+#iron40 .veil40{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:15px;background:#0b0e28e8;text-align:center;padding:8px;z-index:1}
+#iron40 .veil40 b{color:#ffda73;font-size:clamp(18px,2.8cqw,32px)}
+#iron40 .hint40{font:500 clamp(12px,1.55cqw,17px)/1.7 system-ui;max-width:15em}
+#iron40 .pad40{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;padding:6px;background:#0e1328}
+#royal #iron40 .pad40 button{display:flex;gap:.6em;align-items:center;height:44px}
+#royal #iron40 .next40 small{font-size:clamp(10px,1.14cqw,14px);white-space:nowrap}
+#royal #iron40 canvas{image-rendering:pixelated}
+@media(max-aspect-ratio:11/10){#royal #iron40 .next40 small{font-size:10px}}
