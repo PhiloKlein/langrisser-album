@@ -1139,11 +1139,16 @@ function navigate(){
    for(const a of tabs39.children)a.setAttribute('aria-current',a.hash==='#'+target?'page':'false');
  }
  const brandSub=['strategy','quiz'].includes(target);
- if(brandSub&&!document.getElementById('brandTabs'))$('#main').insertAdjacentHTML('afterbegin','<nav class="retro33" id="brandTabs" aria-label="品牌屋"><a href="#strategy">品牌屋</a><a href="#quiz">圣剑试炼</a></nav>');
- const brandTabs=document.getElementById('brandTabs');
- if(brandTabs){
-   brandTabs.hidden=!brandSub;
-   for(const a of brandTabs.children)a.setAttribute('aria-current',a.hash==='#'+target?'page':'false');
+ const existingBrandTabs=document.getElementById('brandTabs');
+ if(!brandSub){
+   if(existingBrandTabs)existingBrandTabs.remove();
+ }else{
+   if(!existingBrandTabs)$('#main').insertAdjacentHTML('afterbegin','<nav class="retro33" id="brandTabs" aria-label="品牌屋"><a href="#strategy">品牌屋</a><a href="#quiz">圣剑试炼</a></nav>');
+   const brandTabs=document.getElementById('brandTabs');
+   if(brandTabs){
+     brandTabs.hidden=false;
+     for(const a of brandTabs.children)a.setAttribute('aria-current',a.hash==='#'+target?'page':'false');
+   }
  }
  if(returningToArcade) startOnlineArcade();
   if(target==='arts'){
