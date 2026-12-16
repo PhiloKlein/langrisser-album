@@ -750,7 +750,29 @@
     return `<span class="qt-streak" title="答对 ${MASTERY_COUNT} 次即毕业不再出现">${label} ${dots} <em>${s}/${MASTERY_COUNT}</em></span>`;
   }
 
+  const preloadedImgs = new Set();
+  function preloadUpcomingArt(){
+    if (!session) return;
+    for (let offset = 1; offset <= 2; offset++) {
+      const nxt = session.items[session.idx + offset];
+      if (!nxt || !nxt.q) continue;
+      const urls = [];
+      if (nxt.q.imgs) nxt.q.imgs.forEach(im => im.src && urls.push(im.src));
+      else if (nxt.q.img) urls.push(nxt.q.img);
+      if (nxt.q.pairImgs) nxt.q.pairImgs.forEach(u => u && urls.push(u));
+      for (const u of urls) {
+        if (!preloadedImgs.has(u)) {
+          preloadedImgs.add(u);
+          const im = new Image();
+          im.decoding = 'async';
+          im.src = u;
+        }
+      }
+    }
+  }
+
   function renderPlay(){
+    preloadUpcomingArt();
     const item = session.items[session.idx];
     const q = item.q;
     const rec = getRec(q.id);
