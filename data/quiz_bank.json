@@ -1,0 +1,6790 @@
+{
+  "version": 6,
+  "levels": [
+    {
+      "id": "T0",
+      "label": "T0 底线红线",
+      "sub": "对外宣发绝不可错 · 100%必会"
+    },
+    {
+      "id": "T1",
+      "label": "T1 情怀钩子",
+      "sub": "高频角色、名梗与卖点 · 85%熟练"
+    },
+    {
+      "id": "T2",
+      "label": "T2 深度脉络",
+      "sub": "跨代血脉、师徒因果与长文考据"
+    },
+    {
+      "id": "T3",
+      "label": "T3 战略口径",
+      "sub": "IP周期复盘与《剑之海》定位"
+    }
+  ],
+  "eras": [
+    {
+      "id": "L1",
+      "label": "梦战 I",
+      "sub": "巴尔迪亚与达尔希斯"
+    },
+    {
+      "id": "L2",
+      "label": "梦战 II",
+      "sub": "艾露萨莉亚四阵营"
+    },
+    {
+      "id": "L3",
+      "label": "梦战 III",
+      "sub": "拉卡斯与圣剑起源"
+    },
+    {
+      "id": "L4",
+      "label": "梦战 IV",
+      "sub": "耶雷斯与兰迪乌斯"
+    },
+    {
+      "id": "L5",
+      "label": "梦战 V",
+      "sub": "西格玛与双剑真相"
+    },
+    {
+      "id": "LM",
+      "label": "梦战手游",
+      "sub": "1–4 部与 LLR 典藏"
+    },
+    {
+      "id": "EX",
+      "label": "音乐·美术·通识",
+      "sub": "创作者、名梗与双剑"
+    }
+  ],
+  "types": [
+    {
+      "id": "face",
+      "label": "看图认人（SSR/LLR/神祇填空 · 其余选择）"
+    },
+    {
+      "id": "fill",
+      "label": "核心通识与神器 · 填空"
+    },
+    {
+      "id": "lore",
+      "label": "核心设定与道具 · 选择"
+    },
+    {
+      "id": "judge",
+      "label": "红线对错排雷 · 判断"
+    },
+    {
+      "id": "multi",
+      "label": "高频营销排雷 · 多选"
+    },
+    {
+      "id": "relation",
+      "label": "关键人物关系 · A↔B"
+    },
+    {
+      "id": "audit",
+      "label": "宣发审稿找茬 · 实战"
+    },
+    {
+      "id": "story",
+      "label": "剧情·地理·阵营 · 选择"
+    },
+    {
+      "id": "history",
+      "label": "历史地位与创新 · 选择"
+    },
+    {
+      "id": "culture",
+      "label": "音乐·美术·热议 · 选择"
+    }
+  ],
+  "questions": [
+    {
+      "id": "f_l1_ledin",
+      "era": "L1",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_9b70e13fc7.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_ledin.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_9b70e13fc7.webp",
+      "imgKind": "classic",
+      "answer": "雷丁",
+      "aliases": [
+        "利迪恩",
+        "雷迪恩",
+        "Ledin"
+      ],
+      "hint1": "【SSR】巴尔迪亚王国王子 · 初代主角",
+      "hint2": "名字共 2 个字，首字为「雷」",
+      "explanation": "初代主角，父王战死、祖国陷落后拔出圣剑兰古利萨，率军收复巴尔迪亚并封印波赞鲁。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l1_chris",
+      "era": "L1",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_abcbb0f3f7.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/img_01ed8b7bd8.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_abcbb0f3f7.webp",
+      "imgKind": "classic",
+      "answer": "克丽丝",
+      "aliases": [
+        "克里斯",
+        "Chris"
+      ],
+      "hint1": "【SR】巡礼中的见习僧侣 · 初代女主",
+      "hint2": "名字共 3 个字，首字为「克」",
+      "explanation": "在巡礼途中遇险为雷丁所救，后成为其恋人及巴尔迪亚王妃。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l1_lance",
+      "era": "L1",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_b0b26e9fcb.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_lance.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_b0b26e9fcb.webp",
+      "imgKind": "classic",
+      "answer": "兰斯",
+      "aliases": [
+        "Lance"
+      ],
+      "hint1": "【SR】达尔希斯帝国亲卫队骑士 · 飞骑统帅",
+      "hint2": "名字共 2 个字，首字为「兰」",
+      "explanation": "达尔希斯帝国的骄傲骑士，曾是雷丁劲敌，识破黑幕后与光辉军团并肩作战。",
+      "link": "#characters",
+      "options": [
+        "兰斯",
+        "波赞鲁",
+        "贝蒂",
+        "雷丁"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l1_narm",
+      "era": "L1",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_4953d359b1.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_narm.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_4953d359b1.webp",
+      "imgKind": "classic",
+      "answer": "娜姆",
+      "aliases": [
+        "Narm"
+      ],
+      "hint1": "【SR】巴尔迪亚近卫骑士 · 雷丁青梅竹马",
+      "hint2": "名字共 2 个字，首字为「娜」",
+      "explanation": "巴尔迪亚王室近卫骑士，初代起便追随雷丁左右，后世与兰斯结为伴侣。",
+      "link": "#characters",
+      "options": [
+        "娜姆",
+        "克丽丝",
+        "兰斯",
+        "杰西卡"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l1_jessica",
+      "era": "L1",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "R",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_1946c39467.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_jessica.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_1946c39467.webp",
+      "imgKind": "classic",
+      "answer": "杰西卡",
+      "aliases": [
+        "洁西卡",
+        "Jessica"
+      ],
+      "hint1": "【R】跨越千年的光之大魔导师",
+      "hint2": "名字共 3 个字，首字为「杰」",
+      "explanation": "女神露茜莉丝的地上代行者，借转生跨越千年守护圣剑与光辉后裔的秘密。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l1_bozel",
+      "era": "L1",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_c958f19d7f.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_bozel.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_c958f19d7f.webp",
+      "imgKind": "classic",
+      "answer": "波赞鲁",
+      "aliases": [
+        "博赞鲁",
+        "波塞尔",
+        "Bozel"
+      ],
+      "hint1": "【SSR】暗之王子 · 魔剑阿鲁哈萨托代行者",
+      "hint2": "名字共 3 个字，首字为「波」",
+      "explanation": "历代标志性宿敌，混沌之神卡奥斯的容器，数百年间反复挑起光暗之战。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l1_betty",
+      "era": "L1",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_bec9d73670.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_betty.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_bec9d73670.webp",
+      "imgKind": "classic",
+      "answer": "贝蒂",
+      "aliases": [
+        "Betty"
+      ],
+      "hint1": "【SSR】达尔希斯帝国近卫骑士 · 兰斯义妹",
+      "hint2": "名字共 2 个字，首字为「贝」",
+      "explanation": "重制版新增的核心角色，兰斯的义妹，在帝国荣誉与个人信念间挣扎的悲剧骑士。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l2_elwin",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_f2342bef7c.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_elwin.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_f2342bef7c.webp",
+      "imgKind": "classic",
+      "answer": "艾尔文",
+      "aliases": [
+        "埃尔文",
+        "Elwin"
+      ],
+      "hint1": "【SSR】二代主角 · 流浪剑士",
+      "hint2": "名字共 3 个字，首字为「艾」",
+      "explanation": "《梦战 II》与《Der》的主角。在萨尔拉斯村救下莉亚娜后卷入大陆战火，Der 版中可走向四条不同阵营结局。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l2_liana",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_18a0afe06c.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/img_dfeaba526f.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_18a0afe06c.webp",
+      "imgKind": "classic",
+      "answer": "莉亚娜",
+      "aliases": [
+        "利安娜",
+        "Liana"
+      ],
+      "hint1": "【SSR】光之巫女 · 拉娜的双胞胎妹妹",
+      "hint2": "名字共 3 个字，首字为「莉」",
+      "explanation": "拥有解除魔剑封印之力的光之巫女，在萨尔拉斯村与艾尔文相遇，是二代光辉线的核心人物。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l2_hein",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_660871f9b2.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_hein.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_660871f9b2.webp",
+      "imgKind": "classic",
+      "answer": "海恩",
+      "aliases": [
+        "海因",
+        "Hein"
+      ],
+      "hint1": "【SR】萨尔拉斯村的年轻魔法师",
+      "hint2": "名字共 2 个字，首字为「海」",
+      "explanation": "艾尔文的挚友与旅伴，开场向艾尔文求援营救莉亚娜，全程陪伴主角成长。",
+      "link": "#characters",
+      "options": [
+        "海恩",
+        "艾尔文",
+        "莉亚娜",
+        "雪莉"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l2_cherie",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_2a9f70b8db.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_cherie.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_2a9f70b8db.webp",
+      "imgKind": "classic",
+      "answer": "雪莉",
+      "aliases": [
+        "雪梨",
+        "雪丽",
+        "Cherie"
+      ],
+      "hint1": "【SSR】卡尔萨斯王国公主 · 飞兵王牌",
+      "hint2": "名字共 2 个字，首字为「雪」",
+      "explanation": "生性洒脱的卡尔萨斯公主，讨厌宫廷束缚，常私自出逃，是光辉军团最具代表性的高机动飞兵。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l2_leon",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_a074d1d0a2.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_leon.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_a074d1d0a2.webp",
+      "imgKind": "classic",
+      "answer": "利昂",
+      "aliases": [
+        "里昂",
+        "Leon"
+      ],
+      "hint1": "【SSR】雷卡尔特帝国青龙骑士团团长",
+      "hint2": "名字共 2 个字，首字为「利」",
+      "explanation": "被誉为「大陆第一骑士」，忠于巴恩哈特皇帝的统一理想，也是艾尔文最敬重的宿敌。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l2_bernhardt",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_ce962e0cc3.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_bernhardt.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_ce962e0cc3.webp",
+      "imgKind": "classic",
+      "answer": "巴恩哈特",
+      "aliases": [
+        "巴尔哈特",
+        "班哈特",
+        "Bernhardt"
+      ],
+      "hint1": "【SSR】雷卡尔特帝国开国皇帝",
+      "hint2": "名字共 4 个字，首字为「巴」",
+      "explanation": "凭借铁腕与霸业试图以武力终结大陆战乱的枭雄，帝国四将军的精神支柱。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l2_lana",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_200dbd8b05.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_lana.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_200dbd8b05.webp",
+      "imgKind": "classic",
+      "answer": "拉娜",
+      "aliases": [
+        "Lana"
+      ],
+      "hint1": "【SSR】暗之巫女 · 莉亚娜的双胞胎姐姐",
+      "hint2": "名字共 2 个字，首字为「拉」",
+      "explanation": "自幼被波赞鲁控制成为暗之巫女，解除洗脑后回归妹妹身边，拥有顶级的光暗双系魔力。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l2_egbert",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_e407065874.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_egbert.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_e407065874.webp",
+      "imgKind": "classic",
+      "answer": "埃格贝尔特",
+      "aliases": [
+        "艾格贝尔特",
+        "Egbert"
+      ],
+      "hint1": "【SR】黑龙魔导士团团长 · 杰西卡昔日弟子",
+      "hint2": "名字共 5 个字，首字为「埃」",
+      "explanation": "雷卡尔特帝国军师，曾师从杰西卡，为了助巴恩哈特终结乱世而甘愿背负黑魔法的代价。",
+      "link": "#characters",
+      "options": [
+        "埃格贝尔特",
+        "利昂",
+        "巴恩哈特",
+        "拉娜"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l2_vargas",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_4f6475e198.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_vargas.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_4f6475e198.webp",
+      "imgKind": "classic",
+      "answer": "巴尔加斯",
+      "aliases": [
+        "瓦尔加斯",
+        "Vargas"
+      ],
+      "hint1": "【SR】炎龙兵团团长 · 帝国猛将",
+      "hint2": "名字共 4 个字，首字为「巴」",
+      "explanation": "雷卡尔特帝国四将军之一，以刚猛著称，私下却是深爱妻女的顾家好汉。",
+      "link": "#characters",
+      "options": [
+        "巴尔加斯",
+        "索尼娅",
+        "莱斯特",
+        "艾尔文"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l2_imelda",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_b5f37b6198.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_imelda.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_b5f37b6198.webp",
+      "imgKind": "classic",
+      "answer": "伊梅尔达",
+      "aliases": [
+        "伊美尔达",
+        "Imelda"
+      ],
+      "hint1": "【SR】冰龙兵团团长 · 帝国女将军",
+      "hint2": "名字共 4 个字，首字为「伊」",
+      "explanation": "雷卡尔特帝国四将军之一，作风冷酷严厉却极重军人荣誉的女将。",
+      "link": "#characters",
+      "options": [
+        "伊梅尔达",
+        "巴尔加斯",
+        "索尼娅",
+        "莱斯特"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l2_sonya",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_98ade12be0.webp",
+          "kind": "classic"
+        },
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_sonya.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/archive/a_98ade12be0.webp",
+      "imgKind": "classic",
+      "answer": "索尼娅",
+      "aliases": [
+        "索妮娅",
+        "Sonya"
+      ],
+      "hint1": "【SR】魔族与人类混血少女 · 洛加之妹",
+      "hint2": "名字共 3 个字，首字为「索」",
+      "explanation": "因混血身份饱受排斥而投向黑暗阵营，与兄长洛加的命运牵动着多条路线。",
+      "link": "#characters",
+      "options": [
+        "索尼娅",
+        "埃格贝尔特",
+        "巴尔加斯",
+        "伊梅尔达"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l2_lester",
+      "era": "L2",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "R",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_lester.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_lester.webp",
+      "imgKind": "stand",
+      "answer": "莱斯特",
+      "aliases": [
+        "Lester"
+      ],
+      "hint1": "【R】水战海盗头领 · 杰西卡旧识",
+      "hint2": "名字共 3 个字，首字为「莱」",
+      "explanation": "率领水兵活跃于水域的豪放猛将，与杰西卡有着深厚交情。",
+      "link": "#characters",
+      "options": [
+        "莱斯特",
+        "艾尔文",
+        "莉亚娜",
+        "海恩"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_l3_dieharte",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_dieharte.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_dieharte.png",
+      "imgKind": "stand",
+      "answer": "迪哈尔特",
+      "aliases": [
+        "迪哈特",
+        "Dieharte"
+      ],
+      "hint1": "【SSR】三代主角 · 拉卡斯王国骑士",
+      "hint2": "名字共 4 个字，首字为「迪」",
+      "explanation": "《梦战 III》主角，浮空城遇袭后临危受命，率众对抗利古利亚帝国，也是巴尔迪亚王室的先祖。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l3_luna",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/img_1596981dbd.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/img_1596981dbd.webp",
+      "imgKind": "stand",
+      "answer": "露娜",
+      "aliases": [
+        "露娜·托尔克",
+        "Luna"
+      ],
+      "hint1": "【SSR】拉卡斯王国女军师 · 托尔克家后人",
+      "hint2": "名字共 2 个字，首字为「露」",
+      "explanation": "迪哈尔特军团的核心智囊，冷静沉着，在三代抗击帝国的战役中屡献奇策。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l3_tiaris",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_tiaris.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_tiaris.png",
+      "imgKind": "stand",
+      "answer": "蒂亚莉丝",
+      "aliases": [
+        "奶骑",
+        "Tiaris"
+      ],
+      "hint1": "【SSR】拉卡斯贵族少女 · 骑兵治疗师",
+      "hint2": "名字共 4 个字，首字为「蒂」",
+      "explanation": "出身名门却勇敢走上战场，与迪哈尔特并肩作战；在手游中也被玩家亲切称为「奶骑」。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l3_jugler",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_jugler.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_jugler.webp",
+      "imgKind": "stand",
+      "answer": "古巨拉",
+      "aliases": [
+        "狗子",
+        "Jugler"
+      ],
+      "hint1": "【SSR】圣兽 · 露茜莉丝的眷属",
+      "hint2": "名字共 3 个字，首字为「古」",
+      "explanation": "自太古时代便守护光之女神的圣兽，在三代协助迪哈尔特一行，能变化多种魔兽形态。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l3_freya",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_freya.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_freya.png",
+      "imgKind": "stand",
+      "answer": "芙蕾雅",
+      "aliases": [
+        "芙蕾亚",
+        "Freya"
+      ],
+      "hint1": "【SR】巴拉鲁王国公主",
+      "hint2": "名字共 3 个字，首字为「芙」",
+      "explanation": "巴拉鲁王国的女武神公主，在父王遭人蛊惑后陷入家国两难，最终站在正义一边。",
+      "link": "#characters",
+      "options": [
+        "芙蕾雅",
+        "雾风",
+        "银狼",
+        "索菲亚"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l3_altemuller",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_altemuller.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_altemuller.png",
+      "imgKind": "stand",
+      "answer": "亚鲁特缪拉",
+      "aliases": [
+        "元帅",
+        "阿尔特缪拉",
+        "Altemuller"
+      ],
+      "hint1": "【SSR】利古利亚帝国元帅",
+      "hint2": "名字共 5 个字，首字为「亚」",
+      "explanation": "三代极具魅力的帝国统帅，战力与谋略兼备，曾一度被黑暗力量侵蚀成为魔将军。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l3_fana",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_fana.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_fana.png",
+      "imgKind": "stand",
+      "answer": "法娜",
+      "aliases": [
+        "Fana"
+      ],
+      "hint1": "【SR】利古利亚帝国女将 · 亚鲁特缪拉副官",
+      "hint2": "名字共 2 个字，首字为「法」",
+      "explanation": "深爱并誓死追随亚鲁特缪拉的帝国女将，为唤醒被黑暗支配的元帅不惜舍身。",
+      "link": "#characters",
+      "options": [
+        "法娜",
+        "蒂亚莉丝",
+        "古巨拉",
+        "芙蕾雅"
+      ],
+      "answerIndex": 0,
+      "level": "T1"
+    },
+    {
+      "id": "f_l4_landius",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_landius.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_landius.png",
+      "imgKind": "stand",
+      "answer": "兰迪乌斯",
+      "aliases": [
+        "兰迪",
+        "Landius"
+      ],
+      "hint1": "【SSR】四代主角 · 戈塔尔村青年",
+      "hint2": "名字共 4 个字，首字为「兰」",
+      "explanation": "《梦战 IV》主角，原本是乡间青年，村子遇袭后步入卡昆西斯与雷吉奥斯的大陆纷争，真实身世暗藏玄机。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l4_rachel",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/img_d4c9a12bbf.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/img_d4c9a12bbf.webp",
+      "imgKind": "stand",
+      "answer": "蕾伽尔",
+      "aliases": [
+        "蕾嘉尔",
+        "Rachel"
+      ],
+      "hint1": "【SSR】兰迪乌斯的义妹 · 魔导少女",
+      "hint2": "名字共 3 个字，首字为「蕾」",
+      "explanation": "在戈塔尔村与兰迪乌斯一同长大，拥有罕见的魔法天赋，也是牵动四代多方势力的关键人物。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l4_angelina",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_angelina.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_angelina.png",
+      "imgKind": "stand",
+      "answer": "安洁丽娜",
+      "aliases": [
+        "安杰丽娜",
+        "Angelina"
+      ],
+      "hint1": "【SSR】卡昆西斯王国双子公主（妹）",
+      "hint2": "名字共 4 个字，首字为「安」",
+      "explanation": "卡昆西斯王室的双子公主之一，性格直率好胜，擅长水战与飞兵突击。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l4_shelfaniel",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_shelfaniel.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_shelfaniel.png",
+      "imgKind": "stand",
+      "answer": "雪露法妮尔",
+      "aliases": [
+        "雪露",
+        "Shelfaniel"
+      ],
+      "hint1": "【SSR】卡昆西斯王国双子公主（姐）",
+      "hint2": "名字共 5 个字，首字为「雪」",
+      "explanation": "安洁丽娜的双胞胎姐姐，温婉端庄，精通大范围神圣与元素魔法。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l4_gizarof",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_gizarof.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_gizarof.png",
+      "imgKind": "stand",
+      "answer": "基扎洛夫",
+      "aliases": [
+        "基扎",
+        "Gizarof"
+      ],
+      "hint1": "【SSR】雷吉奥斯联邦元帅 · 幕后野心家",
+      "hint2": "名字共 4 个字，首字为「基」",
+      "explanation": "四代最大幕后黑手，醉心于古代魔导科技与人体改造实验，暗中操控多国战火。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l4_lanford",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_lanford.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_lanford.png",
+      "imgKind": "stand",
+      "answer": "兰芳特",
+      "aliases": [
+        "兰方特",
+        "Lanford"
+      ],
+      "hint1": "【SSR】雷吉奥斯联邦将军 · 战术大师",
+      "hint2": "名字共 3 个字，首字为「兰」",
+      "explanation": "正直而富有远见的联邦名将，看穿基扎洛夫野心后选择为真正的和平而战。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l4_listell",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_listell.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_listell.png",
+      "imgKind": "stand",
+      "answer": "莉丝蒂尔",
+      "aliases": [
+        "妮丝蒂尔",
+        "鲜血魔女",
+        "Listell"
+      ],
+      "hint1": "【SSR】魔族少女 · 鲜血魔女",
+      "hint2": "名字共 4 个字，首字为「莉」",
+      "explanation": "四代高人气魔族角色，曾受魔将驱使却在旅途中生出独立意志，在手游中是极具特色的 SSR 反疗核心。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l5_sigma",
+      "era": "L5",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_sigma.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_sigma.png",
+      "imgKind": "stand",
+      "answer": "西格玛",
+      "aliases": [
+        "Σ",
+        "066",
+        "维尔纳",
+        "Sigma"
+      ],
+      "hint1": "【SSR】五代主角 · 改造实验体 066",
+      "hint2": "名字共 3 个字，首字为「西」",
+      "explanation": "《梦战 V》主角，从基扎洛夫研究所逃出的改造人「Σ」，在寻找失落记忆的途中揭开双剑与星球的真相。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l5_lambda",
+      "era": "L5",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/img_b910e55056.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/img_b910e55056.webp",
+      "imgKind": "stand",
+      "answer": "拉姆达",
+      "aliases": [
+        "Λ",
+        "玛丽安蒂尔",
+        "Lambda"
+      ],
+      "hint1": "【SSR】五代女主 · 改造实验体 Λ",
+      "hint2": "名字共 3 个字，首字为「拉」",
+      "explanation": "与西格玛一同逃出研究所的改造人「Λ」，拥有与自然及魔导树共鸣的特殊能力。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_l5_claret",
+      "era": "L5",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_claret.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_claret.png",
+      "imgKind": "stand",
+      "answer": "克拉蕾特",
+      "aliases": [
+        "克拉雷特",
+        "Claret"
+      ],
+      "hint1": "【SSR】卡尔萨斯王室后裔 · 飞兵少女",
+      "hint2": "名字共 4 个字，首字为「克」",
+      "explanation": "性格开朗奔放的卡尔萨斯公主后代，继承了雪莉一脉的自由灵魂与飞兵天赋。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l5_omega",
+      "era": "L5",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_omega.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_omega.png",
+      "imgKind": "stand",
+      "answer": "欧米伽",
+      "aliases": [
+        "Ω",
+        "Omega"
+      ],
+      "hint1": "【SSR】改造实验体 Ω · 西格玛劲敌",
+      "hint2": "名字共 3 个字，首字为「欧」",
+      "explanation": "同为基扎洛夫制造的强化改造人，视西格玛为宿敌，擅长高速暗杀与远程狙击。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l5_brenda",
+      "era": "L5",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_brenda.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_brenda.png",
+      "imgKind": "stand",
+      "answer": "布琳达",
+      "aliases": [
+        "Brenda"
+      ],
+      "hint1": "【SSR】反抗军女领袖 · 雷吉奥斯义军",
+      "hint2": "名字共 3 个字，首字为「布」",
+      "explanation": "领导反抗势力对抗帝国暴政的飒爽女杰，与西格玛一行并肩作战。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l5_virash",
+      "era": "L5",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_virash.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_virash.png",
+      "imgKind": "stand",
+      "answer": "维拉玖",
+      "aliases": [
+        "维拉久",
+        "Virash"
+      ],
+      "hint1": "【SSR】克里姆索尼亚骑士 · 五代关键人物",
+      "hint2": "名字共 3 个字，首字为「维」",
+      "explanation": "来自克里姆索兰达的古老战士，深知双月与魔导文明的秘辛，在五代中引领西格玛一行直面真相。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_l5_rainforce",
+      "era": "L5",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_rainforce.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_rainforce.png",
+      "imgKind": "stand",
+      "answer": "雷因法鲁斯",
+      "aliases": [
+        "蕾因法鲁斯",
+        "雷因",
+        "Rainforce"
+      ],
+      "hint1": "【SSR】克里姆索尼亚王子 · 五代核心宿敌",
+      "hint2": "名字共 5 个字，首字为「雷」",
+      "explanation": "为拯救族人与世界不惜走上极端道路的克里姆索尼亚王子，是五代最具悲剧厚重感的对手。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_matthew",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "N",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/img_64a2bfcf7f.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/img_64a2bfcf7f.webp",
+      "imgKind": "stand",
+      "answer": "马修",
+      "aliases": [
+        "Matthew"
+      ],
+      "hint1": "【N】手游第一部主角 · 铸剑者军团剑士",
+      "hint2": "名字共 2 个字，首字为「马」",
+      "explanation": "《梦幻模拟战》手游主角，出身萨尔拉斯村，体内沉睡着与圣剑及古代英雄共鸣的力量。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_lm_almeda",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "N",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/img_872ac06a93.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/img_872ac06a93.webp",
+      "imgKind": "stand",
+      "answer": "艾梅达",
+      "aliases": [
+        "粉毛",
+        "Almeda"
+      ],
+      "hint1": "【N】手游第一部女主 · 铸剑者军团神官",
+      "hint2": "名字共 3 个字，首字为「艾」",
+      "explanation": "与马修青梅竹马的吐槽系神官，在战场上以远程支援和毒舌吐槽闻名。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_lm_grenier",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "N",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_grenier.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_grenier.png",
+      "imgKind": "stand",
+      "answer": "格尼尔",
+      "aliases": [
+        "黄毛",
+        "Grenier"
+      ],
+      "hint1": "【N】手游初代主角团 · 枪兵护卫",
+      "hint2": "名字共 3 个字，首字为「格」",
+      "explanation": "马修与艾梅达的发小，热血可靠的先锋护卫，是铸剑者军团最早的盾牌。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_lm_zerida",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_zerida.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_zerida.webp",
+      "imgKind": "stand",
+      "answer": "泽瑞达",
+      "aliases": [
+        "白毛",
+        "Zerida"
+      ],
+      "hint1": "【SSR】手游关键角色 · 魔剑阿鲁哈萨托化身",
+      "hint2": "名字共 3 个字，首字为「泽」",
+      "explanation": "手游主线中最具人气的原创角色之一，外表天真娇小，真实身份竟是魔剑阿鲁哈萨托的器灵。",
+      "link": "#characters",
+      "level": "T0"
+    },
+    {
+      "id": "f_lm_yulia",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_yulia.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_yulia.png",
+      "imgKind": "stand",
+      "answer": "尤利娅",
+      "aliases": [
+        "神威",
+        "Yulia"
+      ],
+      "hint1": "【SSR】手游原创高人气 SSR · 圣剑守护者",
+      "hint2": "名字共 3 个字，首字为「尤」",
+      "explanation": "手游第一部后段登场的圣洁女战士，身负神威之力与复活机制，是手游早期最具代表性的原创 SSR 之一。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_roland",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_roland.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_roland.webp",
+      "imgKind": "stand",
+      "answer": "罗兰",
+      "aliases": [
+        "Roland"
+      ],
+      "hint1": "【SSR】手游第四部新主角 · 托伊瓦尔的青年",
+      "hint2": "名字共 2 个字，首字为「罗」",
+      "explanation": "手游第四部「门扉彼端」新主角团核心，在托伊瓦尔大陆的裂隙风波中踏上新的冒险。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_precia",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_precia.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_precia.webp",
+      "imgKind": "stand",
+      "answer": "普蕾茜亚",
+      "aliases": [
+        "普雷茜亚",
+        "Precia"
+      ],
+      "hint1": "【SSR】手游第四部新主角团 · 与罗兰同行",
+      "hint2": "名字共 4 个字，首字为「普」",
+      "explanation": "手游第四部「门扉彼端」主角团成员，机敏果决，与罗兰、安德里奥共同面对新大陆的谜团。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_andriole",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_andriole.webp",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_andriole.webp",
+      "imgKind": "stand",
+      "answer": "安德里奥",
+      "aliases": [
+        "Andriole"
+      ],
+      "hint1": "【SSR】手游第四部新主角团 · 护卫骑士",
+      "hint2": "名字共 4 个字，首字为「安」",
+      "explanation": "手游第四部「门扉彼端」主角团成员，沉稳坚定的护卫骑士，始终守护在罗兰身侧。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "f_ex_lushiris",
+      "era": "EX",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "神祇",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_2fc1b4c498.webp",
+          "kind": "classic"
+        }
+      ],
+      "img": "assets/archive/a_2fc1b4c498.webp",
+      "imgKind": "classic",
+      "answer": "露茜莉丝",
+      "aliases": [
+        "露西莉丝",
+        "光之女神",
+        "Lushiris"
+      ],
+      "hint1": "【神祇】光之女神 · 圣剑兰古利萨的庇护者",
+      "hint2": "名字共 4 个字，首字为「露」",
+      "explanation": "庇护艾露萨莉亚大陆的光之女神，开场「女神问答」的提问者，也是圣剑信仰的源头。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "f_ex_chaos",
+      "era": "EX",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "神祇",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "漆原经典",
+          "src": "assets/archive/a_06dcadfb0c.webp",
+          "kind": "classic"
+        }
+      ],
+      "img": "assets/archive/a_06dcadfb0c.webp",
+      "imgKind": "classic",
+      "answer": "卡奥斯",
+      "aliases": [
+        "混沌之神",
+        "Chaos"
+      ],
+      "hint1": "【神祇】混沌之神 · 魔剑阿鲁哈萨托的源头",
+      "hint2": "名字共 3 个字，首字为「卡」",
+      "explanation": "与光之女神露茜莉丝对立的混沌之神，借波赞鲁之手在大陆引发世代不息的战乱。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "f_l3_0a60ced3",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_gerold_layla.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_gerold_layla.png",
+      "imgKind": "stand",
+      "answer": "杰利奥鲁&蕾拉",
+      "aliases": [
+        "杰利奥鲁",
+        "蕾拉",
+        "杰利奥鲁与蕾拉",
+        "双人骑士",
+        "Gerold & Layla"
+      ],
+      "hint1": "【SSR】梦战 III · 双人骑士 · 生死相随",
+      "hint2": "名字共 7 个字，首字为「杰」",
+      "explanation": "拉卡斯王国元帅杰利奥鲁与深爱他的女骑士蕾拉。原著中杰利奥鲁为国战死并遭魔族复活成黑暗骑士，最终在蕾拉舍命唤醒下得以灵魂相守，成就梦战史上最动人的双人羁绊。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_l3_5a074b68",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_emerink.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_emerink.png",
+      "imgKind": "stand",
+      "answer": "艾马林克",
+      "aliases": [
+        "Emerick"
+      ],
+      "hint1": "【SR】梦战 III · 帝国智将 · 儒雅多谋",
+      "hint2": "名字共 4 个字，首字为「艾」",
+      "explanation": "利古里亚帝国四大将军之一，擅长用骑兵包抄和算计战局。虽然效忠帝国，但从不滥杀无辜；元帅离开后，他留下收拾残部，一直守着利古里亚。",
+      "link": "#characters",
+      "options": [
+        "艾马林克",
+        "杰利奥鲁&蕾拉",
+        "雾风",
+        "银狼"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_l3_1be513f9",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_kirikaze.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_kirikaze.png",
+      "imgKind": "stand",
+      "answer": "雾风",
+      "aliases": [
+        "Kirikaze"
+      ],
+      "hint1": "【SR】梦战 III · 东方浪人 · 孤傲洒脱",
+      "hint2": "名字共 2 个字，首字为「雾」",
+      "explanation": "从东方渡海而来的剑客，背负家仇一路追查魔女弗拉基亚到艾露萨莉亚。话不多，出刀极快；战后返乡前，把随身的刀“虎彻”留给了迪哈尔特。",
+      "link": "#characters",
+      "options": [
+        "雾风",
+        "索菲亚",
+        "莉法妮",
+        "弗拉基亚"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_l3_86fb273d",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_silverwolf.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_silverwolf.png",
+      "imgKind": "stand",
+      "answer": "银狼",
+      "aliases": [
+        "Silver Wolf"
+      ],
+      "hint1": "【SR】梦战 III · 暗夜义贼 · 冷酷敏捷",
+      "hint2": "名字共 2 个字，首字为「银」",
+      "explanation": "熟悉拉卡斯各地小路的义贼兼刺客，打探军情、穿插敌后最在行。加入迪哈尔特的复国军后，成了队伍里不可或缺的耳目。",
+      "link": "#characters",
+      "options": [
+        "银狼",
+        "芙蕾雅",
+        "亚鲁特缪拉",
+        "法娜"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_l3_23f2888f",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_sophia.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_sophia.png",
+      "imgKind": "stand",
+      "answer": "索菲亚",
+      "aliases": [
+        "Sophia"
+      ],
+      "hint1": "【SR】梦战 III · 露茜莉丝巫女 · 温柔端庄",
+      "hint2": "名字共 3 个字，首字为「索」",
+      "explanation": "大祭司法贝尔之女、能听见露茜莉丝声音的巫女。浮空城失守后随反抗军四处奔走，最终站在女神之门前，替众人借来封印魔剑的力量。",
+      "link": "#characters",
+      "options": [
+        "索菲亚",
+        "迪哈尔特",
+        "露娜",
+        "蒂亚莉丝"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_l3_0cec03c9",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_lifany.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_lifany.png",
+      "imgKind": "stand",
+      "answer": "莉法妮",
+      "aliases": [
+        "Liffany"
+      ],
+      "hint1": "【SR】梦战 III · 爆破魔导 · 聪慧好学",
+      "hint2": "名字共 3 个字，首字为「莉」",
+      "explanation": "拉卡斯王国出身的年轻魔法师，一边随军反攻，一边把施法规律整理成后人也能读懂的笔记。后世法师尊她为近代魔法的始祖。",
+      "link": "#characters",
+      "options": [
+        "莉法妮",
+        "艾马林克",
+        "雾风",
+        "银狼"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_l3_f738b278",
+      "era": "L3",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_ferakia.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_ferakia.png",
+      "imgKind": "stand",
+      "answer": "弗拉基亚",
+      "aliases": [
+        "Feraquea"
+      ],
+      "hint1": "【SR】梦战 III · 暗黑魔将 · 妖娆狡黠",
+      "hint2": "名字共 4 个字，首字为「弗」",
+      "explanation": "效忠暗黑势力的变形魔族女将，最拿手的是顶着别人的脸混进城里挑拨离间。她既是雾风一路追杀的仇人，也是三代里最难缠的对手之一。",
+      "link": "#characters",
+      "options": [
+        "弗拉基亚",
+        "芙蕾雅",
+        "亚鲁特缪拉",
+        "法娜"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_l4_10422862",
+      "era": "L4",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_serena.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_serena.png",
+      "imgKind": "stand",
+      "answer": "塞蕾娜",
+      "aliases": [
+        "Serene"
+      ],
+      "hint1": "【SR】梦战 IV · 女将军 · 忠诚坚毅",
+      "hint2": "名字共 3 个字，首字为「塞」",
+      "explanation": "卡昆西斯王国女将，提督维拉最信赖的部下。维拉不在时，她带着守军死守城防，硬是撑到了援军扬尘赶来反攻的那一刻。",
+      "link": "#characters",
+      "options": [
+        "塞蕾娜",
+        "雪露法妮尔",
+        "基扎洛夫",
+        "兰芳特"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_3c53e181",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_alustriel.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_alustriel.png",
+      "imgKind": "stand",
+      "answer": "艾拉斯卓",
+      "aliases": [
+        "Alustriel"
+      ],
+      "hint1": "【SSR】手游·第一部 · 暗精灵游侠 · 高冷孤傲",
+      "hint2": "名字共 4 个字，首字为「艾」",
+      "explanation": "暗精灵部族的神射手，骑着巨狼在密林中行动。平时少言寡语、戒心很重，只认守护森林与自然平衡这一条规矩。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_ea0fbfcc",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_emilia.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_emilia.png",
+      "imgKind": "stand",
+      "answer": "艾米莉亚",
+      "aliases": [
+        "Emilia"
+      ],
+      "hint1": "【SSR】手游·第一部 · 炎龙之女 · 勇敢正直",
+      "hint2": "名字共 4 个字，首字为「艾」",
+      "explanation": "帝国猛将巴尔加斯与妻子伊莉莎的女儿，自幼听着父亲的传奇故事长大。成年后手持圣盾与战斧踏上战场，立志成为像父亲一样守护所爱之人的伟大战士。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_b11c2fe2",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_sissi.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_sissi.png",
+      "imgKind": "stand",
+      "answer": "西西·怀特",
+      "aliases": [
+        "怀特茜茜",
+        "茜茜怀特",
+        "西西怀特",
+        "茜茜",
+        "Sissi White"
+      ],
+      "hint1": "【SSR】手游·第一部 · 商界奇才 · 精明能干",
+      "hint2": "名字共 5 个字，首字为「西」",
+      "explanation": "艾露萨莉亚最精明的年轻女商人，打仗也习惯拿金币和雇佣兵算账。嘴上总把生意挂在前面，真签了约、认了朋友却很讲信用。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_ab6efed7",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_aka.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_aka.png",
+      "imgKind": "stand",
+      "answer": "亚卡",
+      "aliases": [
+        "Aka"
+      ],
+      "hint1": "【SSR】手游·第一部 · 狼群少女 · 野性纯真",
+      "hint2": "名字共 2 个字，首字为「亚」",
+      "explanation": "在荒野与狼群一起长大的西卡族少女，性格直率，能召唤野兽之灵协同作战，离开草原后跟着主角团见识了外面的世界。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_d2026f9e",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "choice",
+      "rarity": "SR",
+      "tier": "classic",
+      "prompt": "辨认这位经典角色，选出正确的中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_angelica.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_angelica.png",
+      "imgKind": "stand",
+      "answer": "安杰丽卡",
+      "aliases": [
+        "Angelica"
+      ],
+      "hint1": "【SR】手游·第一部 · 时空工匠 · 元气狂热",
+      "hint2": "名字共 4 个字，首字为「安」",
+      "explanation": "迷恋古代魔导机械的工匠少女，也是照看马修长大的监护人之一。她的发明时不时会冒烟炸膛，但浮空船和时空装置确实一次次救了大伙。",
+      "link": "#characters",
+      "options": [
+        "安杰丽卡",
+        "辉耀圣召使",
+        "秘法全知者",
+        "骁浪驭虹使"
+      ],
+      "answerIndex": 0,
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_1fef41c2",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_rozenciel.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_rozenciel.png",
+      "imgKind": "stand",
+      "answer": "罗泽希尔",
+      "aliases": [
+        "Rozenciel"
+      ],
+      "hint1": "【SSR】手游·第二部 · 水晶女王 · 雍容慈悲",
+      "hint2": "名字共 4 个字，首字为「罗」",
+      "explanation": "伊雷斯大陆雷根堡联邦的新任水晶女王，手握治愈与净化水晶之力。在伊雷斯陷入战火与魔物危机时，以过人的政治智慧与仁慈之心凝聚人心，是第二部最具领袖光环的女主。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_409a966c",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_helena.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_helena.png",
+      "imgKind": "stand",
+      "answer": "海伦娜",
+      "aliases": [
+        "Helena"
+      ],
+      "hint1": "【SSR】手游·第二部 · 晶骑团长 · 高贵优雅",
+      "hint2": "名字共 3 个字，首字为「海」",
+      "explanation": "伊雷斯帝国最杰出的女骑士团长，出身名门却毫无娇气。战斗时如水晶花瓣般华丽凌厉，是罗泽希尔最信赖的战友之一。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_988a4f9a",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_clotaire.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_clotaire.png",
+      "imgKind": "stand",
+      "answer": "克洛泰尔",
+      "aliases": [
+        "Clotaire"
+      ],
+      "hint1": "【SSR】手游·第二部 · 炎晶骑士 · 炽热忠诚",
+      "hint2": "名字共 4 个字，首字为「克」",
+      "explanation": "罗泽希尔女王最忠诚的近卫骑士，周身缠绕炽热炎晶之力。性格直爽傲气，对女王怀有超越君臣的深沉守护之情，愿为她燃尽一切阻碍。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_835b669e",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_towa_hilda.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_towa_hilda.png",
+      "imgKind": "stand",
+      "answer": "希琳卡",
+      "aliases": [
+        "Shilinka"
+      ],
+      "hint1": "【SSR】手游·第二部 · 魔导剑姬 · 冷酷果断",
+      "hint2": "名字共 3 个字，首字为「希」",
+      "explanation": "拥有顶尖暗杀技艺的神秘女剑客，效忠于红月与暗影势力，行事干脆利落，总能在瞬间终结目标。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_ad946d7b",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_alpha.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_alpha.png",
+      "imgKind": "stand",
+      "answer": "阿尔法",
+      "aliases": [
+        "Alpha"
+      ],
+      "hint1": "【SSR】手游·第二部 · 改造人首领 · 冷峻寡言",
+      "hint2": "名字共 3 个字，首字为「阿」",
+      "explanation": "基扎洛夫早期制造的顶级魔导改造人“Α”，曾因失控被封印，后被邪神势力唤醒。外表冷漠无情，内心却深藏着对“存在意义”的追问与对妹妹穆的牵挂。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_39bf6067",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_epsilon.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_epsilon.png",
+      "imgKind": "stand",
+      "answer": "伊普西龙",
+      "aliases": [
+        "Epsilon"
+      ],
+      "hint1": "【SSR】手游·第二部 · 改造人Ε · 疯狂优雅",
+      "hint2": "名字共 4 个字，首字为「伊」",
+      "explanation": "同样出自基扎洛夫之手的强力改造人，崇尚绝对力量与残酷美学。剑术诡异致命，对基扎洛夫的遗志与暗黑力量抱有近乎病态的执着。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_80b3a126",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_transcender.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_transcender.png",
+      "imgKind": "stand",
+      "answer": "超越之人",
+      "aliases": [
+        "The Transcender"
+      ],
+      "hint1": "【SSR】手游·第二部 · 魔导至尊 · 深邃威严",
+      "hint2": "名字共 4 个字，首字为「超」",
+      "explanation": "超越凡俗界限的古老魔导至尊，知晓伊雷斯大陆与古代克里姆兰德文明的终极真相，拥有扭曲时空与操控战局的恐怖实力。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_758194a2",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_sage_trees.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_sage_trees.png",
+      "imgKind": "stand",
+      "answer": "树之贤者",
+      "aliases": [
+        "Sage of the Trees"
+      ],
+      "hint1": "【SSR】手游·第二部 · 老年兰迪乌斯 · 沉稳睿智",
+      "hint2": "名字共 4 个字，首字为「树」",
+      "explanation": "隐居在世界树圣域的传奇老贤者，真实身份正是历经沧桑、守护伊雷斯数十载的老年兰迪乌斯。他以深厚的智慧与自然魔法指引年轻一代对抗邪神。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_60378f9a",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_kruger.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_kruger.png",
+      "imgKind": "stand",
+      "answer": "邪神库鲁加",
+      "aliases": [
+        "库鲁加",
+        "Evil God Kreuger"
+      ],
+      "hint1": "【SSR】手游·第二部 · 混沌邪神 · 傲慢残酷",
+      "hint2": "名字共 5 个字，首字为「邪」",
+      "explanation": "第二部终极幕后反派，寄宿于基扎洛夫肉身之中的邪神化身。企图借圣魔剑冲突与伊雷斯战火彻底降临人间，重塑混沌秩序。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_07518c62",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_crimson_king.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_crimson_king.png",
+      "imgKind": "stand",
+      "answer": "红月之王",
+      "aliases": [
+        "King of the Red Moon"
+      ],
+      "hint1": "【SSR】手游·第二部 · 高傲深沉、星海王者、克里姆兰德之主",
+      "hint2": "名字共 4 个字，首字为「红」",
+      "explanation": "统御红月星球克里姆兰德的古老王者，与雷因法鲁斯同源，掌握着远超伊雷斯时代的星界魔导科技，目光冷峻而极具压迫感。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_51323626",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_mysterious_knight.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_mysterious_knight.png",
+      "imgKind": "stand",
+      "answer": "谜之骑士",
+      "aliases": [
+        "Knight of Mystery"
+      ],
+      "hint1": "【SSR】手游·第二部 · 魔导女骑 · 神秘冷艳",
+      "hint2": "名字共 4 个字，首字为「谜」",
+      "explanation": "身披神秘战甲游走于伊雷斯战场的女骑士，真实身份与古代皇族及艾米莉有着深刻渊源。战斗风格华丽迅捷，在暗中推动着大陆命运。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_6bb91bf9",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_vincent.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_vincent.png",
+      "imgKind": "stand",
+      "answer": "文森特",
+      "aliases": [
+        "Vincent"
+      ],
+      "hint1": "【SSR】手游·第二部 · 铁血将军 · 沉着忠义",
+      "hint2": "名字共 3 个字，首字为「文」",
+      "explanation": "雷根堡帝国的忠勇将领，在国家动荡之际以铁血意志守护防线，甚至不惜燃尽生命也要为战友开辟生路。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_41a374d9",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_wehttam.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_wehttam.png",
+      "imgKind": "stand",
+      "answer": "维坦",
+      "aliases": [
+        "Wehttam"
+      ],
+      "hint1": "【SSR】手游·第三部 · 暗黑马修 · 深沉狂傲",
+      "hint2": "名字共 2 个字，首字为「维」",
+      "explanation": "马修内心黑暗面与混沌之力具象化而成的独立存在，名字正是“Matthew”的倒拼。他拥有与马修截然不同的冷酷决断与绝强魔剑之力，却同样在内心深处执着于保护泽瑞达。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_325721b1",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_light_shadow.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_light_shadow.png",
+      "imgKind": "stand",
+      "answer": "光影剑魄",
+      "aliases": [
+        "Sword of Light and Shadow"
+      ],
+      "hint1": "【SSR】手游·第三部 · 双剑化身 · 威严神圣",
+      "hint2": "名字共 4 个字，首字为「光」",
+      "explanation": "圣剑兰古利萨与魔剑阿鲁哈萨托彻底共鸣融合后诞生的终极存在，象征着光与暗并非绝对对立，而是维系世界平衡的一体两面。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_2e1590cb",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_ironblood.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_ironblood.png",
+      "imgKind": "stand",
+      "answer": "铁血总帅",
+      "aliases": [
+        "Ironblood Commander"
+      ],
+      "hint1": "【SSR】手游·第三部 · 战略统帅 · 冷静果决",
+      "hint2": "名字共 4 个字，首字为「铁」",
+      "explanation": "帝国最令人敬畏的女性军事统帅，以近乎完美的阵型调度与铁血手腕著称，是帝国军魂的象征。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_97f1833a",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_werner.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_werner.png",
+      "imgKind": "stand",
+      "answer": "维尔纳",
+      "aliases": [
+        "Werner"
+      ],
+      "hint1": "【SSR】手游·第三部 · 西格玛本源 · 沉稳锐利",
+      "hint2": "名字共 3 个字，首字为「维」",
+      "explanation": "西格玛找回真名后的本来姿态，剑技更加纯粹凌厉，与玛丽安蒂尔共同续写跨越时代的誓言。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_123429e3",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_mariandel.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_mariandel.png",
+      "imgKind": "stand",
+      "answer": "玛丽安蒂尔",
+      "aliases": [
+        "Mariandel"
+      ],
+      "hint1": "【SSR】手游·第三部 · 拉姆达本源 · 圣洁深情",
+      "hint2": "名字共 5 个字，首字为「玛」",
+      "explanation": "拉姆达在成为实验体之前的本名与本源形态，承载着最纯粹的生命魔力与对西格玛的深沉羁绊。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_491365db",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_saintess_ark.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_saintess_ark.png",
+      "imgKind": "stand",
+      "answer": "方舟圣女",
+      "aliases": [
+        "Saintess of the Ark"
+      ],
+      "hint1": "【SSR】手游·第三部 · 光之圣女 · 虔诚坚定",
+      "hint2": "名字共 4 个字，首字为「方」",
+      "explanation": "守护古代方舟遗产的神圣少女，肩负着延续人类火种与抵抗暗潮侵蚀的重大使命。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_44b5aad8",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_lovina.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_lovina.png",
+      "imgKind": "stand",
+      "answer": "洛维娜大帝",
+      "aliases": [
+        "洛维奈尔大帝",
+        "洛维娜",
+        "Emperor Lovina"
+      ],
+      "hint1": "【SSR】手游·第三部 · 雄霸天下、冷峻深沉、盖尔帕伊斯帝王",
+      "hint2": "名字共 5 个字，首字为「洛」",
+      "explanation": "统领盖尔帕伊斯大陆强盛帝国的传奇君主，兼具无双武艺与深远谋略，为打破神明对人类的枷锁不惜掀起惊天变革。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_5942f9ac",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_incarnate.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_incarnate.png",
+      "imgKind": "stand",
+      "answer": "神降者",
+      "aliases": [
+        "Apotheosis"
+      ],
+      "hint1": "【SSR】手游·第三部 · 神性容器 · 高傲神圣",
+      "hint2": "名字共 3 个字，首字为「神」",
+      "explanation": "承载古代神明意志降临人间的绝强战士，能够自由切换神圣与混沌姿态，在盖尔帕伊斯掀起席卷大陆的风暴。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_1c7a84bc",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_kaguya.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_kaguya.png",
+      "imgKind": "stand",
+      "answer": "辉夜",
+      "aliases": [
+        "Kaguya"
+      ],
+      "hint1": "【SSR】手游·第三部 · 月宫少女 · 娇俏机敏",
+      "hint2": "名字共 2 个字，首字为「辉」",
+      "explanation": "精通牌局与策略博弈的东方少女，行事灵动俏皮，总能出其不意地瓦解强敌攻势。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_3f64442f",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_oboro.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_oboro.png",
+      "imgKind": "stand",
+      "answer": "胧",
+      "aliases": [
+        "Oboro"
+      ],
+      "hint1": "【SSR】手游·第三部 · 东方龙使 · 孤高沉静",
+      "hint2": "名字共 1 个字，首字为「胧」",
+      "explanation": "身负东方神龙之力的神秘青年，平时寡言少语，一旦觉醒龙魂便能爆发出撼动天地的力量。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_0b91ff5c",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_azusa.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_azusa.png",
+      "imgKind": "stand",
+      "answer": "梓",
+      "aliases": [
+        "Azusa"
+      ],
+      "hint1": "【SSR】手游·第三部 · 东方巫女 · 清冷端庄",
+      "hint2": "名字共 1 个字，首字为「梓」",
+      "explanation": "来自东方神秘古国的巫女兼武道家，能将灵力与刚猛拳脚完美结合，性格沉稳温柔。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_307f1a59",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_rostam.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_rostam.png",
+      "imgKind": "stand",
+      "answer": "洛斯塔姆",
+      "aliases": [
+        "Lostham"
+      ],
+      "hint1": "【SSR】手游·第三部 · 钩锁大师 · 洒脱不羁",
+      "hint2": "名字共 4 个字，首字为「洛」",
+      "explanation": "擅长使用钩锁穿梭地形的自由冒险家，性格乐观豪爽，最讨厌被规则束缚。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_ed480c00",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_ymir.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_ymir.png",
+      "imgKind": "stand",
+      "answer": "尤弥尔",
+      "aliases": [
+        "Ymir"
+      ],
+      "hint1": "【SSR】手游·第三部 · 霜焰守卫 · 伟岸厚重",
+      "hint2": "名字共 3 个字，首字为「尤」",
+      "explanation": "继承太古巨人之力的宏伟战士，身躯如山岳般不可撼动，是战场上最令人安心的巨盾。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_7c24b89e",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_grenshiel.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_grenshiel.png",
+      "imgKind": "stand",
+      "answer": "格伦希尔",
+      "aliases": [
+        "Grenshiel"
+      ],
+      "hint1": "【SSR】手游·第三部 · 苍穹女杰 · 英姿飒爽",
+      "hint2": "名字共 4 个字，首字为「格」",
+      "explanation": "盖尔帕伊斯反抗与守护阵营的核心领袖，精通宏大战略与空战突击，以坚韧信念带领伙伴迎战强敌。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_12719432",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_true_zerida.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_true_zerida.png",
+      "imgKind": "stand",
+      "answer": "初真泽瑞达",
+      "aliases": [
+        "SP泽瑞达",
+        "初真",
+        "Pure Zerida"
+      ],
+      "hint1": "【SSR】手游·新章 · 本真魔剑 · 纯澈新生",
+      "hint2": "名字共 5 个字，首字为「初」",
+      "explanation": "褪去毁灭诅咒、回归最初纯真模样的泽瑞达全新形态。她带着与马修及伙伴们共同珍藏的温暖记忆，以崭新姿态守护所爱之人。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_67ebac39",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_isolde.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_isolde.png",
+      "imgKind": "stand",
+      "answer": "伊索尔德",
+      "aliases": [
+        "Isolde"
+      ],
+      "hint1": "【SSR】手游·新章 · 托伊瓦尔传奇女将",
+      "hint2": "名字共 4 个字，首字为「伊」",
+      "explanation": "托伊瓦尔大陆极具威望的传奇女性强者，剑意深沉，在奥兹古斯帝国与各方势力的暗流中背负着古老誓言，与宰相杰斯展开理念交锋。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_48f66049",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_tyrantel.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_tyrantel.png",
+      "imgKind": "stand",
+      "answer": "泰兰提尔",
+      "aliases": [
+        "Tyrantel"
+      ],
+      "hint1": "【SSR】手游·新章 · 奥兹古斯帝国皇帝",
+      "hint2": "名字共 4 个字，首字为「泰」",
+      "explanation": "身负屠龙命脉与百年诅咒的奥兹古斯开国君主，攻破王宫斩杀罪人王、直接拉开第四部战局，为帝国存亡不惜以铁腕行事。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_a1caf3a6",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_tabris.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_tabris.png",
+      "imgKind": "stand",
+      "answer": "塔布莉丝",
+      "aliases": [
+        "Tabres"
+      ],
+      "hint1": "【SSR】手游·新章 · 塞布里克阵营核心",
+      "hint2": "名字共 4 个字，首字为「塔」",
+      "explanation": "曾为塞布里克王子艾维斯的未婚妻，率领「艾姆索斯」对抗阴谋、追查托伊瓦尔古代遗迹的真相。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_58f0caf9",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_leah.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_leah.png",
+      "imgKind": "stand",
+      "answer": "蕾雅",
+      "aliases": [
+        "Reah"
+      ],
+      "hint1": "【SSR】手游·新章 · 治愈圣女 · 纯善坚强",
+      "hint2": "名字共 2 个字，首字为「蕾」",
+      "explanation": "温柔而充满韧性的治愈系少女，用无私的祈祷守护受伤的战友。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_f35280ed",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_enya.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_enya.png",
+      "imgKind": "stand",
+      "answer": "恩雅",
+      "aliases": [
+        "Enya"
+      ],
+      "hint1": "【SSR】手游·新章 · 幻梦歌者 · 温润神秘",
+      "hint2": "名字共 2 个字，首字为「恩」",
+      "explanation": "拥有澄澈灵力的女性魔导士，擅长以星光幻术抚慰伤痛、逆转局势。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_da72c706",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_nonolin.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_nonolin.png",
+      "imgKind": "stand",
+      "answer": "诺诺琳",
+      "aliases": [
+        "Nornorin"
+      ],
+      "hint1": "【SSR】手游·新章 · 灵动少女 · 古灵精怪",
+      "hint2": "名字共 3 个字，首字为「诺」",
+      "explanation": "性格活泼可爱的少女战士，在残酷的新章战火中带来一抹轻快亮色。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_56173053",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "SSR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_broken_wing.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_broken_wing.png",
+      "imgKind": "stand",
+      "answer": "断翼鸟",
+      "aliases": [
+        "Broken-winged Bird"
+      ],
+      "hint1": "【SSR】手游·新章 · 绯红之翼 · 哀婉孤绝",
+      "hint2": "名字共 3 个字，首字为「断」",
+      "explanation": "背负残缺羽翼与沉重宿命的神秘少女（Hibiscus），即便身陷绝境仍渴望冲破牢笼、重获自由。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "f_lm_3847ba10",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "LLR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_llr_imelda.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_llr_imelda.png",
+      "imgKind": "stand",
+      "answer": "冰渊凌御者",
+      "aliases": [
+        "LLR伊梅尔达",
+        "冰渊",
+        "Sovereign of the Ice Abyss"
+      ],
+      "hint1": "【LLR】LLR 典藏形态 · 绝对零度、女皇威仪、伊梅尔达平行形态",
+      "hint2": "名字共 5 个字，首字为「冰」",
+      "explanation": "手游首位 LLR 典藏英雄，帝国冰龙将军伊梅尔达在平行时空中彻底驾驭冰渊之力的至高形态。她端坐寒冰王座，以冻结万物的绝对威严统御帝国铁骑。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_52690726",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "LLR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_llr_defier.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_llr_defier.png",
+      "imgKind": "stand",
+      "answer": "辉黯逆命者",
+      "aliases": [
+        "辉黯",
+        "Heaven Defier"
+      ],
+      "hint1": "【LLR】LLR 典藏形态 · 光暗并驭、逆天改命、2025年LLR典藏",
+      "hint2": "名字共 5 个字，首字为「辉」",
+      "explanation": "手游 2025 年 10 月推出的 LLR 典藏英雄，同时驾驭光暗两股力量，在战场上以双生形态切换打法。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_c690624e",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "LLR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_llr_chris.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_llr_chris.png",
+      "imgKind": "stand",
+      "answer": "辉耀圣召使",
+      "aliases": [
+        "LLR克丽丝",
+        "辉耀",
+        "Brightsummoner"
+      ],
+      "hint1": "【LLR】LLR 典藏形态 · 圣光浩瀚、慈悲威严、克丽丝平行形态",
+      "hint2": "名字共 5 个字，首字为「辉」",
+      "explanation": "初代女主克丽丝的 LLR 典藏形态，化身承载女神无尽辉耀之力的圣召使，以宏大圣光与治愈奇迹庇护光辉军团。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_19159f6e",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "LLR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_llr_omnimagus.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_llr_omnimagus.png",
+      "imgKind": "stand",
+      "answer": "秘法全知者",
+      "aliases": [
+        "秘法",
+        "Omnimagus"
+      ],
+      "hint1": "【LLR】LLR 典藏形态 · 洞悉万象、守望海天、2026年10月LLR",
+      "hint2": "名字共 5 个字，首字为「秘」",
+      "explanation": "手游 2026 年 10 月最新实装的 LLR 典藏英雄（CV：佐藤美由希）。官方设定为“伫立海天交界之巅，以赐福之力守望世间安宁”，掌控缔造与全视两重至高秘法。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_3a84806b",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "LLR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_llr_tidal.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_llr_tidal.png",
+      "imgKind": "stand",
+      "answer": "骁浪驭虹使",
+      "aliases": [
+        "骁浪",
+        "Tidal Vindicator"
+      ],
+      "hint1": "【LLR】LLR 典藏形态 · 豪迈乘风、御浪破敌、2026年LLR典藏",
+      "hint2": "名字共 5 个字，首字为「骁」",
+      "explanation": "手游 2026 年 5 月登场的 LLR 典藏英雄，主打高机动突进与破阵爆发。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_15e84dee",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "LLR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_llr_vargas.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_llr_vargas.png",
+      "imgKind": "stand",
+      "answer": "炎龙破灭者",
+      "aliases": [
+        "LLR巴尔加斯",
+        "炎龙",
+        "Dragonslayer"
+      ],
+      "hint1": "【LLR】LLR 典藏形态 · 焚天怒焰、铁血不屈、巴尔加斯平行形态",
+      "hint2": "名字共 5 个字，首字为「炎」",
+      "explanation": "帝国炎龙将军巴尔加斯的 LLR 典藏形态。他身披焚天炎龙战甲，以毁天灭地的烈焰战意与钢铁意志守护所爱之人，尽显帝国第一猛将的巅峰荣光。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "f_lm_1c193e4e",
+      "era": "LM",
+      "type": "face",
+      "inputMode": "fill",
+      "rarity": "LLR",
+      "tier": "core",
+      "prompt": "辨认这位核心角色 / 神祇，输入其中文名：",
+      "imgs": [
+        {
+          "label": "手游立绘",
+          "src": "assets/media/stand_llr_phantom.png",
+          "kind": "stand"
+        }
+      ],
+      "img": "assets/media/stand_llr_phantom.png",
+      "imgKind": "stand",
+      "answer": "幽瞳幻惑使",
+      "aliases": [
+        "幽瞳",
+        "Gazesuccubus"
+      ],
+      "hint1": "【LLR】LLR 典藏形态 · 暗黑典藏形态 · 妖冶魅惑",
+      "hint2": "名字共 5 个字，首字为「幽」",
+      "explanation": "手游 2025 年登场的 LLR 典藏英雄（弗拉基亚典藏形态），擅长换位再动，把敌方强化转为弱化，也能顺手替队友解围。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "k_ex_urushihara",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "奠定《梦幻模拟战》经典五部曲「华丽垫肩、锐利线条与古典奇幻浪漫感」视觉基因的灵魂画师是谁？",
+      "answer": "漆原智志",
+      "aliases": [
+        "漆原",
+        "Satoshi Urushihara"
+      ],
+      "hint1": "日本著名动画与游戏人设画师，经典五代灵魂视觉担当",
+      "hint2": "名字共 4 个字，姓「漆原」",
+      "explanation": "漆原智志的笔触几乎等同于老玩家对《梦战》的第一视觉记忆——华丽垫肩、修长凌厉的人物线条与浓郁的 90 年代日式奇幻浪漫气质。",
+      "link": "#arts",
+      "level": "T0"
+    },
+    {
+      "id": "k_ex_iwadare",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "为《梦幻模拟战》经典五代及手游谱写《Knights Errant》《Leon》等燃魂战棋配乐的传奇作曲家是谁？",
+      "answer": "岩垂德行",
+      "aliases": [
+        "岩垂",
+        "Noriyuki Iwadare"
+      ],
+      "hint1": "日本知名游戏作曲家，也负责《格兰蒂亚》《逆转裁判》等配乐",
+      "hint2": "名字共 4 个字，姓「岩垂」",
+      "explanation": "岩垂德行用充满英雄气概的铜管、摇滚电吉他与交响旋律，塑造了《梦战》极具辨识度的听觉灵魂。",
+      "link": "#arts",
+      "level": "T0"
+    },
+    {
+      "id": "k_ex_langrisser",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "贯穿全系列、由英雄灵魂铸就并受光之女神庇护的「圣剑」叫什么名字？",
+      "answer": "兰古利萨",
+      "aliases": [
+        "圣剑兰古利萨",
+        "Langrisser"
+      ],
+      "hint1": "也是游戏英文原名《Langrisser》的音译",
+      "hint2": "中文名共 4 个字，首字为「兰」",
+      "explanation": "圣剑兰古利萨在《梦战 III》中由英雄齐格哈特的灵魂与破邪之剑铸成，是光辉后裔代代相传的守护象征。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "k_ex_alhazard",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "与圣剑相对、象征混沌之神力量的「魔剑」叫什么名字？",
+      "answer": "阿鲁哈萨托",
+      "aliases": [
+        "魔剑阿鲁哈萨托",
+        "阿鲁哈萨特",
+        "Alhazard"
+      ],
+      "hint1": "波赞鲁世代追寻的混沌之剑，在手游第一部还化形为少女泽瑞达",
+      "hint2": "中文名共 5 个字，首字为「阿」",
+      "explanation": "魔剑阿鲁哈萨托是混沌之神卡奥斯力量的具象载体，与圣剑兰古利萨共同构成《梦战》的双剑母题。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "k_ex_lushiris",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "庇护艾露萨莉亚大陆、并在历代开局主持「女神问答」的光之女神叫什么名字？",
+      "answer": "露茜莉丝",
+      "aliases": [
+        "露西莉丝",
+        "露希莉丝",
+        "Lushiris"
+      ],
+      "hint1": "光辉军团信仰的女神，与混沌之神卡奥斯相对",
+      "hint2": "中文名共 4 个字，首字为「露」",
+      "explanation": "光之女神露茜莉丝代表秩序与守护，每代开局的「女神问答」正是她对执剑者的试炼。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "k_ex_chaos",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "与光之女神对立、借暗之王子波赞鲁之手不断在大陆挑起战乱的混沌之神叫什么名字？",
+      "answer": "卡奥斯",
+      "aliases": [
+        "卡欧斯",
+        "Chaos"
+      ],
+      "hint1": "英文即混沌 Chaos 的音译",
+      "hint2": "中文名共 3 个字，首字为「卡」",
+      "explanation": "混沌之神卡奥斯主张在毁灭与混乱中催生进化，是魔剑阿鲁哈萨托与历代黑暗势力的幕后源头。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "k_ex_jessica",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "贯穿《梦战》全系列、凭借转生术跨越千年守护圣剑秘密的光之大魔导师是谁？",
+      "answer": "杰西卡",
+      "aliases": [
+        "洁西卡",
+        "Jessica"
+      ],
+      "hint1": "埃格贝尔特昔日的导师，手游中还有「幼年杰西卡」形态",
+      "hint2": "中文名共 3 个字，首字为「杰」",
+      "explanation": "大魔导师杰西卡凭借转生术跨越数百年，从三代到五代再到手游持续引导光辉后裔，与波赞鲁形成镜像对照。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "k_l1_warsong",
+      "era": "L1",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "1991 年世嘉 MD 初代《梦幻模拟战》在欧美市场发行时使用的英文标题是什么？",
+      "answer": "Warsong",
+      "aliases": [
+        "War song",
+        "战歌"
+      ],
+      "hint1": "直译为「战歌」，7 个英文字母",
+      "hint2": "以字母 W 开头（Wars...）",
+      "explanation": "1991 年初代 MD 版在北美以《Warsong》之名发行，积累了第一批海外战棋核心粉丝。",
+      "link": "#timeline",
+      "level": "T1"
+    },
+    {
+      "id": "k_l2_der",
+      "era": "L2",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "1995 年登陆 SFC、首次引入「光辉 / 帝国 / 黑暗 / 独立」四条阵营路线的二代重编版叫什么名字？",
+      "answer": "Der Langrisser",
+      "aliases": [
+        "Der",
+        "德尔兰古利萨",
+        "德尔"
+      ],
+      "hint1": "在 Langrisser 前加了一个德语定冠词（3 个字母）",
+      "hint2": "以 Der 开头",
+      "explanation": "《Der Langrisser》打破了原版 MD 二代的单线叙事，允许主角自由倒戈或自立为王，被奉为日式战棋多线叙事的里程碑。",
+      "link": "#timeline",
+      "level": "T1"
+    },
+    {
+      "id": "k_lm_zlong",
+      "era": "LM",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "2018 年推出长青战棋手游《梦幻模拟战》、让沉寂近二十年的经典 IP 重回大众视野的研发商是哪家公司？",
+      "answer": "紫龙游戏",
+      "aliases": [
+        "紫龙",
+        "紫龙互娱",
+        "Zlongame",
+        "BlackJack Studio"
+      ],
+      "hint1": "旗下 BlackJack Studio 打造的经典战棋手游",
+      "hint2": "中文简称 2 或 4 个字，首字为「紫」",
+      "explanation": "2018 年紫龙游戏推出的《梦幻模拟战》手游完整保留了兵种克制与带兵战棋体验，成为老 IP 手游化的长青标杆。",
+      "link": "#timeline/work-15",
+      "level": "T0"
+    },
+    {
+      "id": "k_ex_ryonagi",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "2019 年《梦幻模拟战 I & II》现代重制版中，接替漆原智志绘制全新现代风立绘的日本画师是谁？",
+      "answer": "凪良",
+      "aliases": [
+        "Ryo Nagi",
+        "Nagi Ryo",
+        "凪良老师"
+      ],
+      "hint1": "曾担任《魔塔大陆》《火焰纹章》卡牌等作品插画师",
+      "hint2": "中文名共 2 个字，首字为「凪」",
+      "explanation": "重制版启用凪良重绘人设引发老玩家广泛讨论，官方最终保留了切换漆原智志经典原画的经典模式。",
+      "link": "#arts",
+      "level": "T1"
+    },
+    {
+      "id": "k_ex_knights_errant",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "【听音填空】岩垂德行为《梦幻模拟战 II》创作、被无数玩家奉为最经典玩家回合战歌的曲目英文名是？",
+      "answer": "Knights Errant",
+      "aliases": [
+        "游侠骑士",
+        "骑士",
+        "Knight Errant"
+      ],
+      "hint1": "直译为「游侠骑士」，两个英文单词（K... E...）",
+      "hint2": "首词 Knights，次词 Errant",
+      "explanation": "《Knights Errant》是《梦战 II》最具代表性的玩家回合 BGM，也是岩垂德行最脍炙人口的战棋名曲之一。",
+      "link": "#arts",
+      "audio": "assets/audio/aud_733c71eb28.mp3",
+      "level": "T1"
+    },
+    {
+      "id": "k_ex_leon_bgm",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "《梦战 II》中，每当青龙骑士团出击时响起、以团长名字命名的传奇敌方回合曲叫什么？",
+      "answer": "Leon",
+      "aliases": [
+        "利昂",
+        "里昂"
+      ],
+      "hint1": "直接以「大陆第一骑士」的英文名命名，共 4 个字母",
+      "hint2": "以 L 开头（L...）",
+      "explanation": "岩垂德行谱写的《Leon》以凌厉悲壮的旋律刻画了青龙骑士团的压迫感与利昂的骑士孤傲。",
+      "link": "#arts",
+      "level": "T1"
+    },
+    {
+      "id": "k_ex_aniki_origin",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "《梦幻模拟战》系列经久不衰的「兄贵健身房」隐藏彩蛋，源自同一发行商旗下的哪部著名恶搞射击游戏？",
+      "answer": "超兄贵",
+      "aliases": [
+        "Cho Aniki",
+        "兄贵"
+      ],
+      "hint1": "以夸张肌肉猛男与魔性配乐闻名的经典作品，中文 3 个字",
+      "hint2": "首字为「超」",
+      "explanation": "美赛亚（Masaya）将自家《超兄贵》的肌肉硬汉彩蛋埋入《梦战 II》隐藏关，演变成全系列最具生命力的玩家文化符号。",
+      "link": "#muscle",
+      "audio": "assets/audio/aud_16dfff0b64.mp3",
+      "level": "T1"
+    },
+    {
+      "id": "k_ex_masaya",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "1991–1998 年间负责《梦幻模拟战》经典五部曲发行、与 Career Soft 共同缔造战棋黄金时代的传奇品牌是？",
+      "answer": "美赛亚",
+      "aliases": [
+        "Masaya",
+        "NCS",
+        "NCS/Masaya",
+        "美赛亚游戏"
+      ],
+      "hint1": "英文名 Masaya（母公司 NCS），同时也是《超兄贵》的发行品牌",
+      "hint2": "中文译名 3 个字，首字为「美」",
+      "explanation": "NCS / Masaya（美赛亚）是 90 年代日式硬派动作与战棋的代表性品牌，《梦战》五代皆诞生于其麾下。",
+      "link": "#timeline",
+      "level": "T1"
+    },
+    {
+      "id": "k_ex_careersoft",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "操刀《梦战》经典五部曲核心开发、后来另立门户并打造精神续作《梦幻骑士（Growlanser）》的工作室叫什么？",
+      "answer": "Career Soft",
+      "aliases": [
+        "CareerSoft",
+        "卡里尔",
+        "卡里尔软件"
+      ],
+      "hint1": "意为「职业软件」，两个英文单词（C... S...），后并入 Atlus",
+      "hint2": "首词 Career，次词 Soft",
+      "explanation": "Career Soft 核心班底（高田慎二郎、叶月阳等）离开美赛亚后继续与漆原智志、岩垂德行合作，推出了精神续作《梦幻骑士》系列。",
+      "link": "#timeline",
+      "level": "T2"
+    },
+    {
+      "id": "k_ex_blackjack",
+      "era": "LM",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "紫龙游戏旗下负责研发《梦幻模拟战》手游、并陆续推出《天地劫：幽城再临》《钢岚》的知名战棋工作室英文名（或中文简称）是？",
+      "answer": "BlackJack Studio",
+      "aliases": [
+        "黑杰克",
+        "黑杰克工作室",
+        "BlackJack",
+        "Blackjack Studio"
+      ],
+      "hint1": "俗称「黑杰克工作室」，专攻硬核战棋赛道的国内顶级团队",
+      "hint2": "英文以 BlackJack 开头，中文简称「黑杰克」",
+      "explanation": "BlackJack Studio（黑杰克工作室）凭借《梦战》手游一战成名，奠定了国内硬核战棋研发的标杆地位。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "k_l1_md",
+      "era": "L1",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "1991 年初代《梦幻模拟战》与 1994 年原版《梦战 II》最早登陆的世嘉 16 位家用游戏机简称是？",
+      "answer": "MD",
+      "aliases": [
+        "Mega Drive",
+        "世嘉MD",
+        "Genesis",
+        "Sega Genesis"
+      ],
+      "hint1": "世嘉经典 16 位主机，北美称 Genesis，国内玩家惯称两个字母简称",
+      "hint2": "两个英文字母（M...）",
+      "explanation": "世嘉 Mega Drive（MD）凭借出色的芯片合成音与机能，成为初代与二代《梦战》诞生的传奇摇篮。",
+      "link": "#arcade",
+      "level": "T1"
+    },
+    {
+      "id": "k_l3_ss",
+      "era": "L3",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "1996–1998 年《梦幻模拟战 III》《IV》《V》三部经典正传首发的世嘉 32 位主机简称（或中文俗称）是？",
+      "answer": "SS",
+      "aliases": [
+        "世嘉土星",
+        "土星",
+        "Sega Saturn",
+        "Saturn"
+      ],
+      "hint1": "与初代 PS 分庭抗礼的 32 位主机，中文俗称「土星」",
+      "hint2": "两个相同英文字母（S...）或中文「土星」",
+      "explanation": "世嘉土星（Sega Saturn / SS）承载了《梦战 III / IV / V》完整三部曲的首发历史，是老玩家心中最具情怀的主机之一。",
+      "link": "#arcade",
+      "level": "T1"
+    },
+    {
+      "id": "k_ex_sea_of_sword",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "prompt": "紫龙与官方公布的《梦幻模拟战》全新正统续作，其中文副标题叫什么？",
+      "answer": "剑之海",
+      "aliases": [
+        "梦战剑之海",
+        "梦战·剑之海",
+        "梦幻模拟战剑之海"
+      ],
+      "hint1": "本站首页主视觉与配乐所呈现的全新续作名，中文 3 个字",
+      "hint2": "首字为「剑」",
+      "explanation": "《梦战·剑之海》以「剑之海」与沙漠王国王子「无名者」、刺客统帅「伊塔」开启系列面向新时代的全新篇章。",
+      "link": "#overview",
+      "audio": "assets/audio/aud_08e2e2a9a8.mp3",
+      "level": "T0"
+    },
+    {
+      "id": "s_ex_elsallia",
+      "era": "EX",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 I / II / III》以及手游第一部主线发生的核心大陆叫什么名字？",
+      "options": [
+        "艾露萨莉亚大陆",
+        "耶雷斯大陆",
+        "托伊瓦尔大陆",
+        "克里姆索兰达"
+      ],
+      "answerIndex": 0,
+      "explanation": "艾露萨莉亚大陆是《梦战》最经典的叙事舞台，巴尔迪亚、雷卡尔特、卡尔萨斯均坐落于此。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "s_l4_yeless",
+      "era": "L4",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦幻模拟战 IV》与《梦幻模拟战 V》将故事舞台从艾露萨莉亚转移到了哪片新大陆？",
+      "options": [
+        "耶雷斯大陆",
+        "艾露萨莉亚大陆",
+        "托伊瓦尔大陆",
+        "浮空大陆拉卡斯"
+      ],
+      "answerIndex": 0,
+      "explanation": "四代与五代把视野从艾露萨莉亚拓展至全新的耶雷斯大陆，展开兰迪乌斯与西格玛两代人的史诗。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_lm_toival",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "手游主线第四部「门扉彼端」中，罗兰、普蕾茜亚、安德里奥展开冒险的新大陆叫什么？",
+      "options": [
+        "托伊瓦尔大陆",
+        "艾露萨莉亚大陆",
+        "耶雷斯大陆",
+        "巴拉鲁群岛"
+      ],
+      "answerIndex": 0,
+      "explanation": "手游第四部「门扉彼端」将舞台推向全新的托伊瓦尔大陆，开启新主角团篇章。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "s_l1_nations",
+      "era": "L1",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "初代《梦幻模拟战 I》的两大核心交战国分别是雷丁所属的王国与狄高斯皇帝统治的帝国，它们是？",
+      "options": [
+        "巴尔迪亚王国 与 达尔希斯帝国",
+        "卡尔萨斯王国 与 雷卡尔特帝国",
+        "卡昆西斯王国 与 雷吉奥斯联邦",
+        "拉卡斯王国 与 利古利亚帝国"
+      ],
+      "answerIndex": 0,
+      "explanation": "初代围绕巴尔迪亚王国遭达尔希斯帝国奇袭灭国、雷丁流亡复国并封印波赞鲁展开。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "s_l2_nations",
+      "era": "L2",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦幻模拟战 II》中，巴恩哈特建立的强大军事帝国与雪莉所属的王国分别是？",
+      "options": [
+        "雷卡尔特帝国 与 卡尔萨斯王国",
+        "达尔希斯帝国 与 巴尔迪亚王国",
+        "利古利亚帝国 与 拉卡斯王国",
+        "雷吉奥斯联邦 与 卡昆西斯王国"
+      ],
+      "answerIndex": 0,
+      "explanation": "二代以雷卡尔特帝国的扩张野心为导火索，雪莉出身的卡尔萨斯王国与光辉军团共同迎战帝国四将军。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "s_l3_nations",
+      "era": "L3",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦幻模拟战 III》中，迪哈尔特所属的浮空城王国与亚鲁特缪拉效忠的帝国分别是？",
+      "options": [
+        "拉卡斯王国 与 利古利亚帝国",
+        "巴尔迪亚王国 与 达尔希斯帝国",
+        "卡昆西斯王国 与 雷吉奥斯联邦",
+        "卡尔萨斯王国 与 雷卡尔特帝国"
+      ],
+      "answerIndex": 0,
+      "explanation": "三代发生在拉卡斯王国与利古利亚帝国的旷日大战中，战后迪哈尔特建立的正是后世的巴尔迪亚王国。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l4_nations",
+      "era": "L4",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦幻模拟战 IV》中，安洁丽娜与雪露法妮尔双子公主所属的王国，以及基扎洛夫掌权的势力分别是？",
+      "options": [
+        "卡昆西斯王国 与 雷吉奥斯联邦",
+        "巴尔迪亚王国 与 达尔希斯帝国",
+        "卡尔萨斯王国 与 雷卡尔特帝国",
+        "拉卡斯王国 与 巴拉鲁王国"
+      ],
+      "answerIndex": 0,
+      "explanation": "四代围绕耶雷斯大陆上卡昆西斯王国与雷吉奥斯联邦的冲突展开，基扎洛夫在幕后借战火推行魔导实验。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l1_1",
+      "era": "L1",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦幻模拟战 I》开场，雷丁被迫逃离巴尔迪亚王城并踏上复国之路的直接原因是？",
+      "options": [
+        "达尔希斯突袭王城，父王战死且圣剑失落",
+        "波赞鲁率魔族正面破城并俘虏巴尔迪亚国王",
+        "光之神殿内乱致圣剑封印松动，雷丁南下求援",
+        "卡尔萨斯联军背弃盟约夜间奇袭巴尔迪亚边境"
+      ],
+      "answerIndex": 0,
+      "explanation": "初代故事以达尔希斯帝国奇袭巴尔迪亚王城开篇，国王伊尔扎克殿后战死，雷丁在沃尔科夫护送下突围，随后开启复国与封印波赞鲁之战。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "s_l1_2",
+      "era": "L1",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "初代《梦战 I》中，达尔希斯帝国皇帝狄高斯夺取圣剑兰古利萨，背后真正的操盘者是谁？",
+      "options": [
+        "暗之王子波赞鲁",
+        "帝国皇帝巴恩哈特",
+        "魔导军师埃格贝尔特",
+        "帝国元帅亚鲁特缪拉"
+      ],
+      "answerIndex": 0,
+      "explanation": "波赞鲁在幕后蛊惑达尔希斯皇帝狄高斯，借帝国之手夺取圣剑、挑起战火，以谋求解除魔剑阿鲁哈萨托与卡奥斯的封印。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "s_l1_3",
+      "era": "L1",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "关于初代人物关系，下列哪一项是准确的？",
+      "options": [
+        "兰斯是达尔希斯帝国骑士，最初与雷丁敌对，后与光辉军团联手",
+        "克丽丝是巴尔迪亚王室旁支公主，自幼在王城随沃尔科夫习剑",
+        "娜姆是达尔希斯帝国飞骑统帅，在复国战中途倒戈加入雷丁",
+        "杰西卡在初代才首次觉醒魔导之力，此前仅是普通见习神官"
+      ],
+      "answerIndex": 0,
+      "explanation": "兰斯身为达尔希斯帝国亲卫队骑士、飞骑统帅，起初奉命追击雷丁，看清幕后阴谋后选择并肩作战，后来也与娜姆走到一起。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "s_l1_4",
+      "era": "L1",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "在初代《梦战 I》中，护送雷丁从沦陷的巴尔迪亚王城突围、最后壮烈牺牲的剑术导师是？",
+      "options": [
+        "剑术导师沃尔科夫",
+        "王国老将阿伦卿",
+        "飞骑统帅兰斯卿",
+        "炎龙团长巴尔加斯"
+      ],
+      "answerIndex": 0,
+      "explanation": "老骑士沃尔科夫是雷丁的剑术恩师，在开篇突围战中舍身断后，成为雷丁成长为真正王者的重要转折。",
+      "link": "#world",
+      "level": "T2"
+    },
+    {
+      "id": "s_l2_1",
+      "era": "L2",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 II》中，艾尔文卷入大陆战争的起点是哪一事件？",
+      "options": [
+        "在萨尔拉斯村阻击青龙骑士团、营救光之巫女莉亚娜",
+        "护送卡尔萨斯公主雪莉突破炎龙兵团的边境封锁",
+        "受杰西卡委托前往古代神殿调查魔剑封印异动",
+        "在巴尔迪亚旧址遭遇波赞鲁并意外唤醒圣剑共鸣"
+      ],
+      "answerIndex": 0,
+      "explanation": "二代开篇即经典的「萨尔拉斯村」遭遇战：海恩向流浪剑士艾尔文求援，两人迎战前来捉拿光之巫女莉亚娜的帝国军。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "s_l2_2",
+      "era": "L2",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 II》中，巴恩哈特皇帝与波赞鲁联手、追捕光之巫女莉亚娜的真正目的是什么？",
+      "options": [
+        "借巫女之力解封魔剑，以绝对武力统一大陆",
+        "借光之巫女血脉重铸圣剑，使其效忠帝国霸业",
+        "靠双子巫女共鸣开启通往耶雷斯大陆的传送门",
+        "用光之巫女魔力永久封印杰西卡瓦解卡尔萨斯"
+      ],
+      "answerIndex": 0,
+      "explanation": "巴恩哈特深感乱世无尽，企图借魔剑之力以铁腕一统艾露萨莉亚；而波赞鲁则借机谋划复活混沌之神卡奥斯，双方各怀鬼胎。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l2_3",
+      "era": "L2",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "下列哪位人物属于雷卡尔特帝国「四大军团长（帝国四将军）」之一？",
+      "options": [
+        "利昂（青龙骑士团）",
+        "兰斯（达尔希斯飞骑）",
+        "兰芳特（雷吉奥斯联邦）",
+        "亚鲁特缪拉（利古利亚帝国）"
+      ],
+      "answerIndex": 0,
+      "explanation": "雷卡尔特帝国四将军分别是青龙骑士团利昂、黑龙魔导士团埃格贝尔特、炎龙兵团巴尔加斯、冰龙兵团伊梅尔达。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "s_l2_4",
+      "era": "L2",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 II》中，光之巫女莉亚娜与暗之巫女拉娜的真实关系是？",
+      "options": [
+        "自幼失散的双胞胎姐妹，分别成为光暗巫女",
+        "同门师姐妹，均师从大魔导师杰西卡习法",
+        "分别由两大王国选出的当代光暗圣女继承人",
+        "由同一位古代巫女灵魂分化出的两个化身"
+      ],
+      "answerIndex": 0,
+      "explanation": "拉娜是莉亚娜的双胞胎姐姐，自幼被波赞鲁掳走并洗脑成为暗之巫女，姐妹二人的重逢是二代光辉线的重要情感节点。",
+      "link": "#characters",
+      "level": "T1"
+    },
+    {
+      "id": "s_l2_5",
+      "era": "L2",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "在《梦战 II》中，帝国黑龙魔导士团团长埃格贝尔特曾师从哪位人物？",
+      "options": [
+        "光之大魔导师杰西卡",
+        "暗之王子波赞鲁",
+        "雷吉奥斯元帅基扎洛夫",
+        "拉卡斯军师露娜"
+      ],
+      "answerIndex": 0,
+      "explanation": "埃格贝尔特原本是杰西卡的得意门生，因理念分歧转而以黑魔法辅佐巴恩哈特，师徒立场对立却又彼此理解。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_l2_6",
+      "era": "L2",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《Der Langrisser》中，四条阵营路线除「光辉」「帝国」「黑暗」外，第四条路线是？",
+      "options": [
+        "独立霸者线：不依附神魔帝国，凭自身意志开辟秩序",
+        "卡尔萨斯线：辅佐雪莉整合诸侯建立光辉联邦议会",
+        "魔导中立线：跟随杰西卡与埃格贝尔特共同销毁双剑",
+        "跨海远征线：放弃艾露萨莉亚渡海前往耶雷斯大陆"
+      ],
+      "answerIndex": 0,
+      "explanation": "独立霸者线是《Der》最具传奇色彩的路线：艾尔文拒绝向光辉、帝国与黑暗任何一方妥协，孤身斩断神魔枷锁。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l3_1",
+      "era": "L3",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "在全系列时间线中，《梦幻模拟战 III》处于什么历史位置？",
+      "options": [
+        "全系列最早的起源篇章，讲述圣剑兰古利萨的诞生与巴尔迪亚建国前史",
+        "紧接在《梦战 II》之后百余年、雷卡尔特帝国分裂后的新纪元",
+        "夹在《梦战 I》与《梦战 II》之间、交代光辉后裔衰落的中段补完",
+        "与《梦战 IV》同时发生、但在艾露萨莉亚另一侧展开的并行战史"
+      ],
+      "answerIndex": 0,
+      "explanation": "《梦战 III》是前传性质的起源篇，发生在初代数百年前，交代了圣剑兰古利萨如何铸就以及巴尔迪亚王室的由来。",
+      "link": "#world",
+      "level": "T0"
+    },
+    {
+      "id": "s_l3_2",
+      "era": "L3",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 III》的圣剑兰古利萨，其核心剑灵源自哪位牺牲的英雄？",
+      "options": [
+        "拉卡斯初代英雄齐格哈特牺牲后的战魂",
+        "巴尔迪亚初代国王伊尔扎克殿后的战魂",
+        "光之女神露茜莉丝赐予杰西卡的初生圣晶",
+        "从魔剑阿鲁哈萨托中剥离净化的光明半身"
+      ],
+      "answerIndex": 0,
+      "explanation": "圣剑兰古利萨是在破邪之剑的基础上，融入英雄齐格哈特的灵魂铸成，成为世代庇护光辉后裔的圣剑。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l3_3",
+      "era": "L3",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 III》中，浮空城突袭后扛起反抗利古利亚帝国大旗的年轻骑士是谁？",
+      "options": [
+        "拉卡斯骑士迪哈尔特",
+        "巴尔迪亚王子雷丁",
+        "戈塔尔青年兰迪乌斯",
+        "改造实验体西格玛"
+      ],
+      "answerIndex": 0,
+      "explanation": "迪哈尔特在浮空城陷落后临危受命，与军师露娜、蒂亚莉丝等人集结力量，最终击败黑幕并奠定巴尔迪亚王国的基石。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l3_4",
+      "era": "L3",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 III》中，誓死追随利古利亚帝国元帅亚鲁特缪拉、甚至愿为唤醒被黑暗支配的他而舍身的女将是？",
+      "options": [
+        "帝国女副官法娜",
+        "巴拉鲁公主芙蕾雅",
+        "拉卡斯军师露娜",
+        "光之巫女索菲亚"
+      ],
+      "answerIndex": 0,
+      "explanation": "法娜对亚鲁特缪拉的深情与忠诚是三代最动人的悲剧情感线之一。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_l3_5",
+      "era": "L3",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 III》结束后，迪哈尔特与伙伴们建立的新王国正是初代雷丁所继承的哪个国家？",
+      "options": [
+        "巴尔迪亚王国",
+        "卡尔萨斯王国",
+        "卡昆西斯王国",
+        "达尔希斯帝国"
+      ],
+      "answerIndex": 0,
+      "explanation": "三代结尾串联起初代的血脉与建国史：迪哈尔特正是巴尔迪亚王室的先祖。",
+      "link": "#world",
+      "level": "T2"
+    },
+    {
+      "id": "s_l4_2",
+      "era": "L4",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 IV》中，在幕后挑起耶雷斯大陆战火、并秘密进行魔导人体改造实验的野心家是？",
+      "options": [
+        "联邦元帅基扎洛夫",
+        "帝国皇帝巴恩哈特",
+        "达尔希斯皇帝狄高斯",
+        "利古利亚元帅缪拉"
+      ],
+      "answerIndex": 0,
+      "explanation": "雷吉奥斯联邦元帅基扎洛夫是四代与五代共同的核心幕后黑手，他借战争敛权，并用人体改造制造了西格玛、拉姆达、欧米伽等实验体。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l4_3",
+      "era": "L4",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 IV》中，兰迪乌斯与蕾伽尔的关系以及两人卷入战争的起点是？",
+      "options": [
+        "戈塔尔村一起长大的义兄妹，因村庄遇袭踏上抗争",
+        "卡昆西斯王室流落民间的双生兄妹，因夺位被追杀",
+        "雷吉奥斯魔导研究所的同期实验体，联手出逃隐居",
+        "分属卡昆西斯与联邦军阵营，边境交锋后联手反抗"
+      ],
+      "answerIndex": 0,
+      "explanation": "兰迪乌斯与义妹蕾伽尔原本平静地生活在戈塔尔村，联邦军突袭村庄并掳走村民后，兰迪乌斯被迫举剑反抗，逐步揭开自己来自克里姆索尼亚血脉的身世。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_l4_4",
+      "era": "L4",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 IV》中，兰迪乌斯最终揭开的真实身世源自哪个神秘族群？",
+      "options": [
+        "古代克里姆索尼亚人（与五代维拉玖、雷因法鲁斯同源）",
+        "巴尔迪亚王室在二代战乱后渡海隐居的直系后裔",
+        "拉卡斯浮空城坠落后遗留的古代光之巫女血脉",
+        "由波赞鲁暗中培育、准备继承魔剑的新一代黑暗容器"
+      ],
+      "answerIndex": 0,
+      "explanation": "兰迪乌斯实为流落凡间的克里姆索尼亚后裔，这一设定直接为《梦战 V》的古代文明真相埋下伏笔。",
+      "link": "#world",
+      "level": "T2"
+    },
+    {
+      "id": "s_l4_5",
+      "era": "L4",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 IV》中，卡昆西斯王国的双子公主姐妹分别是哪两位？",
+      "options": [
+        "雪露法妮尔（姐）与安洁丽娜（妹）",
+        "光之巫女莉亚娜与暗之巫女拉娜",
+        "见习僧侣克丽丝与近卫骑士娜姆",
+        "巴拉鲁公主芙蕾雅与骑兵蒂亚莉丝"
+      ],
+      "answerIndex": 0,
+      "explanation": "雪露法妮尔温婉睿智擅长魔法，安洁丽娜英气好胜擅长近战水飞，姐妹二人是四代极具人气的双子公主。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_l5_1",
+      "era": "L5",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 V》的开场与系列以往的王道王子复国不同，主角西格玛最初的身份是？",
+      "options": [
+        "从基扎洛夫研究所逃出的失忆实验体 066",
+        "雷吉奥斯内战中幸存的卡昆西斯王室遗孤",
+        "克里姆索尼亚派往地表回收双剑的潜伏骑士",
+        "在耶雷斯边境以佣兵团长身份谋生的流浪剑士"
+      ],
+      "answerIndex": 0,
+      "explanation": "五代开篇极具科幻悬疑色彩：改造实验体 Σ（西格玛）与 Λ（拉姆达）在反抗者帮助下逃出研究所，在寻回记忆的过程中一步步直面世界真相。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "s_l5_2",
+      "era": "L5",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 V》作为经典五部曲的终章，对「圣剑与魔剑」乃至整个世界观给出了怎样的颠覆性揭示？",
+      "options": [
+        "双剑与神魔纷争背后源自古代星际文明与魔导科技",
+        "圣剑与魔剑本是同一太古兵器在浮空城大战一分为二",
+        "露茜莉丝与卡奥斯实为古代大魔导士精神分裂的投影",
+        "双剑之力每五百年会自动互换光暗属性维持大陆平衡"
+      ],
+      "answerIndex": 0,
+      "explanation": "五代大胆引入古代星际文明与魔导科技设定，揭示克里姆索尼亚人与双月、魔导树及双剑背后的深层因果，为经典五部曲画上收束句号。",
+      "link": "#world",
+      "level": "T2"
+    },
+    {
+      "id": "s_l5_3",
+      "era": "L5",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 V》中，西格玛与拉姆达被改造前的真实身份分别与哪段前尘有关？",
+      "options": [
+        "维尔纳与玛丽安蒂尔，原本是相爱却遭基扎洛夫拆散并改造的恋人",
+        "雷因法鲁斯与维拉玖在克里姆索兰达时代失散的同胞兄妹",
+        "兰迪乌斯与蕾伽尔在四代战后托付给魔导学院的直系后代",
+        "原属联邦军精英骑士团、因政变失败被抹除记忆的双子战友"
+      ],
+      "answerIndex": 0,
+      "explanation": "西格玛本名维尔纳，拉姆达本名玛丽安蒂尔，两人曾是彼此珍视的恋人，遭基扎洛夫抹去记忆改造成实验体，失忆后依然再度相爱。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_l5_4",
+      "era": "L5",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 V》中，与西格玛同出基扎洛夫改造计划、长期视其为宿敌的高速暗杀型改造人是？",
+      "options": [
+        "强化实验体欧米伽",
+        "改造首领阿尔法",
+        "改造实验体伊普西龙",
+        "暗黑镜像使徒维坦"
+      ],
+      "answerIndex": 0,
+      "explanation": "欧米伽是基扎洛夫制造的强力改造人，性格偏执狂傲，与西格玛在五代中多次交锋。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_l5_5",
+      "era": "L5",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦战 V》中，性格奔放的飞兵少女克拉蕾特继承了二代哪位人气角色的王室血脉？",
+      "options": [
+        "卡尔萨斯公主雪莉",
+        "光之巫女莉亚娜",
+        "冰龙女王伊梅尔达",
+        "巴拉鲁公主芙蕾雅"
+      ],
+      "answerIndex": 0,
+      "explanation": "克拉蕾特是雪莉的后裔，被老玩家亲切称为「落跑公主二世」。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_lm_1",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "《梦幻模拟战》手游第一部主线，发生在经典五部曲之后的哪一个时代节点？",
+      "options": [
+        "《梦战 V》完结约 150 年后的艾露萨莉亚大陆",
+        "《梦战 II》四线大战结束约 30 年后的重建时期",
+        "《梦战 III》浮空城坠落与初代建国之间的过渡期",
+        "《梦战 IV》与《梦战 V》之间并行的艾露萨莉亚线"
+      ],
+      "answerIndex": 0,
+      "explanation": "手游主线正统承接《梦战 V》约 150 年后的世界，马修、艾梅达、格尼尔组建「铸剑者军团」，重铸圣剑并应对新的暗流。",
+      "link": "#timeline/work-15",
+      "level": "T0"
+    },
+    {
+      "id": "s_lm_2",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "手游第一部中，人气原创角色泽瑞达的真实身份是？",
+      "options": [
+        "魔剑阿鲁哈萨托的器灵（化身）",
+        "光之女神露茜莉丝在凡间留下的转生容器",
+        "波赞鲁利用拉娜魔力克隆出的新一代暗之巫女",
+        "基扎洛夫遗留研究所中最后苏醒的强化改造人"
+      ],
+      "answerIndex": 0,
+      "explanation": "泽瑞达表面上是依赖马修的天真少女，实则是魔剑阿鲁哈萨托化形而成的器灵，她在「兵器宿命」与「个人情感」间的挣扎是手游第一部的高光弧光。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "s_lm_3",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "手游主线推进至第四部「门扉彼端」时，全新的主角团由哪三位角色领衔？",
+      "options": [
+        "罗兰、普蕾茜亚、安德里奥",
+        "马修、艾梅达、格尼尔",
+        "阿雷斯、莉可丽丝、伊普西龙",
+        "无名者、伊塔、雪莉"
+      ],
+      "answerIndex": 0,
+      "explanation": "第四部「门扉彼端」开启了托伊瓦尔大陆的新篇章，由罗兰、普蕾茜亚、安德里奥组成全新主角团接棒叙事。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "s_lm_4",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "在手游的「时空裂缝」玩法中，玩家主要体验到的核心内容是什么？",
+      "options": [
+        "用手游战棋系统重新演绎历代正传（I–V 等）的经典剧情战役",
+        "由历代跨界角色组队挑战高难度的随机词缀秘境爬塔",
+        "专门补完手游原创角色个人前传与羁绊的专属人物副本",
+        "围绕巅峰竞技场赛季规则打造的离线 AI 战术模拟关卡"
+      ],
+      "answerIndex": 0,
+      "explanation": "「时空裂缝」把历代正传的经典关卡与剧情浓缩重编，让新老玩家能在手游里一口气重温五代正史，也是手游极受好评的情怀支柱。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "s_lm_5",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "手游第二部主线中，以「树之贤者」身份登场、守护世界树与耶雷斯大陆的资深智者其实是谁的晚年形态？",
+      "options": [
+        "四代主角兰迪乌斯",
+        "初代主角雷丁",
+        "二代皇帝巴恩哈特",
+        "五代主角西格玛"
+      ],
+      "answerIndex": 0,
+      "explanation": "「树之贤者」正是历经百年沧桑的老年兰迪乌斯，见证了耶雷斯大陆跨越世代的变迁。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_lm_6",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "手游第三部中，作为马修暗黑镜像、浑身散发毁灭气息的高人气反派 SSR 是？",
+      "options": [
+        "暗黑镜像维坦",
+        "暗之王子波赞鲁",
+        "魔导枭雄基扎洛夫",
+        "混沌邪神库鲁加"
+      ],
+      "answerIndex": 0,
+      "explanation": "维坦（Wehttam，即 Matthew 倒拼）是马修堕入黑暗面的宿命投影，也是手游第三部极具张力的核心角色。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_lm_7",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "手游第一部中，与巴尔加斯之女相呼应、继承炎龙血脉与父亲坚毅意志的原创 SSR 枪兵是？",
+      "options": [
+        "艾米莉亚",
+        "尤利娅",
+        "海伦娜",
+        "罗泽希尔"
+      ],
+      "answerIndex": 0,
+      "explanation": "艾米莉亚是帝国猛将巴尔加斯的女儿，长大后以守护他人为志，成为手游早期备受喜爱的原创 SSR。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "s_lm_8",
+      "era": "LM",
+      "type": "story",
+      "inputMode": "choice",
+      "prompt": "手游第二部中，统御水晶王国、以强大群体驱散与防 debuff 闻名的高人气 SSR 女王是？",
+      "options": [
+        "罗泽希尔",
+        "希琳卡",
+        "方舟圣女",
+        "伊索尔德"
+      ],
+      "answerIndex": 0,
+      "explanation": "水晶女王罗泽希尔凭借雍容气度与顶级抗异常能力，长期稳居手游 PVE/PVP 核心辅助梯队。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "h_l1_1",
+      "era": "L1",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "1991 年发售在世嘉 MD 上的初代《梦幻模拟战》，在日式战棋（SRPG）史上最标志性的创新是什么？",
+      "options": [
+        "开创「指挥官＋佣兵团＋指挥范围」的军团大战场体制",
+        "首创角色战败即永久死亡且武器存在耐久消耗的硬核规则",
+        "率先引入高低差地形视角与 CT 行动条穿插回合机制",
+        "首次在战棋中整合即时军团冲锋与多阵营四线结局"
+      ],
+      "answerIndex": 0,
+      "explanation": "区别于同期《火焰纹章》的单兵走格，初代《梦战》用「指挥官带多队佣兵＋指挥光环＋兵种克制」做出了独树一帜的大战场军团指挥感。",
+      "link": "#timeline",
+      "level": "T0"
+    },
+    {
+      "id": "h_l1_2",
+      "era": "L1",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "经典《梦幻模拟战》最基础、最深入人心的三兵种循环克制关系是？",
+      "options": [
+        "步兵克枪兵 → 枪兵克骑兵 → 骑兵克步兵",
+        "枪兵克步兵 → 步兵克骑兵 → 骑兵克枪兵",
+        "剑兵克斧兵 → 斧兵克枪兵 → 枪兵克剑兵",
+        "步兵克弓兵 → 弓兵克骑兵 → 骑兵克步兵"
+      ],
+      "answerIndex": 0,
+      "explanation": "「步克枪、枪克骑、骑克步」加上弓兵克飞兵、僧侣克魔物，构成了梦战三十余年不变的战术基石。",
+      "link": "#design",
+      "level": "T0"
+    },
+    {
+      "id": "h_l1_3",
+      "era": "L1",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "初代《梦幻模拟战》（1991）最初是由哪家日本游戏公司开发发行的？",
+      "options": [
+        "NCS / Masaya（美赛亚）",
+        "Intelligent Systems（任天堂）",
+        "Quest（皇家骑士团开发商）",
+        "Camelot（光明力量开发商）"
+      ],
+      "answerIndex": 0,
+      "explanation": "经典五部曲由 NCS / Masaya 发行、Career Soft 核心班底操刀，铸就了 90 年代日式战棋黄金时代。",
+      "link": "#timeline",
+      "level": "T1"
+    },
+    {
+      "id": "h_l2_1",
+      "era": "L2",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "1994 年原版 MD《梦幻模拟战 II》与 1995 年 SFC《Der Langrisser》最根本的区别在于？",
+      "options": [
+        "MD 原版为光辉单线，SFC《Der》扩充为四线多结局",
+        "MD 原版无女神问答系统，SFC《Der》才首次加入",
+        "MD 原版仅含光辉帝国双线，SFC 补完黑暗独立线",
+        "SFC《Der》将回合制改成了三代式半实时军团冲锋"
+      ],
+      "answerIndex": 0,
+      "explanation": "《Der Langrisser》的四线分支设计不仅在当年石破天惊，也直接塑造了艾尔文与利昂、巴恩哈特的多维度群像魅力。",
+      "link": "#timeline",
+      "level": "T0"
+    },
+    {
+      "id": "h_l2_2",
+      "era": "L2",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "成为《梦战》系列经典传统、在开局通过回答问题决定主角初始职业与属性的「女神问答」始于哪一部？",
+      "options": [
+        "1994 年《梦幻模拟战 II》",
+        "1991 年《梦幻模拟战 I》",
+        "1995 年《Der Langrisser》",
+        "1996 年《梦幻模拟战 III》"
+      ],
+      "answerIndex": 0,
+      "explanation": "「女神问答」诞生于 1994 年的《梦战 II》，由光之女神露茜莉丝在开场提问，既立住了仪式感，也让每次开局都有不同的成长路线。",
+      "link": "#world",
+      "level": "T1"
+    },
+    {
+      "id": "h_l2_3",
+      "era": "L2",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "1997 年登陆初代 PlayStation 的《梦幻模拟战 I & II》合集，在系列发行史上扮演了什么角色？",
+      "options": [
+        "加入语音动画与 CD 原声的经典重编合集启蒙版",
+        "采用 3D 战场并由凪良重绘全员立绘的现代重制",
+        "仅照搬 MD 原版光辉单线、未收录四线分支移植",
+        "世嘉土星与 PS 同步发售并支持联机对战纪念版"
+      ],
+      "answerIndex": 0,
+      "explanation": "1997 年 PS1 合集版首次为经典一、二代加入大量过场动画、角色配音与重编 CD 原声，也是中文玩家圈流传最广的经典版本之一。",
+      "link": "#arcade",
+      "level": "T1"
+    },
+    {
+      "id": "h_l3_1",
+      "era": "L3",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "1996 年登陆世嘉土星（SS）的《梦幻模拟战 III》，在玩法机制上做出了哪项极具实验性的大胆改革？",
+      "options": [
+        "尝试半实时军团冲锋演出并加入女主好感度系统",
+        "率先引入按速度穿插出手的行动顺序与咏唱等待",
+        "改用类似皇家骑士团的斜四十五度高低差战棋格",
+        "首次引入四条完全对立的阵营路线与自由倒戈制"
+      ],
+      "answerIndex": 0,
+      "explanation": "《梦战 III》利用土星机能大胆尝试了大军团同步推进演出，并首次引入明确的女主角好感度与结局分歧，是系列最具实验精神的一代。",
+      "link": "#timeline",
+      "level": "T1"
+    },
+    {
+      "id": "h_l4_1",
+      "era": "L4",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "1997 年的《梦幻模拟战 IV》回归传统格子战棋的同时，在战斗节奏上引入了哪项关键创新？",
+      "options": [
+        "按角色行动值穿插出手的行动顺序机制",
+        "保留半实时冲锋并加入昼夜与天气地形变化",
+        "取消佣兵雇佣改为指挥官单人纹章附魔体系",
+        "引入双主角分线推进与跨章节阵营倒戈机制"
+      ],
+      "answerIndex": 0,
+      "explanation": "四代引入了按行动值决定出手次序的「行动顺序」机制，配合魔法咏唱等待时间，大幅提升了单回合内的战术博弈密度。",
+      "link": "#timeline",
+      "level": "T1"
+    },
+    {
+      "id": "h_l5_1",
+      "era": "L5",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "1998 年的《梦幻模拟战 V》在系列历史上具有怎样的里程碑意义？",
+      "options": [
+        "经典五部曲收官之作，成熟打磨行动值并收束双剑线",
+        "系列首次登陆 PS 主机并全面转向 3D 战棋的转型作",
+        "以艾露萨莉亚为舞台、衔接二代百年重建史的正统续篇",
+        "由新团队重启世界观、开启《千年纪》宇宙的开山之作"
+      ],
+      "answerIndex": 0,
+      "explanation": "五代在土星平台为 Career Soft 时代的经典五部曲收官：既优化了战斗节奏与演出，又把前四代埋下的圣剑、魔剑与神魔伏笔彻底收拢。",
+      "link": "#timeline",
+      "level": "T1"
+    },
+    {
+      "id": "h_l5_2",
+      "era": "L5",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "《梦战 IV》与《梦战 V》之所以在老玩家心中口碑极高，除了剧情厚重外，在魔法机制上也引入了什么战术要素？",
+      "options": [
+        "魔法「咏唱等待时间」，高阶大魔法需要提前预判站位与出手顺序",
+        "元素相克连锁系统，连续释放不同属性魔法可触发合体禁咒",
+        "魔法改用冷却回合制（CD）而非 MP 消耗，鼓励高频施法",
+        "引入魔导晶石合成系统，所有物理职业也能自由装配高阶范围魔法"
+      ],
+      "answerIndex": 0,
+      "explanation": "配合行动顺序系统，魔法咏唱等待让「打断施法」和「卡时序放 AOE」成为四五代独有的高阶战术乐趣。",
+      "link": "#design",
+      "level": "T2"
+    },
+    {
+      "id": "h_lm_1",
+      "era": "LM",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "2018 年《梦幻模拟战》手游之所以能在老 IP 手游化浪潮中成为长青标杆，最核心的设计策略是？",
+      "options": [
+        "完整保留兵种克制、带兵与手操走格而非挂机卡牌",
+        "照搬主机版超大地图与单局一小时的长线攻坚节奏",
+        "放弃历代正传剧情，以全新原创角色打开年轻市场",
+        "弱化战棋策略门槛，主打全自动托管推图与轻度放置"
+      ],
+      "answerIndex": 0,
+      "explanation": "手游把经典战棋核心浓缩进适合移动端节奏的紧凑战场，保留带兵与克制，辅以「阵营超绝」和「时空裂缝」，成功激活了沉寂近二十年的经典 IP。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "h_lm_2",
+      "era": "LM",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "手游《梦幻模拟战》独创的「超绝强化」机制，主要解决了什么设计问题？",
+      "options": [
+        "把历代不同作品和立场的人物按阵营凝聚，让组队既有情怀主题又有实战协同",
+        "替代传统指挥官的「指挥范围」光环，使佣兵不再依赖主将属性",
+        "让低稀有度 N/R 角色通过羁绊直接获得与 SSR 相同的面板上限",
+        "在跨服 PVP 中强制限制双方只能上阵同一代作品的角色"
+      ],
+      "answerIndex": 0,
+      "explanation": "「超绝强化」将光辉、帝国、战略、公主、黑暗等阵营主题转化为实战 Buff 引擎，让跨代混搭与主题队都有了鲜明的战术价值。",
+      "link": "#timeline/work-15",
+      "level": "T1"
+    },
+    {
+      "id": "h_lm_3",
+      "era": "LM",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "手游《梦幻模拟战》中，让雷丁、艾尔文、利昂等早期开服老角色重新焕发战力的养成系统是？",
+      "options": [
+        "SP 形态进阶：重塑立绘、天赋与核心职业线",
+        "铸纹专属突破：解锁角色第三条独立兵种线",
+        "圣剑共鸣系统：与当期新英雄共享星级上限",
+        "时空觉醒转生：将两位老将合编为双人英雄"
+      ],
+      "answerIndex": 0,
+      "explanation": "SP 形态系统兼顾了老玩家情怀与版本迭代，让经典老将通过专属任务重返一线战场。",
+      "link": "#timeline/work-15",
+      "level": "T2"
+    },
+    {
+      "id": "h_lm_4",
+      "era": "LM",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "手游《梦幻模拟战》中引入的「LLR（典藏形态）」品阶，其核心设计定位是？",
+      "options": [
+        "围绕高人气经典角色（如伊梅尔达、巴尔加斯、克丽丝等）打造的平行世界/巅峰典藏级高规格形态",
+        "专门用于收录第三方联动作品（如轨迹、幽游白书）的限定品阶",
+        "只能通过主线第四部剧情免费解锁、无法抽卡获取的剧情专属形态",
+        "仅限巅峰竞技场 Ban/Pick 阶段可调用的赛季临时支援单位"
+      ],
+      "answerIndex": 0,
+      "explanation": "LLR（如冰渊凌御者、炎龙破灭者、辉耀圣召使等）以更高规格的美术演出与独特机制，重新诠释历代经典人物的巅峰姿态。",
+      "link": "#characters",
+      "level": "T2"
+    },
+    {
+      "id": "h_lm_5",
+      "era": "LM",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "手游《梦幻模拟战》在高难竞技层面广受核心战棋玩家推崇的实时 PVP 赛事玩法叫什么？",
+      "options": [
+        "巅峰竞技场（BP 禁用挑选与实时走格博弈）",
+        "世界竞技场（盲选五人阵容的即时遭遇战）",
+        "旅团争霸赛（跨服大地图据点占领积分战）",
+        "时空擂台赛（离线 AI 防守阵容排位攻坚战）"
+      ],
+      "answerIndex": 0,
+      "explanation": "巅峰竞技场将 MOBA 式的 Ban/Pick 阵容博弈与战棋走格结合，形成了极具观赏性的高水平赛事生态。",
+      "link": "#timeline/work-15",
+      "level": "T2"
+    },
+    {
+      "id": "h_ex_1",
+      "era": "EX",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "在 1998 年经典五代完结后，系列一度经历漫长沉寂（期间推出千年纪、转生等作品），真正让《梦战》重回大众视野的关键转折是？",
+      "options": [
+        "2018 年手游引爆战棋热潮，带动重制版与新作《剑之海》",
+        "2015 年 3DS《转生》全球销量破百万重启主机产品线",
+        "2000 年掌机《千年纪 WS》奠定外传长线口碑与粉丝盘",
+        "2019 年主机《I&II》重制版先行大卖后才立项改编手游"
+      ],
+      "answerIndex": 0,
+      "explanation": "2018 年手游的商业与口碑双丰收，让沉寂多年的《梦战》重新拥有了庞大活跃玩家群，也为后续重制与新作铺平道路。",
+      "link": "#strategy",
+      "level": "T3"
+    },
+    {
+      "id": "h_ex_2",
+      "era": "EX",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "与《火焰纹章》相比，《梦幻模拟战》在经典战棋玩法上最鲜明的差异标签是什么？",
+      "options": [
+        "「英雄带佣兵＋指挥光环」的军团对撞，而非单兵永久阵亡与武器耐久机制",
+        "采用斜 45 度高低差地形与面向背击加成系统",
+        "完全取消职业转职分支，改用技能树自由点亮",
+        "以机甲与精神指令为核心，强调多作品跨界演出"
+      ],
+      "answerIndex": 0,
+      "explanation": "「指挥官＋佣兵团＋光环范围」构成了梦战区别于火纹、机战、皇骑的最硬核基因，也让战场的排兵布阵更有统帅千军的气势。",
+      "link": "#design",
+      "level": "T0"
+    },
+    {
+      "id": "h_ex_3",
+      "era": "EX",
+      "type": "history",
+      "inputMode": "choice",
+      "prompt": "在《梦战》历代战斗中，指挥官站位之所以至关重要，是因为「指挥范围」能为麾下佣兵带来什么核心收益？",
+      "options": [
+        "攻防属性光环加成，且在指挥官身旁待机可恢复佣兵生命",
+        "扩大佣兵的移动格数并使其无视森林与山地地形惩罚",
+        "共享指挥官的全部主动魔法与远程射程加成",
+        "使范围内佣兵免疫敌方克制兵种的额外伤害"
+      ],
+      "answerIndex": 0,
+      "explanation": "「指挥范围」把统帅与部队的空间站位紧密绑定，是梦战战场阵型艺术的核心来源。",
+      "link": "#design",
+      "level": "T0"
+    },
+    {
+      "id": "c_ex_3",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "【听音辨曲】点击下方试听按钮，这首被无数老玩家刻进 DNA 的经典战斗旋律是哪一首？",
+      "options": [
+        "《Knights Errant》（梦战 II 经典玩家回合曲）",
+        "《Leon》（青龙骑士团敌方回合曲）",
+        "《Kingdom Knight》（初代玩家回合曲）",
+        "《Aniki》（兄贵健身主题曲）"
+      ],
+      "answerIndex": 0,
+      "explanation": "《Knights Errant》是岩垂德行为《梦幻模拟战 II》创作的招牌玩家回合曲，一响起就让人立刻回到萨尔拉斯村与艾露萨莉亚的战场。",
+      "link": "#arts",
+      "audio": "assets/audio/aud_733c71eb28.mp3",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_4",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "【听音辨曲】点击试听这段极具魔性节奏的经典 BGM，它对应《梦战》玩家文化中最著名的哪个隐藏彩蛋？",
+      "options": [
+        "兄贵军团（阿顿、萨姆森等肌肉硬汉与「筋肉神殿」）",
+        "《Der》隐藏关「制作组大乱斗」的专属主题曲",
+        "萨尔拉斯村隐藏商店的触发提示音效",
+        "三代好感度结局的彩蛋过场音乐"
+      ],
+      "answerIndex": 0,
+      "explanation": "《Aniki》原出自同一开发商的《超兄贵》，被制作组作为隐藏关彩蛋埋进《梦战 II》，从此「兄贵健身房」成为梦战玩家圈经久不衰的灵魂梗。",
+      "link": "#muscle",
+      "audio": "assets/audio/aud_16dfff0b64.mp3",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_5",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "玩家圈里经常调侃二代主角艾尔文是「二五仔」，这个高人气梗的由来是什么？",
+      "options": [
+        "在《Der Langrisser》中，艾尔文可以根据玩家选择反水光辉、投靠帝国、甚至背刺所有人自立为王",
+        "在原版 MD《梦战 II》第 25 关中艾尔文曾被波赞鲁短暂洗脑反叛",
+        "艾尔文在手游早期版本中同时拥有光辉、帝国、黑暗、主角四个冲突阵营",
+        "艾尔文在二代开局原本是雷卡尔特帝国逃兵，后改投光辉军团"
+      ],
+      "answerIndex": 0,
+      "explanation": "《Der》赋予艾尔文极高的阵营自由度，玩家能一路从光辉跳槽到帝国、再跳到黑暗或独立霸者线，于是「二五仔艾尔文」成了全系列最有名的玩家爱称之一。",
+      "link": "#culture",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_6",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "在《梦战》玩家社群的实力与人气讨论中，被公认冠以「大陆第一骑士」美誉、甚至在开局萨尔拉斯村就让萌新闻风丧胆的是哪位角色？",
+      "options": [
+        "青龙骑士团团长利昂",
+        "达尔希斯飞骑统帅兰斯",
+        "拉卡斯年轻骑士迪哈尔特",
+        "戈塔尔村剑士兰迪乌斯"
+      ],
+      "answerIndex": 0,
+      "explanation": "「只要巴恩哈特皇帝还在，帝国就不会倒下！」青龙骑士团团长利昂凭借碾压级的实力、忠诚与悲剧英雄气质，常年稳居全系列人气榜前列。",
+      "link": "#culture",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_7",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "2019 年《梦幻模拟战 I & II》现代重制版发售时，引发老玩家热烈讨论并促使官方特意加入「经典模式切换」的焦点是什么？",
+      "options": [
+        "凪良的新版人设画风与漆原智志经典原画差异较大，玩家强烈怀念原版人设与经典 BGM",
+        "重制版取消了 SFC《Der》的四线分支，引发老玩家联名抗议",
+        "重制版移除了佣兵系统与女神问答，改为单兵快节奏战棋",
+        "重制版将配乐全部更换为电子乐，未邀请岩垂德行参与监修"
+      ],
+      "answerIndex": 0,
+      "explanation": "重制版启用了凪良绘制现代风新立绘，引发老玩家广泛热议；官方也顺应呼声保留了切换漆原智志经典美术与原版配乐的选项，印证了原作美术在玩家心中的不可替代性。",
+      "link": "#arts",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_8",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "除了热血正史，《梦战》系列历代保留了一项让老玩家津津乐道的「隐藏秘技」传统，通常是用来开启什么？",
+      "options": [
+        "选关、隐藏商店与隐藏关卡（如兄贵健身房）",
+        "跳过女神问答直接解锁终极隐藏职业「英雄王」",
+        "在开局直接将利昂与巴恩哈特收编进光辉军团",
+        "开启双倍经验与全员无限移动的开发者调试模式"
+      ],
+      "answerIndex": 0,
+      "explanation": "从 MD/SFC 时代起，在标题或读档界面输入经典方向键秘技即可开启选关与隐藏商店，这也是老玩家口耳相传的共同记忆。",
+      "link": "#muscle",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_9",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "【听音辨曲】点击试听这段宏大而带有海洋辽阔感的旋律，它来自《梦战》系列的哪一部作品？",
+      "options": [
+        "新作《梦战·剑之海》官网背景音乐",
+        "《梦战 V》克里姆索兰达终章管弦主题曲",
+        "《梦战手游》第四部「门扉彼端」主界面配乐",
+        "1997 年 PS1 合集版重编开场交响曲"
+      ],
+      "answerIndex": 0,
+      "explanation": "这是全新续作《梦战·剑之海》的官网主题配乐，延续了系列史诗管弦气质，同时融入了「剑之海」新舞台的苍茫意象。",
+      "link": "#overview",
+      "audio": "assets/audio/aud_08e2e2a9a8.mp3",
+      "level": "T3"
+    },
+    {
+      "id": "c_ex_10",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "手游中玩家们常说的「光辉三小强」指的是哪三位初始主角团成员？",
+      "options": [
+        "马修、艾梅达、格尼尔",
+        "雷丁、克丽丝、娜姆",
+        "艾尔文、莉亚娜、海恩",
+        "罗兰、普蕾茜亚、安德里奥"
+      ],
+      "answerIndex": 0,
+      "explanation": "马修、艾梅达、格尼尔三位初始 N/R 阶主角从开服一路陪伴玩家开荒、甚至一路升格至 SSR/SP，被玩家亲切合称为「三小强」。",
+      "link": "#culture",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_11",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "在手游玩家社群中，被大家亲切称为「奶骑」和「狗子」的两位经典三代 SSR 分别是？",
+      "options": [
+        "蒂亚莉丝 与 古巨拉",
+        "露娜 与 亚鲁特缪拉",
+        "莉亚娜 与 雪莉",
+        "蕾伽尔 与 兰迪乌斯"
+      ],
+      "answerIndex": 0,
+      "explanation": "蒂亚莉丝凭借骑兵机动与战后回血机制得名「奶骑」，圣兽古巨拉凭借忠犬外形与强力护卫能力得名「狗子」。",
+      "link": "#culture",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_12",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "漆原智志笔下《梦幻模拟战》角色造型最具辨识度、甚至成为 90 年代奇幻人设标志的服饰细节是？",
+      "options": [
+        "夸张华丽的立体护肩（垫肩）与修长锐利的古典战甲线条",
+        "极具水墨留白质感与繁复花纹的轻纱长袍风格",
+        "硬派写实、偏欧美中世纪板甲比例的厚重冷峻画风",
+        "高饱和赛璐璐厚涂搭配大比例 Q 版战甲造型"
+      ],
+      "answerIndex": 0,
+      "explanation": "极具张力的华丽肩甲与浪漫唯美的面容构成了漆原智志无可替代的视觉签名。",
+      "link": "#arts",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_13",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "《梦幻模拟战》经典配乐《Leon》为什么在历代敌方回合曲中拥有极高人气？",
+      "options": [
+        "激昂悲壮的旋律精准烘托出青龙骑士团冲锋时的压迫感与利昂的骑士孤傲",
+        "它是系列唯一一首带有真人女声合唱的 Boss 战主题曲",
+        "它由初代《Warsong》的标题曲直接改编而来，极具情怀延续性",
+        "它只在帝国线最终决战时触发，全流程仅能听到一次"
+      ],
+      "answerIndex": 0,
+      "explanation": "每当敌方回合《Leon》响起，青龙骑士团的压迫感瞬间拉满，是岩垂德行最脍炙人口的角色主题曲之一。",
+      "link": "#arts",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_14",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "在手游玩家社群中，每天必刷、用来强化各类兵种练度的日常副本以哪群经典彩蛋角色命名？",
+      "options": [
+        "兄贵健身房（安东、萨姆森、琼斯等兄贵）",
+        "拉卡斯骑士团演武场",
+        "波赞鲁暗黑魔导试炼",
+        "巴尔迪亚王室练兵营"
+      ],
+      "answerIndex": 0,
+      "explanation": "把当年隐藏关彩蛋做成全服每天必打的兵营练兵副本，让「打兄贵」成了手游玩家最日常的共同语言。",
+      "link": "#muscle",
+      "level": "T1"
+    },
+    {
+      "id": "c_ex_15",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "prompt": "2015 年 3DS 平台推出的《梦幻模拟战：转生》在玩家口碑中争议较大，最主要的原因之一是？",
+      "options": [
+        "大幅更换画师与 3D 战斗演出，削弱了老玩家熟悉的漆原风骨与硬核战棋手感",
+        "游戏虽由漆原智志亲自操刀人设，但取消了所有剧情分支选项",
+        "因版权纠纷未能使用圣剑兰古利萨与波赞鲁等经典世界观设定",
+        "游戏难度过高且仅在日本地区发售，未推出任何数字版"
+      ],
+      "answerIndex": 0,
+      "explanation": "《转生》虽然引入了阿雷斯、莉可丽丝等后来在手游大放异彩的角色，但当年本体的美术与演出落差让不少老玩家颇感遗憾。",
+      "link": "#arts",
+      "level": "T3"
+    },
+    {
+      "id": "j_t0_1",
+      "era": "L2",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "1994 年世嘉 MD 原版《梦幻模拟战 II》就已经包含光辉、帝国、黑暗、独立四条阵营路线。",
+      "answerBool": false,
+      "explanation": "错误。1994 年 MD 原版只有光辉单线；直到 1995 年 SFC 版《Der Langrisser》才大幅扩充为四线多结局。",
+      "link": "#timeline"
+    },
+    {
+      "id": "j_t0_2",
+      "era": "L3",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "按游戏内世界观编年史，《梦幻模拟战 III》发生的时间早于初代《梦幻模拟战 I》。",
+      "answerBool": true,
+      "explanation": "正确。《梦战 III》是前传性质的起源篇，讲述圣剑兰古利萨的铸就与巴尔迪亚建国前史。",
+      "link": "#world"
+    },
+    {
+      "id": "j_t0_3",
+      "era": "L1",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "初代《梦战 I》的兰斯原为巴尔迪亚王国骑士，后来因理念不合叛逃到达尔希斯帝国。",
+      "answerBool": false,
+      "explanation": "错误。兰斯原本就是达尔希斯帝国亲卫队骑士、飞骑统帅，在识破波赞鲁阴谋后才与雷丁并肩作战。",
+      "link": "#characters"
+    },
+    {
+      "id": "j_t0_4",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "与《火焰纹章》一样，《梦幻模拟战》经典五部曲的标志性硬核设定是角色战败后永久死亡、不可复活。",
+      "answerBool": false,
+      "explanation": "错误。永久死亡是《火焰纹章》的招牌；《梦战》最鲜明的基因是「指挥官＋佣兵团＋指挥光环＋兵种克制」。",
+      "link": "#design"
+    },
+    {
+      "id": "j_t0_5",
+      "era": "L2",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "1997 年登陆初代 PS1 的《梦幻模拟战 I & II》合集，就是后来由凪良重绘现代立绘的重制版。",
+      "answerBool": false,
+      "explanation": "错误。1997 年是经典 PS1 语音动画合集版（仍为漆原智志人设）；凪良重绘的现代重制版发售于 2019 年。",
+      "link": "#arcade"
+    },
+    {
+      "id": "j_t0_6",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "漆原智志负责《梦幻模拟战》经典五部曲的角色设计，岩垂德行则是经典五代及手游的核心作曲家。",
+      "answerBool": true,
+      "explanation": "正确。漆原智志奠定了「华丽垫肩＋锐利浪漫」的视觉基因，岩垂德行奠定了热血战棋听觉灵魂。",
+      "link": "#arts"
+    },
+    {
+      "id": "j_t0_7",
+      "era": "L1",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "《梦幻模拟战》经典三兵种克制循环是「步兵克枪兵、枪兵克骑兵、骑兵克步兵」。",
+      "answerBool": true,
+      "explanation": "正确。配合弓兵克飞兵、僧侣克魔物，构成了全系列三十余年不变的战术基石。",
+      "link": "#design"
+    },
+    {
+      "id": "j_t0_8",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "在《梦战》世界观中，圣剑「兰古利萨」对应混沌之神卡奥斯，魔剑「阿鲁哈萨托」对应光之女神露茜莉丝。",
+      "answerBool": false,
+      "explanation": "错误。正好相反：圣剑兰古利萨对应光之女神露茜莉丝，魔剑阿鲁哈萨托对应混沌之神卡奥斯。",
+      "link": "#world"
+    },
+    {
+      "id": "j_t1_1",
+      "era": "L2",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "《梦幻模拟战》系列经典的开局「女神问答」传统始于 1991 年的初代《梦战 I》。",
+      "answerBool": false,
+      "explanation": "错误。「女神问答」始于 1994 年的《梦幻模拟战 II》，随后成为系列最具仪式感的开局传统。",
+      "link": "#world"
+    },
+    {
+      "id": "j_t1_2",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "2019 年《梦战 I & II》现代重制版因为老玩家怀念原版美术与配乐，官方特意提供了切换「漆原经典人设＋原版 BGM」的经典模式。",
+      "answerBool": true,
+      "explanation": "正确。这也直接印证了漆原智志原画与岩垂德行配乐在核心玩家心中不可替代的情感权重。",
+      "link": "#arts"
+    },
+    {
+      "id": "j_t1_3",
+      "era": "L2",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "玩家圈俗称的「二五仔艾尔文」梗，源于《Der Langrisser》中艾尔文可随玩家选择多次倒戈甚至自立为王。",
+      "answerBool": true,
+      "explanation": "正确。艾尔文既能效忠光辉，也能投奔帝国、拥抱黑暗，或在霸者线斩断一切神魔束缚。",
+      "link": "#culture"
+    },
+    {
+      "id": "j_t1_4",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "《梦战》经典的「兄贵健身房」彩蛋，最早源自同一发行商美赛亚旗下的恶搞射击游戏《超兄贵》。",
+      "answerBool": true,
+      "explanation": "正确。从二代隐藏关彩蛋一路演变成手游每天必刷的练兵日常本，是梦战最具辨识度的玩家文化符号之一。",
+      "link": "#muscle"
+    },
+    {
+      "id": "j_t1_5",
+      "era": "L3",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "《梦幻模拟战 III》在世嘉土星上率先放弃了纯回合走格，尝试了半实时军团冲锋演出与女主角好感度系统。",
+      "answerBool": true,
+      "explanation": "正确。三代是经典五部曲中最具实验精神的一代。",
+      "link": "#timeline"
+    },
+    {
+      "id": "j_t1_6",
+      "era": "L4",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "《梦幻模拟战 IV》与《梦幻模拟战 V》的故事主舞台依然留在初代、二代的艾露萨莉亚大陆。",
+      "answerBool": false,
+      "explanation": "错误。四代与五代将主舞台拓展至全新的「耶雷斯大陆」，围绕卡昆西斯与雷吉奥斯的纷争展开。",
+      "link": "#world"
+    },
+    {
+      "id": "j_t1_7",
+      "era": "LM",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "2018 年《梦幻模拟战》手游在玩法上删掉了兵种克制与带兵系统，改造成轻度全自动数值卡牌。",
+      "answerBool": false,
+      "explanation": "错误。恰恰相反，手游完整保留了兵种克制、带兵机制与手操走格，才在老 IP 手游化中成为长青标杆。",
+      "link": "#timeline/work-15"
+    },
+    {
+      "id": "j_t1_8",
+      "era": "LM",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "手游《梦幻模拟战》主线第四部「门扉彼端」启用了全新的托伊瓦尔大陆与主角团罗兰、普蕾茜亚、安德里奥。",
+      "answerBool": true,
+      "explanation": "正确。第四部由新主角团接棒，开拓了全新的托伊瓦尔大陆篇章。",
+      "link": "#timeline/work-15"
+    },
+    {
+      "id": "j_t2_1",
+      "era": "LM",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T2",
+      "prompt": "手游第二部主线登场的资深智者「树之贤者」，其实就是晚年时期的四代主角兰迪乌斯。",
+      "answerBool": true,
+      "explanation": "正确。历经百年沧桑的兰迪乌斯以「树之贤者」身份守护世界树，串起四代与手游的跨代情怀。",
+      "link": "#characters"
+    },
+    {
+      "id": "j_t2_2",
+      "era": "L2",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T2",
+      "prompt": "雷卡尔特帝国黑龙魔导士团团长埃格贝尔特，早年曾师从光之大魔导师杰西卡。",
+      "answerBool": true,
+      "explanation": "正确。两人是立场对立却彼此理解的师徒，埃格贝尔特甘愿以黑魔法背负骂名助巴恩哈特终结乱世。",
+      "link": "#characters"
+    },
+    {
+      "id": "j_t2_3",
+      "era": "L5",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T2",
+      "prompt": "《梦战 V》主角西格玛与女主拉姆达在被基扎洛夫改造前，原本是一对互不相识的敌国战士。",
+      "answerBool": false,
+      "explanation": "错误。两人原名维尔纳与玛丽安蒂尔，改造前本是相爱的恋人，被抹去记忆改造后在旅途中再度相爱。",
+      "link": "#characters"
+    },
+    {
+      "id": "j_t2_4",
+      "era": "LM",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T2",
+      "prompt": "手游第三部反派 SSR「维坦」的英文名 Wehttam 恰好是主角马修（Matthew）的倒拼，象征其暗黑镜像身份。",
+      "answerBool": true,
+      "explanation": "正确。维坦是马修在宿命推演中堕入黑暗的镜像投影，也是手游中后期极具人气的原创反派。",
+      "link": "#characters"
+    },
+    {
+      "id": "j_t3_1",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "经典五部曲于 1998 年完结后，IP 曾因《千年纪》《转生》等作品口碑起伏陷入低谷，直到 2018 年手游上线才迎来全面复兴。",
+      "answerBool": true,
+      "explanation": "正确。理解这段「90 年代辉煌→二十年沉寂→2018 手游复兴→《剑之海》再启航」的周期，对品牌定位至关重要。",
+      "link": "#strategy"
+    },
+    {
+      "id": "j_t3_2",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "全新正统续作《梦战·剑之海》的官网主视觉与序章人物，围绕失去三年记忆的沙漠王国王子「无名者」及其妹妹「伊塔」展开。",
+      "answerBool": true,
+      "explanation": "正确。无名者与刺客统帅伊塔是《剑之海》已公开的核心双主角。",
+      "link": "#overview"
+    },
+    {
+      "id": "j_t3_3",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "《梦幻模拟战》手游中的「LLR 典藏形态」专门用于收录第三方联动 IP（如《英雄传说》《幽游白书》）角色。",
+      "answerBool": false,
+      "explanation": "错误。LLR 是围绕《梦战》自家高人气经典角色（如伊梅尔达、巴尔加斯、克丽丝等）打造的平行世界/巅峰典藏形态。",
+      "link": "#characters"
+    },
+    {
+      "id": "j_t3_4",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "经典五部曲原班开发团队 Career Soft 离开美赛亚后，曾继续联手漆原智志与岩垂德行打造了精神续作《梦幻骑士（Growlanser）》。",
+      "answerBool": true,
+      "explanation": "正确。老玩家圈中《梦幻骑士》常与《梦战》并提，同属漆原＋岩垂＋Career Soft 黄金铁三角的时代记忆。",
+      "link": "#timeline"
+    },
+    {
+      "id": "r_t0_1",
+      "era": "L2",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T0",
+      "pair": [
+        "莉亚娜",
+        "拉娜"
+      ],
+      "pairImgs": [
+        "assets/archive/a_18a0afe06c.webp",
+        "assets/archive/a_200dbd8b05.webp"
+      ],
+      "prompt": "这两位在《梦战 II》中牵动魔剑封印的巫女，彼此的真实关系是？",
+      "options": [
+        "自幼失散的双胞胎姐妹，分别成为光暗巫女",
+        "同出杰西卡门下的两代光之神殿大祭司",
+        "巴尔迪亚与雷卡尔特王室联姻的堂姐妹",
+        "由露茜莉丝与卡奥斯分别创造的器灵化身"
+      ],
+      "answerIndex": 0,
+      "explanation": "拉娜是莉亚娜的双胞胎姐姐，自幼被波赞鲁掳走洗脑成为暗之巫女，姐妹重逢是二代最具感染力的名场面。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t0_2",
+      "era": "L2",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T0",
+      "pair": [
+        "巴恩哈特",
+        "利昂"
+      ],
+      "pairImgs": [
+        "assets/archive/a_ce962e0cc3.webp",
+        "assets/archive/a_a074d1d0a2.webp"
+      ],
+      "prompt": "雷卡尔特帝国的这两位核心人物，最准确的关系定位是？",
+      "options": [
+        "彼此托付统一理想的霸主皇帝与青龙骑士团长",
+        "因理念决裂最终反目成仇的帝国叔侄二人",
+        "分别掌管达尔希斯与雷卡尔特的两代帝王",
+        "在萨尔拉斯村战役中才初次相识的宿敌对手"
+      ],
+      "answerIndex": 0,
+      "explanation": "利昂终生效忠于巴恩哈特「以铁腕终结乱世」的统一理想，两人的君臣知己情谊成就了帝国线的悲剧美学。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t0_3",
+      "era": "L1",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T0",
+      "pair": [
+        "杰西卡",
+        "波赞鲁"
+      ],
+      "pairImgs": [
+        "assets/archive/a_1946c39467.webp",
+        "assets/archive/a_c958f19d7f.webp"
+      ],
+      "prompt": "贯穿《梦幻模拟战》全系列的这两位灵魂人物，构成了怎样的宿命关系？",
+      "options": [
+        "跨越数百年不断交锋的光之代行者与暗之王子",
+        "原本同为拉卡斯王国魔导双璧的昔日师兄妹",
+        "共同铸就圣剑兰古利萨后分道扬镳的古代兄妹",
+        "分别效力于巴尔迪亚与卡昆西斯的当代军师"
+      ],
+      "answerIndex": 0,
+      "explanation": "杰西卡借转生跨越千年守护圣剑，波赞鲁作为混沌容器世代挑起战乱，二人是全系列最核心的光暗镜像。",
+      "link": "#world"
+    },
+    {
+      "id": "r_t0_4",
+      "era": "L1",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T0",
+      "pair": [
+        "雷丁",
+        "克丽丝"
+      ],
+      "pairImgs": [
+        "assets/archive/a_9b70e13fc7.webp",
+        "assets/archive/a_abcbb0f3f7.webp"
+      ],
+      "prompt": "初代《梦战 I》中，这两位核心主角的关系发展脉络是？",
+      "options": [
+        "巡礼相救的王国王子与见习僧侣，后结为王妃",
+        "自幼在巴尔迪亚王城共同习剑长大的亲生兄妹",
+        "分别代表光辉与达尔希斯帝国阵营的战地宿敌",
+        "在浮空城突袭后携手建立拉卡斯王国的骑士战友"
+      ],
+      "answerIndex": 0,
+      "explanation": "克丽丝在巡礼途中遇险为雷丁所救，一路陪伴雷丁复国并成为巴尔迪亚王妃。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t1_1",
+      "era": "L3",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "迪哈尔特",
+        "雷丁"
+      ],
+      "pairImgs": [
+        "assets/media/stand_dieharte.png",
+        "assets/archive/a_9b70e13fc7.webp"
+      ],
+      "prompt": "跨越《梦战 III》与《梦战 I》数百年的这两位主角，彼此存在什么渊源？",
+      "options": [
+        "迪哈尔特建立巴尔迪亚，是雷丁一脉王室先祖",
+        "雷丁在初代战后渡海远征，成为迪哈尔特导师",
+        "两人同为拉卡斯浮空城陷落时突围的同代战友",
+        "两人并无血缘关联，仅因先后拔出圣剑而共鸣"
+      ],
+      "answerIndex": 0,
+      "explanation": "《梦战 III》是初代的前传起源：迪哈尔特战后建立的正是后世雷丁继承的巴尔迪亚王国。",
+      "link": "#world"
+    },
+    {
+      "id": "r_t1_2",
+      "era": "L2",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "雪莉",
+        "克拉蕾特"
+      ],
+      "pairImgs": [
+        "assets/archive/a_2a9f70b8db.webp",
+        "assets/media/stand_claret.png"
+      ],
+      "prompt": "分别活跃于《梦战 II》与《梦战 V》的这两位高机动飞兵少女，彼此的关系是？",
+      "options": [
+        "卡尔萨斯王室的祖辈与后裔，同样热爱自由与天空",
+        "在五代研究所一同逃出的双子飞兵强化实验体",
+        "同属卡昆西斯王国水军与飞兵部队的同期战友",
+        "分别继承雷卡尔特与卡尔萨斯王位的同代对手"
+      ],
+      "answerIndex": 0,
+      "explanation": "克拉蕾特是雪莉的王室后裔，继承了「讨厌宫廷束缚、向往自由天空」的灵魂，被玩家称为落跑公主二世。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t1_3",
+      "era": "L1",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "兰斯",
+        "贝蒂"
+      ],
+      "pairImgs": [
+        "assets/archive/a_b0b26e9fcb.webp",
+        "assets/archive/a_bec9d73670.webp"
+      ],
+      "prompt": "在《梦战 I & II》重制版与手游中，这两位达尔希斯帝国骑士的关系是？",
+      "options": [
+        "同属帝国近卫阵营、感情深厚的义兄与义妹",
+        "在巴尔迪亚围城战中各为其主的帝国与光辉对手",
+        "同样出身卡尔萨斯王室、因战乱失散的亲生姐弟",
+        "互为正副团长的雷卡尔特青龙骑士团核心搭档"
+      ],
+      "answerIndex": 0,
+      "explanation": "贝蒂是重制版新增的核心角色，身为兰斯义妹，她的加入让帝国视角的忠义挣扎更加立体。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t1_4",
+      "era": "L3",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "亚鲁特缪拉",
+        "法娜"
+      ],
+      "pairImgs": [
+        "assets/media/stand_altemuller.png",
+        "assets/media/stand_fana.png"
+      ],
+      "prompt": "《梦战 III》利古利亚帝国阵营中，这两位人气角色的关系是？",
+      "options": [
+        "并肩征战的帝国元帅与深爱追随他的痴情女副官",
+        "为争夺利古利亚皇位而展开内战的同父异母兄妹",
+        "分别效忠利古利亚帝国与拉卡斯王国的战场宿敌",
+        "一同守护光之女神神殿的古代圣兽契约双子"
+      ],
+      "answerIndex": 0,
+      "explanation": "法娜为了唤醒被黑暗侵蚀的亚鲁特缪拉不惜舍身，是三代最令人动容的感情线。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t1_5",
+      "era": "L4",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "兰迪乌斯",
+        "蕾伽尔"
+      ],
+      "pairImgs": [
+        "assets/media/stand_landius.png",
+        "assets/media/img_d4c9a12bbf.webp"
+      ],
+      "prompt": "《梦战 IV》开篇在戈塔尔村相依为命的这两位主角，彼此的准确关系是？",
+      "options": [
+        "自幼在乡间共同长大的义兄妹，后一同卷入大陆战争",
+        "卡昆西斯王室在战乱中托付给村长抚养的龙凤胎",
+        "从基扎洛夫魔导研究所联手越狱的初代双子实验体",
+        "分别来自联邦与魔族阵营、在旅途中结伴的赏金猎人"
+      ],
+      "answerIndex": 0,
+      "explanation": "兰迪乌斯与义妹蕾伽尔在戈塔尔村遇袭后被迫踏上抗争之路，两人深厚的羁绊贯穿四代始终。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t1_6",
+      "era": "L4",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "雪露法妮尔",
+        "安洁丽娜"
+      ],
+      "pairImgs": [
+        "assets/media/stand_shelfaniel.png",
+        "assets/media/stand_angelina.png"
+      ],
+      "prompt": "《梦战 IV》卡昆西斯王室中，这两位风格迥异的高人气 SSR 公主是？",
+      "options": [
+        "温婉法系姐姐与直率近战妹妹组成的王室双子公主",
+        "分属卡昆西斯与雷吉奥斯两国联姻的王室表姐妹",
+        "同为大魔导师杰西卡收养并传授魔法的双子弟子",
+        "在耶雷斯大陆分别掌管魔导舰队与水军的女将军"
+      ],
+      "answerIndex": 0,
+      "explanation": "雪露法妮尔与安洁丽娜一文一武，是四代最具代表性的双子公主搭档。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t1_7",
+      "era": "LM",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "马修",
+        "泽瑞达"
+      ],
+      "pairImgs": [
+        "assets/media/img_64a2bfcf7f.webp",
+        "assets/media/stand_zerida.webp"
+      ],
+      "prompt": "在《梦幻模拟战》手游第一部主线中，这两位核心人物构成了怎样的宿命羁绊？",
+      "options": [
+        "圣剑铸剑者少年与魔剑阿鲁哈萨托化形而成的器灵少女",
+        "在萨尔拉斯村一同长大、青梅竹马的同乡兄妹",
+        "分别继承雷丁与波赞鲁血脉的两大阵营当代继承人",
+        "从托伊瓦尔时空裂隙共同穿越而来的远征搭档"
+      ],
+      "answerIndex": 0,
+      "explanation": "铸剑者与魔剑器灵之间的情感羁绊与宿命冲突，是手游第一部最打动玩家的核心叙事弧光。",
+      "link": "#timeline/work-15"
+    },
+    {
+      "id": "r_t1_8",
+      "era": "LM",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T1",
+      "pair": [
+        "巴尔加斯",
+        "艾米莉亚"
+      ],
+      "pairImgs": [
+        "assets/archive/a_4f6475e198.webp",
+        "assets/media/stand_emilia.png"
+      ],
+      "prompt": "跨越《梦战 II》与手游第一部的这两位刚毅枪兵，彼此的关系是？",
+      "options": [
+        "雷卡尔特炎龙团长与继承其意志长大的亲生女儿",
+        "同样效力于帝国炎龙兵团、情同手足的正副团长",
+        "在手游时空裂缝中才首次跨代联手的师徒搭档",
+        "分别守护帝国北境与卡尔萨斯边关的昔日劲敌"
+      ],
+      "answerIndex": 0,
+      "explanation": "顾家好汉巴尔加斯在二代留下深情遗憾，手游让其女艾米莉亚以 SSR 枪兵成长登场，精准击中老玩家情怀。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t2_1",
+      "era": "L2",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T2",
+      "pair": [
+        "杰西卡",
+        "埃格贝尔特"
+      ],
+      "pairImgs": [
+        "assets/archive/a_1946c39467.webp",
+        "assets/archive/a_e407065874.webp"
+      ],
+      "prompt": "在《梦战 II》中分属光辉与帝国阵营的这两位顶级魔导士，过去有着什么渊源？",
+      "options": [
+        "昔日情深义重、后因救世理念分歧而对立的师徒",
+        "曾在初代并肩对抗波赞鲁、后因魔剑反目的战友",
+        "同为古代克里姆索兰达魔导学院遗留的双子学者",
+        "分别担任巴尔迪亚与雷卡尔特宫廷首席的宿敌兄妹"
+      ],
+      "answerIndex": 0,
+      "explanation": "埃格贝尔特曾是杰西卡最器重的弟子，为了帮巴恩哈特尽快终结乱世而甘愿修习黑魔法，师徒对决极具悲剧张力。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t2_2",
+      "era": "L5",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T2",
+      "pair": [
+        "西格玛",
+        "维尔纳"
+      ],
+      "pairImgs": [
+        "assets/media/stand_sigma.png",
+        "assets/media/stand_werner.png"
+      ],
+      "prompt": "在《梦战 V》与手游第三部的完整设定中，这两位角色其实是什么关系？",
+      "options": [
+        "同一人的两种身份：维尔纳遭改造抹忆后成为西格玛",
+        "基扎洛夫用同一基因模板克隆出的双生兄弟实验体",
+        "在克里姆索兰达反抗战中先后执掌魔导枪的师徒",
+        "分别代表光明与黑暗意志的五代双主角平行分身"
+      ],
+      "answerIndex": 0,
+      "explanation": "西格玛（实验体 066）改造前的真名正是维尔纳，与拉姆达（玛丽安蒂尔）原本是一对恋人。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t2_3",
+      "era": "L5",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T2",
+      "pair": [
+        "拉姆达",
+        "玛丽安蒂尔"
+      ],
+      "pairImgs": [
+        "assets/media/img_b910e55056.webp",
+        "assets/media/stand_mariandel.png"
+      ],
+      "prompt": "同样贯穿《梦战 V》与手游第三部的这两位女性角色，彼此的本质关联是？",
+      "options": [
+        "同一人的前后形态：玛丽安蒂尔被改造后成为拉姆达",
+        "守护世界树与魔导树的两代克里姆索尼亚圣女",
+        "在基扎洛夫研究所中互相扶持逃亡的同期实验姐妹",
+        "分别承载圣剑与魔剑共鸣之力的双生巫女后裔"
+      ],
+      "answerIndex": 0,
+      "explanation": "拉姆达改造前的本源身份正是玛丽安蒂尔，手游补完了两人改造前后的完整情感前传。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t2_4",
+      "era": "LM",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T2",
+      "pair": [
+        "兰迪乌斯",
+        "树之贤者"
+      ],
+      "pairImgs": [
+        "assets/media/stand_landius.png",
+        "assets/media/stand_sage_trees.png"
+      ],
+      "prompt": "在《梦战 IV》与手游第二部的跨代时间线中，这两位角色的关系是？",
+      "options": [
+        "同一人的青年与晚年：百年后的兰迪乌斯成为树之贤者",
+        "在耶雷斯大陆传授兰迪乌斯剑术与魔导的隐世师父",
+        "克里姆索尼亚一族在四代战后选出的两代守护长老",
+        "分别代表卡昆西斯王室与世界树神殿的同代盟友"
+      ],
+      "answerIndex": 0,
+      "explanation": "树之贤者正是历经百年岁月沉淀的老年兰迪乌斯，是手游最具情怀厚度的跨代角色设计之一。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t2_5",
+      "era": "LM",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T2",
+      "pair": [
+        "马修",
+        "维坦"
+      ],
+      "pairImgs": [
+        "assets/media/img_64a2bfcf7f.webp",
+        "assets/media/stand_wehttam.png"
+      ],
+      "prompt": "手游主线推进至第三部时，主角马修与高人气反派维坦的深层关系是？",
+      "options": [
+        "同一灵魂的光暗宿命镜像，维坦即堕入黑暗的马修",
+        "在萨尔拉斯村失散多年的双胞胎兄弟与宿敌",
+        "铸剑者军团首领与复活的古代暗之王子波赞鲁本体",
+        "分别来自艾露萨莉亚与托伊瓦尔大陆的两代执剑者"
+      ],
+      "answerIndex": 0,
+      "explanation": "维坦（Wehttam）由 Matthew 倒拼而来，体现了「同样执剑，却因抉择走向截然相反宿命」的系列母题。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t2_6",
+      "era": "LM",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T2",
+      "pair": [
+        "伊梅尔达",
+        "冰渊凌御者"
+      ],
+      "pairImgs": [
+        "assets/archive/a_b5f37b6198.webp",
+        "assets/media/stand_llr_imelda.png"
+      ],
+      "prompt": "在手游品阶体系中，经典冰龙将军伊梅尔达与 LLR 冰渊凌御者的关系是？",
+      "options": [
+        "同一角色的经典本体与平行世界巅峰 LLR 典藏形态",
+        "雷卡尔特帝国两代前后继任的冰龙兵团女性统帅",
+        "在手游第四部新大陆觉醒的冰霜神明与地上代行者",
+        "分属帝国与黑暗轮回阵营、外形相似的魔导复制体"
+      ],
+      "answerIndex": 0,
+      "explanation": "LLR 冰渊凌御者以更高规格的美术与机制，重新演绎了冰龙女王伊梅尔达的巅峰姿态。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t2_7",
+      "era": "LM",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T2",
+      "pair": [
+        "巴尔加斯",
+        "炎龙破灭者"
+      ],
+      "pairImgs": [
+        "assets/archive/a_4f6475e198.webp",
+        "assets/media/stand_llr_vargas.png"
+      ],
+      "prompt": "经典猛将巴尔加斯与手游 LLR 炎龙破灭者之间的设定定位是？",
+      "options": [
+        "同一角色的经典形态与突破极限的 LLR 典藏形态",
+        "炎龙兵团创始人与后世继承其战甲的年轻徒弟",
+        "巴尔加斯在黑暗线被波赞鲁复活后的魔化亡灵形态",
+        "来自克里姆索兰达古代战场的炎龙血脉同源先祖"
+      ],
+      "answerIndex": 0,
+      "explanation": "炎龙破灭者是巴尔加斯的 LLR 典藏形态，承载着老玩家对这位帝国铁汉的极高人气。",
+      "link": "#characters"
+    },
+    {
+      "id": "r_t3_1",
+      "era": "EX",
+      "type": "relation",
+      "inputMode": "choice",
+      "level": "T3",
+      "pair": [
+        "无名者",
+        "伊塔"
+      ],
+      "pairImgs": [
+        "assets/media/img_ead43bece0.webp",
+        "assets/media/img_f1dc76c116.webp"
+      ],
+      "prompt": "在全新正统续作《梦战·剑之海》已公开的序章设定中，这两位核心人物的关系是？",
+      "options": [
+        "失去三年记忆的沙漠王国王子与担任刺客统帅的妹妹",
+        "分别来自艾露萨莉亚与剑之海大陆的跨海结盟战友",
+        "为争夺圣剑碎片而在沙漠古城不打不相识的宿敌",
+        "共同逃离古代魔导研究所并寻找身世的改造人搭档"
+      ],
+      "answerIndex": 0,
+      "explanation": "无名者与妹妹伊塔是《梦战·剑之海》最早公开的双核心人物，也是新作前期宣发最重要的角色锚点。",
+      "link": "#overview"
+    },
+    {
+      "id": "a_t0_1",
+      "era": "EX",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T0",
+      "prompt": "【宣发审稿排雷】审阅以下《梦战》35 周年怀旧专题通稿，哪一句存在明显的 IP 事实硬伤？",
+      "options": [
+        "1996 年《梦战 III》承接二代百年后的战火，在土星上率先尝试半实时军团冲锋。",
+        "1991 年世嘉 MD 初代开创了「指挥官＋佣兵团＋指挥光环」的军团战棋体制。",
+        "1995 年 SFC 版《Der Langrisser》引入四条阵营路线，催生「二五仔艾尔文」名梗。",
+        "2018 年紫龙旗下 BlackJack Studio 推出手游，保留兵种克制与带兵机制激活 IP。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项有硬伤：《梦战 III》不是二代续作，而是全系列最早的起源前传（讲述圣剑诞生与巴尔迪亚建国前史）。",
+      "link": "#world"
+    },
+    {
+      "id": "a_t0_2",
+      "era": "EX",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T0",
+      "prompt": "【宣发审稿排雷】以下四句用于《梦战》经典人设与音乐致敬海报的文案，哪一句写错了核心创作者分工？",
+      "options": [
+        "岩垂德行以华丽垫肩与锐利线条奠定五代视觉，漆原智志用铜管摇滚谱写战歌。",
+        "漆原智志笔下的华丽肩甲与浪漫面容，构成了老玩家对经典五代的第一视觉记忆。",
+        "岩垂德行创作的《Knights Errant》与《Leon》，至今仍是玩家公认的战棋神曲。",
+        "2019 年现代重制版由凪良重绘立绘，同时应老玩家呼声保留了漆原经典切换模式。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项把画师与作曲家写反了！漆原智志是灵魂画师，岩垂德行是灵魂作曲家——宣发稿绝对不可写反。",
+      "link": "#arts"
+    },
+    {
+      "id": "a_t0_3",
+      "era": "L1",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T0",
+      "prompt": "【宣发审稿排雷】审阅初代《梦幻模拟战 I》角色专题介绍，哪一句存在设定错误？",
+      "options": [
+        "兰斯原为巴尔迪亚王国飞骑统帅，在王城陷落后被迫投靠达尔希斯帝国。",
+        "雷丁在父王战死、巴尔迪亚陷落后拔出圣剑兰古利萨，率军踏上复国之路。",
+        "克丽丝在巡礼途中遇险为雷丁所救，一路相伴左右并最终成为巴尔迪亚王妃。",
+        "波赞鲁在幕后蛊惑达尔希斯皇帝狄高斯夺取圣剑，企图解除魔剑与卡奥斯封印。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项写错了兰斯的立场：兰斯原本就是达尔希斯帝国亲卫队骑士、飞骑统帅，识破黑幕后才与雷丁并肩作战。",
+      "link": "#characters"
+    },
+    {
+      "id": "a_t0_4",
+      "era": "EX",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T0",
+      "prompt": "【宣发审稿排雷】在撰写《梦战》与同类日式战棋对比分析稿时，哪一句出现了竞品混淆硬伤？",
+      "options": [
+        "《梦战》经典五代以「角色战败永久死亡＋武器耐久损耗」著称，容错率极低。",
+        "《梦战》以「指挥官带佣兵＋指挥光环」的大战场军团对撞，区别于单兵走格战棋。",
+        "「步克枪、枪克骑、骑克步」加上弓克飞、僧克魔，构成了梦战三十余年不变的基石。",
+        "站位紧贴指挥范围既能吃满攻防光环，还能在待机时恢复麾下佣兵的生命值。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项把《火焰纹章》的核心特征张冠李戴到了《梦战》头上，是战棋营销稿件最忌讳的竞品混淆。",
+      "link": "#design"
+    },
+    {
+      "id": "a_t1_1",
+      "era": "L2",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "【宣发审稿排雷】审阅《梦战 II》三十周年纪念长文，哪一句在版本史上写错了事实？",
+      "options": [
+        "1994 年 MD 原版《梦战 II》首创光辉、帝国、黑暗、独立四线结局，轰动业界。",
+        "1994 年《梦战 II》首次引入「女神问答」开局仪式，依据回答决定主角初始路线。",
+        "1997 年 PS1 合集版加入配音、过场动画与 CD 原声，成为无数中文玩家的启蒙版。",
+        "青龙骑士团团长利昂在萨尔拉斯村的压迫感与骑士孤傲，使其稳居全系列人气前列。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项版本史有误：1994 年 MD 原版只有光辉单线，四线多结局是 1995 年 SFC 版《Der Langrisser》的壮举。",
+      "link": "#timeline"
+    },
+    {
+      "id": "a_t1_2",
+      "era": "L4",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "【宣发审稿排雷】审阅《梦战 IV & V》耶雷斯篇专题文案，哪一句存在明显设定偏差？",
+      "options": [
+        "四代主角兰迪乌斯与五代主角西格玛均在艾露萨莉亚大陆展开反抗帝国的战争。",
+        "四代在回归传统格子战棋的同时，引入了按行动值穿插出手的「行动顺序」机制。",
+        "基扎洛夫横跨四、五两代充当幕后黑手，秘密推行魔导科技与人体改造实验计划。",
+        "五代大胆揭开克里姆索兰达古代文明与双剑真相，为经典五部曲画上宏大收束句号。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项大陆写错了：四代与五代的主舞台已从艾露萨莉亚转移至全新的「耶雷斯大陆」。",
+      "link": "#world"
+    },
+    {
+      "id": "a_t1_3",
+      "era": "LM",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "【宣发审稿排雷】审阅《梦幻模拟战》手游七年长青复盘稿，哪一句存在口径错误？",
+      "options": [
+        "手游主线第一部紧接《梦战 II》结束十年后展开，由马修组建铸剑者军团重铸圣剑。",
+        "「时空裂缝」用手游战棋重编历代正传战役，成为连接老玩家情怀与新玩家入坑的桥梁。",
+        "「超绝强化」将光辉、帝国、公主、黑暗等阵营情怀转化为实战引擎，激活跨代组队。",
+        "第四部「门扉彼端」开启托伊瓦尔新大陆，由罗兰、普蕾茜亚、安德里奥接棒主角团。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项时间线错误：手游第一部正统承接的是《梦战 V》结束约 150 年后的艾露萨莉亚，而非二代后十年。",
+      "link": "#timeline/work-15"
+    },
+    {
+      "id": "a_t1_4",
+      "era": "EX",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "【宣发审稿排雷】审阅玩家文化与社区梗科普卡片，哪一句把玩家黑话解释错了？",
+      "options": [
+        "「奶骑」指代的是二代光之巫女莉亚娜，「狗子」指代的是初代巴尔迪亚战犬。",
+        "「二五仔艾尔文」源自《Der》四线自由倒戈设计，是老玩家极具亲切感的爱称。",
+        "「光辉三小强」指马修、艾梅达、格尼尔三位从开服一路陪伴玩家成长的初始主角。",
+        "「打兄贵」源自二代《超兄贵》隐藏关彩蛋，在手游中演变为全服每日必刷的练兵本。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项黑话配对错误：「奶骑」是三代 SSR 蒂亚莉丝（骑兵奶妈），「狗子」是三代圣兽 SSR 古巨拉。",
+      "link": "#culture"
+    },
+    {
+      "id": "a_t2_1",
+      "era": "L2",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "【宣发审稿排雷】审阅「雷卡尔特帝国四将军」人物志推送，哪一句把四将军成员写错了？",
+      "options": [
+        "帝国四将军由青龙利昂、黑龙埃格贝尔特、炎龙巴尔加斯与白龙兰斯共同组成。",
+        "青龙骑士团团长利昂被誉为大陆第一骑士，终生效忠于巴恩哈特的统一霸业。",
+        "黑龙魔导士团团长埃格贝尔特曾师从杰西卡，甘愿背负黑魔法代价终结乱世。",
+        "冰龙兵团团长伊梅尔达作风冷酷严厉，在手游中还推出了平行巅峰形态冰渊凌御者。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项写错了第四位将军：帝国四将军是青龙利昂、黑龙埃格贝尔特、炎龙巴尔加斯、冰龙伊梅尔达（兰斯是初代达尔希斯骑士）。",
+      "link": "#characters"
+    },
+    {
+      "id": "a_t2_2",
+      "era": "L5",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "【宣发审稿排雷】审阅《梦战 V》角色前尘深度考据稿，哪一句与官方设定不符？",
+      "options": [
+        "西格玛与拉姆达改造前本是兄妹，因王城政变失散后被基扎洛夫抓入研究所。",
+        "西格玛本名维尔纳、拉姆达本名玛丽安蒂尔，改造前原本是一对彼此珍视的恋人。",
+        "飞兵少女克拉蕾特继承了二代卡尔萨斯公主雪莉的王室血脉，性格同样自由奔放。",
+        "欧米伽同为基扎洛夫制造的强化改造人，性格偏执狂傲，在五代中长期视西格玛为宿敌。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项关系写错了：维尔纳（西格玛）与玛丽安蒂尔（拉姆达）原本是相爱的恋人，而非兄妹。",
+      "link": "#characters"
+    },
+    {
+      "id": "a_t3_1",
+      "era": "EX",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "【宣发审稿排雷】审阅《梦战》IP 发展周期战略复盘 PPT，哪一句把历史节点写错了？",
+      "options": [
+        "2019 年主机《I&II》重制版先行大卖引爆口碑，紫龙随后才立项推出手游版。",
+        "1991–1998 年经典五部曲由美赛亚发行、Career Soft 操刀，奠定 90 年代战棋地位。",
+        "五代完结后 IP 历经近二十年低谷，2018 年手游上线才真正推动系列重回大众视野。",
+        "手游长青与经典积累，为全新正统续作《梦战·剑之海》承接 35 年资产打下基础。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项因果与年份倒置：是 2018 年手游率先大爆重新激活 IP，2019 年才推出的《I&II》现代重制版。",
+      "link": "#strategy"
+    },
+    {
+      "id": "a_t3_2",
+      "era": "EX",
+      "type": "audit",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "【宣发审稿排雷】审阅《梦战·剑之海》品牌屋对外口径手册，哪一句违背了当前定调？",
+      "options": [
+        "《剑之海》将彻底切割双神双剑与英雄浪漫底色，转向纯科幻星际机甲世界观。",
+        "品牌精髓定调为「剑锋所指，唯忠于你的抉择」，承接历代多线抉择与信念碰撞。",
+        "新作序章围绕失去三年记忆的沙漠王国王子「无名者」与刺客统帅「伊塔」展开。",
+        "在传承战棋策略与史诗美学的同时，以「剑之海」全新舞台面向新一代策略玩家。"
+      ],
+      "answerIndex": 0,
+      "explanation": "A 项违背品牌定调：《剑之海》是在保留双神双剑与英雄浪漫底色之上开拓全新舞台，而非切割 IP 基因。",
+      "link": "#strategy"
+    },
+    {
+      "id": "t3_ip_rights",
+      "era": "EX",
+      "type": "story",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "在《梦幻模拟战》35 年 IP 授权与版权脉络中，目前持有系列原始日本版权、向紫龙授权开发手游与新作的公司是？",
+      "options": [
+        "Extreme（日本版权持有方）",
+        "Square Enix（史克威尔艾尼克斯）",
+        "Atlus（阿特拉斯株式会社）",
+        "Sega（世嘉株式会社本社）"
+      ],
+      "answerIndex": 0,
+      "explanation": "美赛亚母公司 NCS 后来将其游戏版权业务重组为 Extreme，紫龙正是获得 Extreme 官方授权开发《梦战》手游与新作《剑之海》。",
+      "link": "#strategy"
+    },
+    {
+      "id": "t3_brand_essence",
+      "era": "EX",
+      "type": "story",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "本站品牌屋为《梦幻模拟战》及《剑之海》凝练的核心品牌精髓（Brand Essence）是哪一句？",
+      "options": [
+        "剑锋所指，唯忠于你的抉择",
+        "双剑交锋，永恒的光暗宿命",
+        "英雄集结，重燃经典战棋魂",
+        "跨越千年，守望圣剑的荣光"
+      ],
+      "answerIndex": 0,
+      "explanation": "「剑锋所指，唯忠于你的抉择」把梦战最打动人的多线抉择、阵营信念与英雄浪漫凝成一句话。",
+      "link": "#strategy"
+    },
+    {
+      "id": "t3_timeline_order",
+      "era": "EX",
+      "type": "history",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "以下哪一组排序准确对应《梦幻模拟战》经典五部曲及手游的「游戏内世界观编年史」先后顺序？",
+      "options": [
+        "III（起源）→ I → II → IV → V → 手游",
+        "I → II → III → IV → V → 手游",
+        "I → III → II → IV → V → 手游",
+        "III（起源）→ II → I → V → IV → 手游"
+      ],
+      "answerIndex": 0,
+      "explanation": "现实发售是 I→II→III→IV→V，但游戏内编年史中 III 是最早的圣剑起源篇，随后依次为 I→II→IV→V→手游（V 后约 150 年）。",
+      "link": "#world"
+    },
+    {
+      "id": "t3_release_order",
+      "era": "EX",
+      "type": "history",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "以下哪一组排序准确反映了《梦幻模拟战》核心产品在现实世界的「公开发售」时间顺序？",
+      "options": [
+        "I (91) → II (94) → Der (95) → III (96) → IV (97) → V (98)",
+        "I (91) → Der (93) → II (94) → III (96) → IV (97) → V (98)",
+        "III (91) → I (94) → II (95) → IV (97) → V (98) → 手游 (18)",
+        "I (91) → II (94) → III (95) → Der (96) → IV (97) → V (98)"
+      ],
+      "answerIndex": 0,
+      "explanation": "现实发售坐标：1991 初代 MD → 1994 二代 MD → 1995 Der SFC → 1996 三代 SS → 1997 四代 SS → 1998 五代 SS。",
+      "link": "#timeline"
+    },
+    {
+      "id": "t3_art_phases",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "复盘《梦幻模拟战》三十余年美术演变，以下哪一段概括最符合老玩家社群的真实口碑周期？",
+      "options": [
+        "90年代漆原黄金期 → 千年纪/转生换画师低谷 → 手游兼顾经典重绘 → 重制版争议与经典切换",
+        "90年代像素写实期 → 千年纪确立漆原垫肩风格 → 转生口碑登顶 → 手游转向极简扁平风",
+        "初代至五代由凪良持续操刀 → 手游首次邀请漆原智志回归 → 剑之海改回像素复古立绘",
+        "经典五代主打欧美写实板甲 → 2015转生回归日式赛璐璐 → 2019重制版统一全系列画风"
+      ],
+      "answerIndex": 0,
+      "explanation": "吃透这四段美术口碑周期，才能理解为何老玩家对「漆原浪漫气质」极度敏感，也能精准指导《剑之海》视觉宣发。",
+      "link": "#arts"
+    },
+    {
+      "id": "t3_jzh_cast",
+      "era": "EX",
+      "type": "story",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "在《梦战·剑之海》已公开的阵容中，除了新主角「无名者」与「伊塔」，还同步公开了哪些经典老角色的新作形象？",
+      "options": [
+        "艾尔文、雪莉、克丽丝、迪哈尔特（高利哈特）等经典面孔",
+        "仅保留波赞鲁与杰西卡，其余历代主角均确认不再登场",
+        "以兰迪乌斯、西格玛、拉姆达等耶雷斯四五代阵容为首发核心",
+        "以手游第四部罗兰、普蕾茜亚、安德里奥作为新作第一主角团"
+      ],
+      "answerIndex": 0,
+      "explanation": "《剑之海》采取「沙漠王国新主角（无名者/伊塔）＋艾尔文/雪莉/克丽丝/迪哈尔特等经典面孔焕新」的双轨策略，兼顾拉新与情怀承接。",
+      "link": "#characters"
+    },
+    {
+      "id": "t3_pr_risk",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "在为《梦战·剑之海》策划核心向玩家沟通与社区投放时，以下哪项最容易触发老玩家的强烈反弹？",
+      "options": [
+        "弱化战棋走格与带兵策略，在买量素材中包装成全自动挂机数值卡牌",
+        "在纪念专题中重点致敬漆原智志经典原画与岩垂德行原声配乐",
+        "强调多阵营信念碰撞与玩家自主抉择，而非单一脸谱化正邪叙事",
+        "在新作中延续步枪骑飞僧兵种克制，并保留兄贵等经典社区彩蛋"
+      ],
+      "answerIndex": 0,
+      "explanation": "老玩家最珍惜的是《梦战》的硬核战棋尊严与英雄浪漫气质，把产品包装成廉价挂机卡牌是最致命的口碑雷区。",
+      "link": "#strategy"
+    },
+    {
+      "id": "t3_ost_md",
+      "era": "EX",
+      "type": "culture",
+      "inputMode": "choice",
+      "level": "T3",
+      "prompt": "岩垂德行为早期 MD 版《梦战 I & II》谱写的配乐之所以在 30 多年后仍被奉为神作，技术与艺术层面最受称道的是？",
+      "options": [
+        "在 16 位 FM 调频芯片的严苛音轨限制下，写出了堪比交响摇滚的史诗张力",
+        "率先在 MD 卡带中内置真人交响乐团 CD 音轨与多语种人声合唱",
+        "全曲采用极简环境白噪音与钢琴独奏，开创日式战棋克制低保真美学",
+        "直接改编自古典歌剧总谱，未加入任何现代电吉他与打击乐元素"
+      ],
+      "answerIndex": 0,
+      "explanation": "在 90 年代硬件受限的 FM 音源里榨出极具英雄气概的铜管与摇滚旋律，是岩垂德行被老玩家封神的重要原因。",
+      "link": "#arts"
+    },
+    {
+      "id": "j_t3_5",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "目前持有《梦幻模拟战》日本原始 IP 版权并向紫龙授权开发手游与《剑之海》的公司是 Extreme。",
+      "answerBool": true,
+      "explanation": "正确。美赛亚母公司 NCS 重组后由 Extreme 持有 IP 版权，紫龙通过官方授权深耕《梦战》系列。",
+      "link": "#strategy"
+    },
+    {
+      "id": "j_t3_6",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "在《梦幻模拟战》的游戏内世界观编年史中，发售顺序（I→II→III→IV→V）与剧情时间顺序完全一致。",
+      "answerBool": false,
+      "explanation": "错误。发售顺序是 I→II→III→IV→V，但剧情编年史中 III 是最早的圣剑起源前传（III→I→II→IV→V→手游）。",
+      "link": "#world"
+    },
+    {
+      "id": "j_t3_7",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "《梦战·剑之海》已公开的阵容中，除了新主角无名者与伊塔外，也保留了艾尔文、雪莉、克丽丝等经典角色的新作形象。",
+      "answerBool": true,
+      "explanation": "正确。新作以「新主角开拓舞台＋经典英雄情怀锚点」双线并进。",
+      "link": "#characters"
+    },
+    {
+      "id": "j_t3_8",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T3",
+      "prompt": "《梦战》品牌屋中最具识别度的四大视觉符号资产包括圣剑兰古利萨、漆原风华丽垫肩、双神对抗意象与经典战棋格。",
+      "answerBool": true,
+      "explanation": "正确。这组 DBA（品牌独特资产）是海报、PV 与视觉延展中最应优先调用的记忆抓手。",
+      "link": "#strategy"
+    },
+    {
+      "id": "m_t0_1",
+      "era": "L2",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T0",
+      "prompt": "【多选】以下哪些人物属于《梦幻模拟战 II》雷卡尔特帝国「四大军团长（帝国四将军）」？",
+      "options": [
+        "青龙骑士团团长利昂",
+        "黑龙魔导士团埃格贝尔特",
+        "炎龙兵团团长巴尔加斯",
+        "达尔希斯飞骑统帅兰斯"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "帝国四将军是利昂、埃格贝尔特、巴尔加斯与冰龙伊梅尔达；兰斯是初代达尔希斯帝国骑士。",
+      "link": "#characters"
+    },
+    {
+      "id": "m_t0_2",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T0",
+      "prompt": "【多选】以下哪些要素属于《梦幻模拟战》区别于《火焰纹章》的核心玩法基因？",
+      "options": [
+        "指挥官携带多队佣兵作战",
+        "指挥范围提供攻防光环与回血",
+        "步克枪、枪克骑、骑克步循环",
+        "角色战败永久死亡与武器耐久"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "前三项是《梦战》的立身之本；「永久死亡＋武器耐久」是《火焰纹章》的标志机制。",
+      "link": "#design"
+    },
+    {
+      "id": "m_t0_3",
+      "era": "L2",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T0",
+      "prompt": "【多选】1995 年 SFC 版《Der Langrisser》为艾尔文提供的四条阵营路线中，包含以下哪几条？",
+      "options": [
+        "光辉军团路线",
+        "雷卡尔特帝国路线",
+        "黑暗势力路线",
+        "独立霸者路线"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四条全部正确！正是这四条完全不同的立场抉择，铸就了《Der》的封神地位与「二五仔艾尔文」名梗。",
+      "link": "#world"
+    },
+    {
+      "id": "m_t0_4",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T0",
+      "prompt": "【多选】关于《梦战》经典五部曲的幕后灵魂人物与品牌，以下哪些配对是准确的？",
+      "options": [
+        "漆原智志 — 经典五代灵魂人设画师",
+        "岩垂德行 — 经典五代及手游作曲家",
+        "美赛亚（Masaya）— 经典五代发行品牌",
+        "凪良 — 1991 年初代 MD 版原画师"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "前三位准确无误；凪良负责的是 2019 年《I & II》现代重制版的新立绘，并非 1991 年初代。",
+      "link": "#arts"
+    },
+    {
+      "id": "m_t1_1",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】以下哪些属于老玩家圈子里人尽皆知的《梦战》高频名梗与社区文化符号？",
+      "options": [
+        "二五仔艾尔文（四线自由倒戈）",
+        "兄贵健身房（源自《超兄贵》彩蛋）",
+        "大陆第一骑士利昂（萨尔拉斯村劝退）",
+        "开局女神问答（决定主角初始职业）"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四项全是含金量极高的社区高频共鸣点，做情怀向传播与玩家互动时几乎必用。",
+      "link": "#culture"
+    },
+    {
+      "id": "m_t1_2",
+      "era": "LM",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】2018 年《梦幻模拟战》手游之所以能成为老 IP 手游化长青标杆，核心依托了以下哪些设计？",
+      "options": [
+        "保留兵种克制与带兵手操走格",
+        "时空裂缝浓缩重编历代正传战役",
+        "阵营超绝强化凝聚历代跨作角色",
+        "彻底删去剧情主打纯挂机推图"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "手游靠「硬核战棋还原＋时空裂缝情怀＋阵营超绝策略」三驾马车实现了长青，绝非挂机换皮。",
+      "link": "#timeline/work-15"
+    },
+    {
+      "id": "m_t1_3",
+      "era": "LM",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】在手游《梦幻模拟战》中，以下哪些角色属于「第一部初始主角团（光辉三小强）」？",
+      "options": [
+        "剑士马修",
+        "神官艾梅达",
+        "枪兵格尼尔",
+        "魔剑器灵泽瑞达"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "「光辉三小强」专指马修、艾梅达、格尼尔三位初始主角；泽瑞达是第一部中后期人气原创 SSR。",
+      "link": "#culture"
+    },
+    {
+      "id": "m_t1_4",
+      "era": "LM",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】手游主线推进至第四部「门扉彼端」时，在托伊瓦尔大陆领衔的新主角团包含以下哪几位？",
+      "options": [
+        "罗兰",
+        "普蕾茜亚",
+        "安德里奥",
+        "马修"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "第四部「门扉彼端」由罗兰、普蕾茜亚、安德里奥三位新主角领衔接棒。",
+      "link": "#timeline/work-15"
+    },
+    {
+      "id": "m_t1_5",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】以下哪些游戏主机平台曾作为《梦幻模拟战》经典五部曲（1991–1998）的首发主力平台？",
+      "options": [
+        "世嘉 Mega Drive（MD）",
+        "任天堂 Super Famicom（SFC）",
+        "世嘉土星（Sega Saturn / SS）",
+        "任天堂 3DS 掌机"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "经典五部曲首发跨越 MD（I/II）、SFC（Der）、SS（III/IV/V）；3DS 对应的是 2015 年外传《转生》。",
+      "link": "#arcade"
+    },
+    {
+      "id": "m_t1_6",
+      "era": "L1",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】以下哪些角色首次登场于初代《梦幻模拟战 I》（含重制版新增核心角色）？",
+      "options": [
+        "巴尔迪亚王子雷丁",
+        "见习僧侣克丽丝",
+        "达尔希斯骑士兰斯",
+        "卡尔萨斯公主雪莉"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "雷丁、克丽丝、兰斯皆出自初代；雪莉是《梦战 II》的高人气飞兵公主。",
+      "link": "#characters"
+    },
+    {
+      "id": "m_t2_1",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】在《梦战》全系列跨越百年的设定中，以下哪些组合实质上是「同一人物的不同时期或平行形态」？",
+      "options": [
+        "西格玛 ↔ 维尔纳（改造前后）",
+        "兰迪乌斯 ↔ 树之贤者（青年与晚年）",
+        "马修 ↔ 维坦（光暗宿命镜像）",
+        "莉亚娜 ↔ 拉娜（双胞胎姐妹）"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "前三组都是同一人的不同阶段或镜像；莉亚娜与拉娜是独立的双胞胎姐妹。",
+      "link": "#characters"
+    },
+    {
+      "id": "m_t2_2",
+      "era": "LM",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】以下哪些手游「LLR 典藏形态」是围绕经典二代帝国/初代人气老角色重塑的平行巅峰形态？",
+      "options": [
+        "冰渊凌御者（伊梅尔达）",
+        "炎龙破灭者（巴尔加斯）",
+        "辉耀圣召使（克丽丝）",
+        "树之贤者（兰迪乌斯）"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "冰渊凌御者、炎龙破灭者、辉耀圣召使均为 LLR 典藏形态；树之贤者是手游第二部的常规 SSR。",
+      "link": "#characters"
+    },
+    {
+      "id": "m_t2_3",
+      "era": "L4",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】以下哪些角色的核心主线故事发生在「耶雷斯大陆」（《梦战 IV》与《梦战 V》）？",
+      "options": [
+        "兰迪乌斯与蕾伽尔",
+        "雪露法妮尔与安洁丽娜",
+        "西格玛与拉姆达",
+        "迪哈尔特与露娜"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "四代与五代舞台为耶雷斯大陆；迪哈尔特与露娜出自三代起源篇（拉卡斯王国 / 艾露萨莉亚）。",
+      "link": "#world"
+    },
+    {
+      "id": "m_t2_4",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】以下哪些属于《梦战》历代作品中极具代表性的「双生 / 义兄妹」情感羁绊组合？",
+      "options": [
+        "莉亚娜 与 拉娜（光暗双子）",
+        "雪露法妮尔 与 安洁丽娜（王室双子）",
+        "兰迪乌斯 与 蕾伽尔（戈塔尔义兄妹）",
+        "兰斯 与 贝蒂（帝国义兄妹）"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四组全对！双生与兄妹羁绊是《梦战》极为高频的情感母题（新作《剑之海》的无名者与伊塔亦延续此传统）。",
+      "link": "#characters"
+    },
+    {
+      "id": "m_t2_5",
+      "era": "L3",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】关于《梦战 III》《IV》《V》在战棋机制上的演进，以下哪些对应关系是正确的？",
+      "options": [
+        "三代：大胆尝试半实时军团冲锋与好感度",
+        "四代：回归格子战棋并引入行动顺序机制",
+        "五代：打磨成熟行动值与魔法咏唱等待",
+        "五代：首次取消全部佣兵改为纯单人决斗"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "前三项精准概括了土星三部曲的机制演进；五代依然保留了《梦战》标志性的带兵体系。",
+      "link": "#timeline"
+    },
+    {
+      "id": "m_t3_1",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T3",
+      "prompt": "【多选】在《梦战·剑之海》品牌屋规划中，以下哪些属于最具辨识度的核心视觉与精神资产（DBA）？",
+      "options": [
+        "圣剑兰古利萨与魔剑阿鲁哈萨托双剑符号",
+        "漆原智志奠定的华丽垫肩与古典战甲浪漫",
+        "指挥官与佣兵交锋的经典战棋方格意象",
+        "多线抉择下「忠于自我信念」的英雄弧光"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四项全部命中《梦战》最不可替代的视觉与精神壁垒，是《剑之海》所有对外创意的源头活水。",
+      "link": "#strategy"
+    },
+    {
+      "id": "m_t3_2",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T3",
+      "prompt": "【多选】在为《梦战·剑之海》撰写对外宣发稿件时，以下哪些属于必须严防死守的「一写就翻车」红线？",
+      "options": [
+        "把《梦战 III》误写成二代之后的百年续作",
+        "把 1997 年 PS1 合集版与 2019 年重制版混为一谈",
+        "把《火焰纹章》的永久死亡机制安到《梦战》头上",
+        "把漆原智志与岩垂德行的美术/音乐分工写反"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四条全是过往媒体与外包文案中最常踩的致命硬伤，T0 培训的核心目标就是彻底消灭这四类错误。",
+      "link": "#strategy"
+    },
+    {
+      "id": "m_t3_3",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T3",
+      "prompt": "【多选】关于全新正统续作《梦战·剑之海》目前公开的核心信息，以下哪些表述是准确的？",
+      "options": [
+        "由获 Extreme 授权的紫龙团队承接 35 年 IP 打造",
+        "序章围绕失忆沙漠王子「无名者」与妹妹「伊塔」展开",
+        "同步焕新艾尔文、雪莉、克丽丝等经典英雄形象",
+        "延续双神双剑与英雄浪漫底色，聚焦「忠于你的抉择」"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四项全部符合当前官方公开信息与品牌屋战略定调。",
+      "link": "#overview"
+    },
+    {
+      "id": "k_lore_gaia",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "level": "T1",
+      "prompt": "《梦幻模拟战》故事发生的主世界行星叫什么名字？（太古超大陆后来分裂为艾露萨莉亚、耶雷斯等大陆）",
+      "answer": "盖亚",
+      "aliases": [
+        "行星盖亚",
+        "Gaia"
+      ],
+      "hint1": "与希腊神话中大地女神同名的行星，中文 2 个字",
+      "hint2": "首字为「盖」，英文 Gaia",
+      "explanation": "行星盖亚（Gaia）是《梦战》物质主世界，曾与红月克里姆索尼亚爆发太古魔导战争。",
+      "link": "#world"
+    },
+    {
+      "id": "k_lore_haja",
+      "era": "L3",
+      "type": "fill",
+      "inputMode": "fill",
+      "level": "T1",
+      "prompt": "在《梦战 III》英雄齐格哈特注入灵魂成为圣剑「兰古利萨」之前，这把剑原本的名字叫什么？",
+      "answer": "破邪之剑",
+      "aliases": [
+        "破邪剑",
+        "破邪之刃"
+      ],
+      "hint1": "由露茜莉丝仿照魔剑修补打造的前身圣器，中文 4 个字",
+      "hint2": "以「破邪」开头",
+      "explanation": "圣剑兰古利萨的前身正是「破邪之剑」，在三代融入齐格哈特灵魂后才真正觉醒为抗衡魔剑的圣剑。",
+      "link": "#world"
+    },
+    {
+      "id": "k_lore_runestone",
+      "era": "EX",
+      "type": "fill",
+      "inputMode": "fill",
+      "level": "T1",
+      "prompt": "在《梦战》经典转职与手游深度养成中，最标志性、用于开启跨线高级职业的稀缺核心道具叫什么？",
+      "answer": "魔导石",
+      "aliases": [
+        "魔导晶石",
+        "Runestone"
+      ],
+      "hint1": "手游老玩家最精打细算的跨线转职核心资源，中文 3 个字",
+      "hint2": "以「魔导」开头，共 3 个字",
+      "explanation": "「魔导石」是梦战职业树养成的标志性道具，贯穿玩家规划转职路线与全精通属性的核心记忆。",
+      "link": "#design"
+    },
+    {
+      "id": "l_t0_boser_title",
+      "era": "EX",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T0",
+      "prompt": "关于贯穿全系列的暗之王子「波赞鲁（Böser）」，以下哪项设定最符合官方正史？",
+      "options": [
+        "它是混沌之神代行者的传承称号，并非单一个体本名",
+        "他是太古时代唯一永生不灭的初代魔族亲王本人",
+        "他是魔剑阿鲁哈萨托在三代碎裂后凝聚的独立器灵",
+        "他是光之女神露茜莉丝堕落后分化出的暗面分身"
+      ],
+      "answerIndex": 0,
+      "explanation": "「波赞鲁」是称号传承制：三代为最古波赞鲁，后由帝国元帅亚鲁特缪拉接任，1/2/4/5 代反复现身的则是保罗（帕乌鲁）。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t0_lang_origin",
+      "era": "L3",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T0",
+      "prompt": "从世界观造物史来看，圣剑「兰古利萨」与魔剑「阿鲁哈萨托」的真实诞生先后关系是？",
+      "options": [
+        "魔剑诞生在先，圣剑是露茜莉丝仿照魔剑修补而成的破邪之剑",
+        "圣剑诞生在先，魔剑是卡奥斯窃取圣剑图纸仿制的混沌兵器",
+        "双剑由太古盖亚与赤月工匠在同一熔炉中同时铸造而成",
+        "双剑原是一把完整太古神剑，在浮空城决战中一分为二"
+      ],
+      "answerIndex": 0,
+      "explanation": "这是《梦战》最具深度的反转设定之一：圣剑兰古利萨实为仿制魔剑阿鲁哈萨托并注入秩序律法与齐格哈特灵魂而成的中和器。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t1_alh_scifi",
+      "era": "L5",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "《梦战 V》揭开魔剑「阿鲁哈萨托」的科幻本源后，它除统御魔物外还充当什么核心道具？",
+      "options": [
+        "赤月王族专用兵器，也是启动浮空城与轨道炮「佩利亚」的钥匙",
+        "古代盖亚帝国封印混沌之神卡奥斯肉身的唯一时空枷锁",
+        "连接艾露萨莉亚与托伊瓦尔大陆的古代跨海传送法器",
+        "用于直接抽取光之女神露茜莉丝神格的魔导增幅圣杖"
+      ],
+      "answerIndex": 0,
+      "explanation": "五代彻底揭晓魔剑的高维科技本质：它既是赤月王族兵器，更是启动浮空方舟与轨道破坏卫星「佩利亚」的核心密钥。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t1_crim_cycle",
+      "era": "L5",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "在盖亚与红月克里姆索尼亚的双星轨道设定中，红月每隔多久会再度接近盖亚一次？",
+      "options": [
+        "每隔 200 年接近一次，被视为暗神复苏的天象前兆",
+        "每隔 1000 年接近一次，恰逢大魔导师杰西卡转生周期",
+        "每隔 50 年接近一次，决定雷卡尔特与巴尔迪亚的战局",
+        "每隔 500 年接近一次，仅在双剑同时觉醒时才会显现"
+      ],
+      "answerIndex": 0,
+      "explanation": "太古起义的巨大魔法冲击将红月推入椭圆轨道，从此每 200 年接近盖亚一次，成为魔族与灾难复苏的周期象征。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t1_landius_ex",
+      "era": "L4",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "圣剑兰古利萨原则上只认光辉后裔血脉，但正传中哪位「非光辉血脉」主角是唯一能真正执剑的特例？",
+      "options": [
+        "四代主角兰迪乌斯（克里姆索兰达血脉）",
+        "二代帝国团长利昂（雷卡尔特骑士血脉）",
+        "五代主角西格玛（雷吉奥斯改造人实验体）",
+        "三代帝国元帅亚鲁特缪拉（利古利亚王族）"
+      ],
+      "answerIndex": 0,
+      "explanation": "四代主角兰迪乌斯虽出身赤月克里姆索兰达血脉，却凭高洁意志获得圣剑认可，成为正传中极富象征意义的特例。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t1_jessica_all",
+      "era": "EX",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "在《梦幻模拟战》全系列所有人物中，唯一在「经典 1–5 代正传与手游」中全部登场的角色是？",
+      "options": [
+        "借转生术跨越数千年的大魔导师杰西卡",
+        "每代借魔剑复活现身的暗之王子波赞鲁",
+        "自太古时代便守护光之女神的圣兽古巨拉",
+        "作为圣剑剑灵庇护后裔的英雄齐格哈特"
+      ],
+      "answerIndex": 0,
+      "explanation": "杰西卡是露茜莉丝在人间的永恒守望者，也是唯一全勤 1–5 代正传与手游的灵魂人物（波赞鲁则是不同个体继承的称号）。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t1_dark_rod",
+      "era": "L2",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "在《梦幻模拟战 II》主线中，除了光暗双子巫女的力量外，解开魔剑「阿鲁哈萨托」封印还需要哪件关键道具？",
+      "options": [
+        "沉睡于古代遗迹中的「暗之权杖」",
+        "巴尔迪亚王室代代相传的「光之圣冠」",
+        "雷卡尔特帝国秘藏的「青龙战徽」",
+        "拉卡斯浮空城坠落留下的「圣兽核心」"
+      ],
+      "answerIndex": 0,
+      "explanation": "「暗之权杖」是二代贯穿中前期的核心麦高芬道具，帝国与黑暗阵营夺取它正是为了配合巫女之力解封魔剑。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t1_gates",
+      "era": "EX",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T1",
+      "prompt": "在《梦战》太古神话与魔导设定中，盖亚人与红月人分别筑起哪两座「门」作为光暗力量的核心枢纽？",
+      "options": [
+        "「露茜莉丝之门」与「卡奥斯之门」",
+        "「圣剑之门」与「魔剑之门」",
+        "「艾露萨莉亚之门」与「耶雷斯之门」",
+        "「浮空城之门」与「世界树之门」"
+      ],
+      "answerIndex": 0,
+      "explanation": "盖亚人筑起露茜莉丝之门抵御混沌，红月人为汲取魔力筑起卡奥斯之门，秩序与混沌由此形成制衡格局。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t2_guyframe",
+      "era": "EX",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "太古时代盖亚人类联合流放者起义反抗红月克里姆索尼亚统治时，曾动用过哪种隐藏在设定中的古代兵器？",
+      "options": [
+        "古代魔动巨兵（机甲 Guyframe）",
+        "由露茜莉丝亲手铸造的初代浮空战舰",
+        "巴尔迪亚先祖打造的十二圣骑士战车",
+        "借助世界树根系催生的太古魔龙军团"
+      ],
+      "answerIndex": 0,
+      "explanation": "古代机甲 Guyframe（魔动巨兵）是《梦战》暗藏硬核科幻血统的经典伏笔，甚至串联起 1988 年前作外传《炎之大地》。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t2_gendorasil",
+      "era": "L4",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "在《梦战 IV》耶雷斯大陆篇中，除混沌之神卡奥斯外，还引入了哪位与基扎洛夫缔结契约的邪神？",
+      "options": [
+        "邪神甘多拉基路（基扎洛夫的野心契约者）",
+        "邪神库鲁加（手游第二部登场的混沌化身）",
+        "深渊古神赛贝拉（托伊瓦尔大陆的太古神明）",
+        "暗黑魔神法夫纳（达尔希斯帝国的图腾神）"
+      ],
+      "answerIndex": 0,
+      "explanation": "四代引入了邪神甘多拉基路，基扎洛夫企图借其力量掌控耶雷斯大陆，展现了不同于单纯「卡奥斯体系」的权谋野心。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t2_worldtree",
+      "era": "L5",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "在《梦战 V》终章中，赤月王子雷因法鲁斯企图借助改造素体拉姆达与「世界树」共鸣，他的真正目的是？",
+      "options": [
+        "将盖亚一半的星球能量输送回衰落的赤月以拯救故土",
+        "彻底摧毁露茜莉丝之门，让卡奥斯永久吞噬行星盖亚",
+        "复活在四代战死的基扎洛夫，重启魔导人体改造计划",
+        "斩断双剑与神明的联系，将艾露萨莉亚沉入海底"
+      ],
+      "answerIndex": 0,
+      "explanation": "雷因法鲁斯并非脸谱化反派，他为了拯救能源枯竭的母星克里姆索兰达不惜牺牲盖亚，赋予了五代极强的悲剧厚重感。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t2_two_alh",
+      "era": "LM",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "在《梦幻模拟战》手游第二部主线中，雷因法鲁斯回归引发新一轮危机的一个关键设定突破是？",
+      "options": [
+        "他将滞留月球的另一把真魔剑带回盖亚，引发双魔剑并存",
+        "他成功将圣剑兰古利萨与魔剑熔铸为全新的第三把神剑",
+        "他彻底销毁了世界上所有魔导石，使英雄无法跨线转职",
+        "他唤醒了沉睡在巴尔迪亚王城地底的初代国王伊尔扎克"
+      ],
+      "answerIndex": 0,
+      "explanation": "手游第二部巧妙承接五代科幻设定，揭示月球还留有另一把阿鲁哈萨托，让老设定在长线运营中焕发新张力。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t2_boser_line",
+      "era": "EX",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "按官方设定，历代「波赞鲁」传承序列中，在《梦战 I / II / IV / V》里反复现身的那位暗之王子原本叫什么？",
+      "options": [
+        "保罗（帕乌鲁），在亚鲁特缪拉之后继承波赞鲁称号",
+        "齐格哈特，在铸剑失败后堕入混沌成为初代波赞鲁",
+        "埃格贝尔特，在二代战败后被魔剑吞噬成为新任波赞鲁",
+        "基扎洛夫，借人体改造强行夺取卡奥斯容器成为波赞鲁"
+      ],
+      "answerIndex": 0,
+      "explanation": "正史传承为：三代最古波赞鲁 → 握住魔剑的亚鲁特缪拉 → 保罗（帕乌鲁，即玩家在 1/2/4/5 代最熟悉的波赞鲁）。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t2_order_chaos",
+      "era": "EX",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "在《梦幻模拟战》深层哲学设定中，「秩序（露茜莉丝）」与「混沌（卡奥斯）」的本质关系是？",
+      "options": [
+        "彼此制衡的两股宇宙法则，并非非黑即白的简单善恶",
+        "绝对正义与绝对邪恶，秩序胜利即代表人类永恒和平",
+        "同一位古代星际科学家制造的两套人工智能管理系统",
+        "仅存在于艾露萨莉亚神话传说中的虚构宗教隐喻"
+      ],
+      "answerIndex": 0,
+      "explanation": "秩序过度会带来停滞，混沌过度会带来毁灭——这种「超越非黑即白」的哲学底色，正是《Der》独立线与《剑之海》「忠于你的抉择」的思想根源。",
+      "link": "#world"
+    },
+    {
+      "id": "l_t2_continents",
+      "era": "EX",
+      "type": "lore",
+      "inputMode": "choice",
+      "level": "T2",
+      "prompt": "在行星盖亚的太古地理设定中，最初的超级大陆在大灾变后主要分裂为哪三块核心大陆？",
+      "options": [
+        "艾露萨莉亚、耶雷斯（伊雷斯）与托尔加姆",
+        "巴尔迪亚、雷卡尔特与卡尔萨斯",
+        "拉卡斯、利古利亚与卡昆西斯",
+        "艾露萨莉亚、托伊瓦尔与克里姆索兰达"
+      ],
+      "answerIndex": 0,
+      "explanation": "太古超大陆分裂为艾露萨莉亚（1–3代）、耶雷斯/伊雷斯（4–5代）与托尔加姆三块大陆，构成了宏大的盖亚地理版图。",
+      "link": "#world"
+    },
+    {
+      "id": "j_lore_1",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "「波赞鲁」并不是某一个人的真实本名，而是混沌之神卡奥斯在人间代行者的传承称号。",
+      "answerBool": true,
+      "explanation": "正确。三代最古波赞鲁、亚鲁特缪拉、保罗（帕乌鲁）都曾先后继承「波赞鲁」称号并被历代意志融合。",
+      "link": "#world"
+    },
+    {
+      "id": "j_lore_2",
+      "era": "L3",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T0",
+      "prompt": "从设定本源看，魔剑「阿鲁哈萨托」其实诞生在圣剑「兰古利萨」之前，圣剑是露茜莉丝仿照魔剑修补而成的。",
+      "answerBool": true,
+      "explanation": "正确。圣剑前身「破邪之剑」正是仿照魔剑并补入秩序律法而成，后融入齐格哈特灵魂才成为圣剑兰古利萨。",
+      "link": "#world"
+    },
+    {
+      "id": "j_lore_3",
+      "era": "L5",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "在双星轨道设定中，红月克里姆索尼亚每隔 200 年接近行星盖亚一次，是魔族与暗神复苏的天象前兆。",
+      "answerBool": true,
+      "explanation": "正确。这一设定把前几代的奇幻天象与五代的星际科幻真相完美缝合在了一起。",
+      "link": "#world"
+    },
+    {
+      "id": "j_lore_4",
+      "era": "L4",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "圣剑兰古利萨绝对只能由巴尔迪亚光辉后裔血脉挥动，正传五部曲中从未出现任何外族执剑的特例。",
+      "answerBool": false,
+      "explanation": "错误。四代主角兰迪乌斯身为克里姆索兰达血脉，是正传中唯一获得认可并真正执掌圣剑的非光辉后裔特例。",
+      "link": "#world"
+    },
+    {
+      "id": "j_lore_5",
+      "era": "EX",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T1",
+      "prompt": "大魔导师杰西卡是《梦幻模拟战》全系列唯一在经典 1–5 代正传与手游中全部登场的角色。",
+      "answerBool": true,
+      "explanation": "正确。她凭借转生术跨越数千年，是连接整个《梦战》编年史最重要的活化石角色。",
+      "link": "#world"
+    },
+    {
+      "id": "j_lore_6",
+      "era": "L5",
+      "type": "judge",
+      "inputMode": "judge",
+      "level": "T2",
+      "prompt": "在《梦战 V》的终极揭秘中，魔剑阿鲁哈萨托其实只是一把单纯的魔法诅咒兵器，与古代科技或轨道武器无关。",
+      "answerBool": false,
+      "explanation": "错误。五代揭示魔剑同时也是赤月王族专用兵器，更是启动浮空城与轨道破坏卫星「佩利亚」的核心钥匙。",
+      "link": "#world"
+    },
+    {
+      "id": "m_lore_1",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】以下哪些人物在官方正史中曾先后继承或担任过暗之王子「波赞鲁」？",
+      "options": [
+        "三代登场的太古初代波赞鲁",
+        "三代握住魔剑的元帅亚鲁特缪拉",
+        "1/2/4/5 代反复现身的保罗（帕乌鲁）",
+        "初代达尔希斯皇帝狄高斯"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "波赞鲁是传承称号：初代波赞鲁 → 亚鲁特缪拉 → 保罗（帕乌鲁）；狄高斯只是被波赞鲁幕后蛊惑的皇帝。",
+      "link": "#world"
+    },
+    {
+      "id": "m_lore_2",
+      "era": "L5",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】在《梦战》完整的奇幻＋科幻双重设定中，魔剑「阿鲁哈萨托」具备以下哪些核心定位或功能？",
+      "options": [
+        "赤月克里姆索兰达王族专用兵器",
+        "启动浮空方舟与轨道卫星炮「佩利亚」的钥匙",
+        "手游第一部中化形为器灵少女泽瑞达",
+        "由光之女神露茜莉丝仿照圣剑铸造而成"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "前三项全对；第四项说反了——是圣剑兰古利萨仿照魔剑阿鲁哈萨托修补而成。",
+      "link": "#world"
+    },
+    {
+      "id": "m_lore_3",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T1",
+      "prompt": "【多选】以下哪些属于贯穿《梦幻模拟战》经典剧情与玩法的标志性神器或关键道具？",
+      "options": [
+        "圣剑兰古利萨（前身为破邪之剑）",
+        "魔剑阿鲁哈萨托（赤月王族密钥）",
+        "暗之权杖（二代解封魔剑的关键法器）",
+        "魔导石（跨线高级转职的标志性资源）"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四项全是《梦战》最具辨识度的神器与道具资产。",
+      "link": "#world"
+    },
+    {
+      "id": "m_lore_4",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】关于行星盖亚与红月克里姆索尼亚的太古战争设定，以下哪些描述是准确的？",
+      "options": [
+        "红月人曾筑起卡奥斯之门并征服盖亚",
+        "盖亚人联合流放者与古代机甲 Guyframe 起义",
+        "魔法冲击把红月推入每 200 年接近一次的轨道",
+        "太古战争导致露茜莉丝彻底陨落不再庇护盖亚"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "前三项准确还原了太古盖亚与赤月之战的设定；露茜莉丝并未陨落，而是筑起露茜莉丝之门并借杰西卡持续守望盖亚。",
+      "link": "#world"
+    },
+    {
+      "id": "m_lore_5",
+      "era": "L3",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】关于圣剑「兰古利萨」的诞生与执剑规则，以下哪些表述符合官方正史？",
+      "options": [
+        "前身为露茜莉丝仿照魔剑修补的「破邪之剑」",
+        "三代融入国王齐格哈特的灵魂才觉醒为圣剑",
+        "原则上只认光辉后裔血脉，能中和魔剑能量",
+        "四代克里姆索兰达血脉的兰迪乌斯是正传唯一特例"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "四项全部准确，完整串起了圣剑从三代诞生到四代特例的完整设定史。",
+      "link": "#world"
+    },
+    {
+      "id": "m_lore_6",
+      "era": "EX",
+      "type": "multi",
+      "inputMode": "multi",
+      "level": "T2",
+      "prompt": "【多选】以下哪些要素体现了《梦战》世界观超越普通中世纪奇幻的「深层科幻与哲学底色」？",
+      "options": [
+        "秩序与混沌并非简单善恶，而是彼此制衡的两股法则",
+        "双剑背后牵扯古代星际移民与轨道破坏卫星佩利亚",
+        "太古盖亚反抗战中曾投入古代魔动巨兵 Guyframe",
+        "五代反派雷因法鲁斯企图借世界树抽取能量拯救母星"
+      ],
+      "answerIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "explanation": "这四点正是《梦战》能在 90 年代战棋中立于不败之地的世界观深度，也是《剑之海》深度内容营销最迷人的宝藏。",
+      "link": "#world"
+    }
+  ]
+}

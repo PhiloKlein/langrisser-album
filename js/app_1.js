@@ -876,6 +876,7 @@ let photoPrevious=null;
 const nav = [
   ['overview','总览',''],
   ['strategy','品牌战略','品牌资产、市场口径与传播方案'],
+  ['quiz','圣剑试炼','按代自选问答记忆与艾宾浩斯错题库'],
   ['timeline','作品编年','现实发售与经典五代'],
   ['design','游戏设计谱系','历代玩法的来源、后续与同类作品'],
   ['world','世界与剧情','双神双剑、十幕因果与四条路线'],
@@ -897,7 +898,8 @@ arcade:'M8 6h8q4 0 5 10t-6-1H9q-7 11-6 1T8 6M6 11h5M8.5 8.5v5M16 11h.2M18 9h.2',
 world:'M12 22V12L4 4M12 12l8-8M4 10V4h6M14 4h6v6',
 music:'M8 17V6l12-3v12M8 17a3 3 0 1 1-3-3h3M20 15a3 3 0 1 1-3-3h3',
 visual:'M2 4h20v16H2zM3 17l6-7 5 5 3-3 5 5M15 8h1',
-tactics:'M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18'
+tactics:'M3 3h18v18H3zM9 3v18M15 3v18M3 9h18M3 15h18',
+quiz:'M12 3l2 4v9h-4V7zM8 16h8M12 16v5'
 };
 function glyph(key){return '<svg class="ink" aria-hidden="true" viewBox="0 0 24 24"><path d="'+(inkIcons[key]||inkIcons.timeline)+'"/></svg>';}
 function markLinks(root){
@@ -1136,6 +1138,13 @@ function navigate(){
    tabs39.hidden=!museum||document.body.classList.contains('playing38');
    for(const a of tabs39.children)a.setAttribute('aria-current',a.hash==='#'+target?'page':'false');
  }
+ const brandSub=['strategy','quiz'].includes(target);
+ if(brandSub&&!document.getElementById('brandTabs'))$('#main').insertAdjacentHTML('afterbegin','<nav class="retro33" id="brandTabs" aria-label="品牌屋"><a href="#strategy">品牌屋</a><a href="#quiz">圣剑试炼</a></nav>');
+ const brandTabs=document.getElementById('brandTabs');
+ if(brandTabs){
+   brandTabs.hidden=!brandSub;
+   for(const a of brandTabs.children)a.setAttribute('aria-current',a.hash==='#'+target?'page':'false');
+ }
  if(returningToArcade) startOnlineArcade();
   if(target==='arts'){
  const music=designWork==='music';
@@ -1149,7 +1158,7 @@ function navigate(){
   if(target==='world'&&routes.some(([k])=>k===designWork)){routeKey=designWork;updateRoute();}
   if(target==='characters'&&graphNodes.has(designWork)){$('#showGraph').click();graphMode='main';graphSelected=designWork;graphThread='';graphType='';renderGraph();}
   for(const a of document.querySelectorAll('#nav a')) {
-    if(a.hash==='#'+({music:'arts',visual:'arts',design:'design',aniki:'arcade',muscle:'arcade',culture:'arcade',tactics:'timeline',world:'world',mobile:'timeline',arts:'arts',archive:'arts',sources:'arts',strategy:'strategy'}[target]||target)) a.setAttribute('aria-current','page');
+    if(a.hash==='#'+({music:'arts',visual:'arts',design:'design',aniki:'arcade',muscle:'arcade',culture:'arcade',tactics:'timeline',world:'world',mobile:'timeline',arts:'arts',archive:'arts',sources:'arts',strategy:'strategy',quiz:'strategy'}[target]||target)) a.setAttribute('aria-current','page');
     else a.removeAttribute('aria-current');
   }
   {
@@ -1173,7 +1182,7 @@ function navigate(){
     sections[0].before(index);}
   }
   document.body.dataset.page=target;
- if(!chapter.querySelector('.way10')&&!['culture','aniki','muscle'].includes(target)&&!mainNav.some(([k])=>k===target)){
+ if(!chapter.querySelector('.way10')&&!['culture','aniki','muscle','quiz'].includes(target)&&!mainNav.some(([k])=>k===target)){
  const parent=['archive','visual','music','strategy','sources'].includes(target)?'arts':'timeline';
  chapter.insertAdjacentHTML('afterbegin','<div class="way10"><a href="#'+parent+'">'+(parent==='arts'?'游戏艺术':'历代作品')+'</a>　／　'+nav.find(([k])=>k===target)[1]+'</div>');
  }
@@ -2651,7 +2660,7 @@ function renderArts(){
  interview14(art.querySelector('.books11 article'),'women1990','访谈　九十年代的制作现场');
  addArts26();syncSong();
 }
-const views={arts:renderArts,archive:renderLibrary,arcade:renderArcade,timeline:renderTimeline,design:renderDesign,muscle:renderMuscle38,culture:renderCulture,world:renderWorld,characters:renderCharacters,tactics:renderTactics,mobile:renderMobile,strategy:renderStrategy,visual:renderVisual,music:renderMusic,sources:renderSources};
+const views={arts:renderArts,archive:renderLibrary,arcade:renderArcade,timeline:renderTimeline,design:renderDesign,muscle:renderMuscle38,culture:renderCulture,world:renderWorld,characters:renderCharacters,tactics:renderTactics,mobile:renderMobile,strategy:renderStrategy,visual:renderVisual,music:renderMusic,sources:renderSources,quiz:()=>window.renderQuizTrial&&window.renderQuizTrial()};
 function productDetail(index){
   const [year,title,category,platform,dev,description,story,src,official]=db.products[index];
   showDetail(title,plate(eraVisual(index))+stamp(category)+kv([['现实发行',year],['平台',platform],['开发／发行关联',dev],['内部时序',story]])+
